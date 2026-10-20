@@ -1,0 +1,5978 @@
+{
+  "id": "50005002",
+  "title": "最大の幸運は",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "50005002",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-30143.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-30143.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-30143.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-30143.png",
+      "backgrounds": {
+        "30143": "../../assets/muvluv/backgrounds/background-30143.png",
+        "s300023": "../../assets/muvluv/backgrounds/adultIllustration-s300023.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10009": "../../assets/muvluv/audio/bgm/10009.ogg",
+          "10022": "../../assets/muvluv/audio/bgm/10022.ogg",
+          "10014": "../../assets/muvluv/audio/bgm/10014.ogg"
+        },
+        "voice": {
+          "50004902/1": "../../assets/muvluv/audio/voice/d47160a7a68a85349bde586a2e6e61f7.ogg",
+          "50004902/2": "../../assets/muvluv/audio/voice/322e2606513d8cd49a45f81aad32d519.ogg",
+          "50004902/3": "../../assets/muvluv/audio/voice/a66a707611dea7040b2bf8a631f1e0a6.ogg",
+          "50004902/4": "../../assets/muvluv/audio/voice/63bec45303f78bf47b40a7b8149ea692.ogg",
+          "50004902/5": "../../assets/muvluv/audio/voice/9a52419e645d24e4083af0e837ec8d1e.ogg",
+          "50004902/6": "../../assets/muvluv/audio/voice/35ab7b2b211d4534ba1ef401fc6890cd.ogg",
+          "50004902/7": "../../assets/muvluv/audio/voice/f23bc0e0c871b304cbef0648e1378d46.ogg",
+          "50004902/9": "../../assets/muvluv/audio/voice/029a74f109ff71a4ab51aea95ca5dfb1.ogg",
+          "50004902/10": "../../assets/muvluv/audio/voice/0987afb9328d19a4e9395efeaaddf0b8.ogg",
+          "50004902/11": "../../assets/muvluv/audio/voice/2a4814780d05e874b881f38ce6692eb1.ogg",
+          "50004902/12": "../../assets/muvluv/audio/voice/48dbab3ee10abab41b39196f79221224.ogg",
+          "50004902/13": "../../assets/muvluv/audio/voice/4cf7ba8fff0a96145977eb480d696b0f.ogg",
+          "50004902/14": "../../assets/muvluv/audio/voice/c64d122f1fa426745bf2e9d9c6f4bbc2.ogg",
+          "50004902/15": "../../assets/muvluv/audio/voice/f6801a5a3874a7643a027cda870a8f42.ogg",
+          "50004902/16": "../../assets/muvluv/audio/voice/b3ba9c7cdf0ab89449d99029456962fa.ogg",
+          "50004902/17": "../../assets/muvluv/audio/voice/ff54730c4d08aaa49bfe29ff951d4abb.ogg",
+          "50004902/18": "../../assets/muvluv/audio/voice/85b57248cdc93f0428b0bfa1cdcf40c0.ogg",
+          "50004902/19": "../../assets/muvluv/audio/voice/0f72637c6338fe54ba814b6d898332d5.ogg",
+          "50004902/20": "../../assets/muvluv/audio/voice/0bb76034386f3284aa4cb8d8bce1d481.ogg",
+          "50004902/21": "../../assets/muvluv/audio/voice/131ac866bc617b24482ff2cd757ae3d2.ogg",
+          "50004902/22": "../../assets/muvluv/audio/voice/80eb0ad47d65fd64785db02c89ab2f17.ogg",
+          "50004902/23": "../../assets/muvluv/audio/voice/b11fbbefc1b30014bac9b6a483a8f939.ogg",
+          "50004902/24": "../../assets/muvluv/audio/voice/acd1a3993e903d44eb5b5fc968ca59bb.ogg",
+          "50004902/25": "../../assets/muvluv/audio/voice/5c4974ee17594ce46b5a90b90732a5c5.ogg",
+          "50004902/26": "../../assets/muvluv/audio/voice/ce3daf3f2fe9ade4b9afed81aad3c8b4.ogg",
+          "50004902/27": "../../assets/muvluv/audio/voice/9f94c17481e7df54d97c557b72d2cf56.ogg",
+          "50004902/28": "../../assets/muvluv/audio/voice/0ba636e263f4161479d8032d4338ea7c.ogg",
+          "50004902/29": "../../assets/muvluv/audio/voice/ff87ae6394630e9458a35185cc01278b.ogg",
+          "50004902/30": "../../assets/muvluv/audio/voice/45b46d709a9d49b4fa7d171d8572bd3c.ogg",
+          "50004902/31": "../../assets/muvluv/audio/voice/8d3ea60a86c5bbd4285e0bd089299e74.ogg",
+          "50004902/32": "../../assets/muvluv/audio/voice/e86cb5530acdef840adfdb3b680839c0.ogg",
+          "50004902/33": "../../assets/muvluv/audio/voice/d8ce387da60099c4a9dcca7a15a53ab6.ogg",
+          "50004902/34": "../../assets/muvluv/audio/voice/ba6556282bf930d47a90d7c3ea59b54f.ogg",
+          "50004902/35": "../../assets/muvluv/audio/voice/6182a80276c193f4a97c553fa451d279.ogg",
+          "50004902/36": "../../assets/muvluv/audio/voice/7fe69c9bc8d618448bba3379646700cd.ogg",
+          "50004902/37": "../../assets/muvluv/audio/voice/628f93d534256d94dbe33a8e390f49b6.ogg",
+          "50004902/38": "../../assets/muvluv/audio/voice/d5b277666d10a0a47a13957a86a27b69.ogg",
+          "50004902/39": "../../assets/muvluv/audio/voice/8db8ef8ecc71be845aac54e4c8ee86bd.ogg",
+          "50004902/40": "../../assets/muvluv/audio/voice/f1901e7b17d723c4d961897c1e418bdc.ogg",
+          "50004902/41": "../../assets/muvluv/audio/voice/8369a768cacea1449ad1300edc4cf39f.ogg",
+          "50004902/42": "../../assets/muvluv/audio/voice/0fe068af47f9b654180802c506175b1c.ogg",
+          "50004902/43": "../../assets/muvluv/audio/voice/20683e8fbddf310439ff113560430b8d.ogg",
+          "50004902/44": "../../assets/muvluv/audio/voice/cac3ea67a61885a4a8f736e258f62d9c.ogg",
+          "50004902/45": "../../assets/muvluv/audio/voice/5073f4c90b1a20341b52f36c235bd635.ogg",
+          "50004902/46": "../../assets/muvluv/audio/voice/337fde2c75197904595f49028565d9ec.ogg",
+          "50004902/47": "../../assets/muvluv/audio/voice/2c34e78636e73d24597f78f4c5ab610e.ogg",
+          "50004902/48": "../../assets/muvluv/audio/voice/8918cf418d185ae4697369c2f17f090d.ogg",
+          "50004902/49": "../../assets/muvluv/audio/voice/ac17f2f91e53e0d459fc290b6b73da2c.ogg",
+          "50004902/50": "../../assets/muvluv/audio/voice/9847bca671181ed4bbd7eed2eb820ce5.ogg",
+          "50004902/51": "../../assets/muvluv/audio/voice/0f0e1388fefd63342baaa152e550791a.ogg",
+          "50004902/52": "../../assets/muvluv/audio/voice/ca6e931bc08d03f46a019d9288379a0c.ogg",
+          "50004902/53": "../../assets/muvluv/audio/voice/57b6f92563629804e93b6870a047bf84.ogg",
+          "50004902/54": "../../assets/muvluv/audio/voice/61cdcaacf3d7d0a42b8cb97b6ee0959e.ogg"
+        },
+        "bgvoice": {
+          "50004902/55": "../../assets/muvluv/audio/bgvoice/2c670b578782d6f4eb381ee2687a026a.ogg",
+          "50004902/56": "../../assets/muvluv/audio/bgvoice/26e97ff88be86cd43bc84cb99dfa4f8d.ogg"
+        },
+        "se": {
+          "gasp": "../../assets/muvluv/audio/se/gasp.ogg",
+          "huh": "../../assets/muvluv/audio/se/huh.ogg",
+          "love": "../../assets/muvluv/audio/se/love.ogg",
+          "thrust": "../../assets/muvluv/audio/se/thrust.ogg",
+          "walking_ground": "../../assets/muvluv/audio/se/walking_ground.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "104302s": {
+          "key": "104302s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/104302s/104302s.json",
+          "atlas": "../../assets/muvluv/spine/104302s/104302s.atlas",
+          "textureBase": "../../assets/muvluv/spine/104302s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "s300023": {
+          "key": "s300023",
+          "kind": "adultSpine",
+          "skeleton": "../../assets/muvluv/spine/s300023/s300023.json",
+          "atlas": "../../assets/muvluv/spine/s300023/s300023.atlas",
+          "textureBase": "../../assets/muvluv/spine/s300023/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {
+        "s300023": "s300023"
+      }
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10009"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "白奈と話し込んだ後、\nそろそろ校舎に戻ろうとしていると。"
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "白奈と話し込んだ後、\nそろそろ校舎に戻ろうとしていると。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……あ。",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/1"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009",
+            "SoundEffect": "gasp"
+          },
+          "Character1": {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 9,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009",
+          "SoundEffect": "gasp"
+        },
+        "characters": [
+          {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 9,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "soundEffect",
+      "cue": "gasp",
+      "tag": "frame-3"
+    },
+    {
+      "line": 8,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 9,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "……あ。",
+      "voice": "50004902/1",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 10,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん？　どうした、白奈？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 11,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 12,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ん？　どうした、白奈？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 13,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ねえ、%usernameusernameuserna%。",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 3000,
+            "MovePathXs": [
+              0,
+              1500,
+              -1500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 3000,
+            "MoveImmediately": 1
+          },
+          "Character2": {
+            "MoveImmediately": 1
+          },
+          "Character3": {
+            "MoveImmediately": 1
+          },
+          "Character4": {
+            "MoveImmediately": 1
+          },
+          "Character5": {
+            "MoveImmediately": 1
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 3000,
+            "MovePathXs": [
+              0,
+              1500,
+              -1500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 3000,
+            "MoveImmediately": 1
+          },
+          {
+            "MoveImmediately": 1
+          },
+          {
+            "MoveImmediately": 1
+          },
+          {
+            "MoveImmediately": 1
+          },
+          {
+            "MoveImmediately": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 14,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 15,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "……ねえ、<user>。",
+      "voice": "50004902/2",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 16,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "服の裾を引かれて振り返ると、白奈の黄金色の瞳が、\n夕闇の中で濡れたように熱を帯びていた。"
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 17,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 18,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "服の裾を引かれて振り返ると、白奈の黄金色の瞳が、\n夕闇の中で濡れたように熱を帯びていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 19,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "さっき……『何度でも取り戻す』って言ってくれた。",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/3"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 20,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-7"
+    },
+    {
+      "line": 21,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 22,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "さっき……『何度でも取り戻す』って言ってくれた。",
+      "voice": "50004902/3",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 23,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あれを聞いてから、すごく胸がドキドキして……\nスイッチ、入っちゃった。",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/4"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 24,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 25,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "あれを聞いてから、すごく胸がドキドキして……\nスイッチ、入っちゃった。",
+      "voice": "50004902/4",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 26,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "スイッチ？　おい、まさかお前……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 27,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 28,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "スイッチ？　おい、まさかお前……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 29,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "わたしを……今すぐ抱いてほしい。",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/5"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "HasMove": 1,
+            "MoveScale": 1800,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -21800
+            ],
+            "MovePathDuration": 800,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "HasMove": 1,
+            "MoveScale": 1800,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -21800
+            ],
+            "MovePathDuration": 800,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 30,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 31,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "わたしを……今すぐ抱いてほしい。",
+      "voice": "50004902/5",
+      "layout": "",
+      "sourceFrameOrder": 10
+    },
+    {
+      "line": 32,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "言うと思ったぞ……！　しかし、ここでか！？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 33,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 34,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "言うと思ったぞ……！　しかし、ここでか！？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11
+    },
+    {
+      "line": 35,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "うん……あなたの匂いと熱を、\nわたしのお腹の奥に、直接注いでほしい。",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/6"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009",
+            "SoundEffect": "love"
+          },
+          "Character1": {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 7
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009",
+          "SoundEffect": "love"
+        },
+        "characters": [
+          {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 7
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 36,
+      "type": "soundEffect",
+      "cue": "love",
+      "tag": "frame-12"
+    },
+    {
+      "line": 37,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 38,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "うん……あなたの匂いと熱を、\nわたしのお腹の奥に、直接注いでほしい。",
+      "voice": "50004902/6",
+      "layout": "",
+      "sourceFrameOrder": 12
+    },
+    {
+      "line": 39,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ねえ……お願い。",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/7"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "104302s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 40,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 41,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "ねえ……お願い。",
+      "voice": "50004902/7",
+      "layout": "",
+      "sourceFrameOrder": 13
+    },
+    {
+      "line": 42,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "太腿をモジモジとすり合わせながら、上目遣いにねだってくる白奈。\n傍から見てもはっきり分かるほどに発情している。"
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 43,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 44,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "太腿をモジモジとすり合わせながら、上目遣いにねだってくる白奈。\n傍から見てもはっきり分かるほどに発情している。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 14
+    },
+    {
+      "line": 45,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（そんな顔で見られて……\n俺の方も、我慢できるはずないだろ……！）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 46,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 47,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（そんな顔で見られて……\n俺の方も、我慢できるはずないだろ……！）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 15
+    },
+    {
+      "line": 48,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "白奈、ちょっとこっち来てくれ――",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30143",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30143",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 49,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 50,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "白奈、ちょっとこっち来てくれ――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16
+    },
+    {
+      "line": 51,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺は彼女をグラウンド側から見えない物置小屋の影に連れて行くと、\nスーツの被膜を格納させつつ、自分もいきり立った陰茎を取り出した。"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 52,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 53,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺は彼女をグラウンド側から見えない物置小屋の影に連れて行くと、\nスーツの被膜を格納させつつ、自分もいきり立った陰茎を取り出した。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 17
+    },
+    {
+      "line": 54,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あぁぁ……っ、%usernameusernameuserna%のおちんちん、\nカチコチで、すごくおっきい……っ！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/9"
+            ],
+            "Speakers": [
+              0
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "ColorType": 1,
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeType": 2,
+            "FadeInDuration": 750,
+            "FadeWaitDuration": 150,
+            "FadeOutDuration": 1500,
+            "FadeTiming": 0,
+            "SoundEffect": "thrust"
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "ColorType": 1,
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeType": 2,
+          "FadeInDuration": 750,
+          "FadeWaitDuration": 150,
+          "FadeOutDuration": 1500,
+          "FadeTiming": 0,
+          "SoundEffect": "thrust"
+        },
+        "characters": [],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 55,
+      "type": "bgmStop"
+    },
+    {
+      "line": 56,
+      "type": "bgmPlay",
+      "cue": "10022"
+    },
+    {
+      "line": 57,
+      "type": "soundEffect",
+      "cue": "thrust",
+      "tag": "frame-18"
+    },
+    {
+      "line": 58,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 59,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "あぁぁ……っ、<user>のおちんちん、\nカチコチで、すごくおっきい……っ！",
+      "voice": "50004902/9",
+      "layout": "",
+      "sourceFrameOrder": 18
+    },
+    {
+      "line": 60,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "入り口に亀頭を当てがった瞬間に気づいたが、\n白奈の膣は既に愛液で濡れそぼっていた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 61,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 62,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "入り口に亀頭を当てがった瞬間に気づいたが、\n白奈の膣は既に愛液で濡れそぼっていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19
+    },
+    {
+      "line": 63,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "準備万端だなと囁くと、\n白奈は少し恥ずかしそうにしながらも、微かに頷く。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 64,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 65,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "準備万端だなと囁くと、\n白奈は少し恥ずかしそうにしながらも、微かに頷く。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20
+    },
+    {
+      "line": 66,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "%usernameusernameuserna%に……こっち来いって、手を握られた時……\nお腹の奥、キュンキュンしちゃって……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/10"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 67,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 68,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "<user>に……こっち来いって、手を握られた時……\nお腹の奥、キュンキュンしちゃって……",
+      "voice": "50004902/10",
+      "layout": "",
+      "sourceFrameOrder": 21
+    },
+    {
+      "line": 69,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だから、わたしがこんなに濡れ濡れなのは、んっ……\n%usernameusernameuserna%のせいでもある……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/11"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 70,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 71,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "だから、わたしがこんなに濡れ濡れなのは、んっ……\n<user>のせいでもある……",
+      "voice": "50004902/11",
+      "layout": "",
+      "sourceFrameOrder": 22
+    },
+    {
+      "line": 72,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それに……ふぁ……あぅ……っ！\n興奮してるのは、お互い様、だからっ……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/12"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 73,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 74,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "それに……ふぁ……あぅ……っ！\n興奮してるのは、お互い様、だからっ……！",
+      "voice": "50004902/12",
+      "layout": "",
+      "sourceFrameOrder": 23
+    },
+    {
+      "line": 75,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "確かにこちらの肉棒も、いつになく固くそそり立ち、\n白奈のナカで動き出すのを今か今かと待っていた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 76,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 77,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "確かにこちらの肉棒も、いつになく固くそそり立ち、\n白奈のナカで動き出すのを今か今かと待っていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 24
+    },
+    {
+      "line": 78,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んっ……ねえ、%usernameusernameuserna%……？\nまだ、動かないの……？",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/13"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 79,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 80,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "んっ……ねえ、<user>……？\nまだ、動かないの……？",
+      "voice": "50004902/13",
+      "layout": "",
+      "sourceFrameOrder": 25
+    },
+    {
+      "line": 81,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お腹の、一番奥が……ずっと熱くて、ムズムズしてる……\n早く、めちゃくちゃに、ぐちゃぐちゃにしてほしい……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/14"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 82,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 83,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "お腹の、一番奥が……ずっと熱くて、ムズムズしてる……\n早く、めちゃくちゃに、ぐちゃぐちゃにしてほしい……",
+      "voice": "50004902/14",
+      "layout": "",
+      "sourceFrameOrder": 26
+    },
+    {
+      "line": 84,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "洗脳が解けて以来初めての交わりだからか、\n白奈が普段よりも素直で積極的だ――"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeOutDuration": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeOutDuration": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 85,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 86,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "洗脳が解けて以来初めての交わりだからか、\n白奈が普段よりも素直で積極的だ――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 27
+    },
+    {
+      "line": 87,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "応えてやらねばと、俺は彼女の片足を持ち上げたまま、\n固い陰茎で狭い膣内を耕し始める。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50004902/55",
+            "AdultStillAnimationType": 1,
+            "WaitAnimation": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50004902/55",
+          "AdultStillAnimationType": 1,
+          "WaitAnimation": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 88,
+      "type": "bgvPlay",
+      "cue": "50004902/55"
+    },
+    {
+      "line": 89,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 90,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "応えてやらねばと、俺は彼女の片足を持ち上げたまま、\n固い陰茎で狭い膣内を耕し始める。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 28
+    },
+    {
+      "line": 91,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んあああっ……！　動い、たぁっ……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/15"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 92,
+      "type": "bgvStop"
+    },
+    {
+      "line": 93,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 94,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "んあああっ……！　動い、たぁっ……！",
+      "voice": "50004902/15",
+      "layout": "",
+      "sourceFrameOrder": 29
+    },
+    {
+      "line": 95,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああぁっ……！　これ、これっ……！\nお腹の奥……トントンって……熱いのが、来てるっ……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/16"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 96,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 97,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "ああぁっ……！　これ、これっ……！\nお腹の奥……トントンって……熱いのが、来てるっ……！",
+      "voice": "50004902/16",
+      "layout": "",
+      "sourceFrameOrder": 30
+    },
+    {
+      "line": 98,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いきなり、奥まで突かれてるのにっ……んっ……！\nわたしの身体、全部、受け入れちゃってる……あっ……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/17"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 99,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 100,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "いきなり、奥まで突かれてるのにっ……んっ……！\nわたしの身体、全部、受け入れちゃってる……あっ……！",
+      "voice": "50004902/17",
+      "layout": "",
+      "sourceFrameOrder": 31
+    },
+    {
+      "line": 101,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ナカ、ぬるぬるでっ……%usernameusernameuserna%の、太いの……\nぱっくり飲み込んでるの、分かる……あ、あっ……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/18"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 102,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 103,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "ナカ、ぬるぬるでっ……<user>の、太いの……\nぱっくり飲み込んでるの、分かる……あ、あっ……！",
+      "voice": "50004902/18",
+      "layout": "",
+      "sourceFrameOrder": 32
+    },
+    {
+      "line": 104,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "白奈は接合部から淫らな水音を響かせつつ、\n恍惚とした表情を浮かべている。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50004902/55",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50004902/55",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 105,
+      "type": "bgvPlay",
+      "cue": "50004902/55"
+    },
+    {
+      "line": 106,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 107,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "白奈は接合部から淫らな水音を響かせつつ、\n恍惚とした表情を浮かべている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 33
+    },
+    {
+      "line": 108,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んんっ、あぁっ……！　誰か、来ちゃうかもしれないのにっ……！\nこんな外で……エッチ、してる……っ！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/19"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 109,
+      "type": "bgvStop"
+    },
+    {
+      "line": 110,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 111,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "んんっ、あぁっ……！　誰か、来ちゃうかもしれないのにっ……！\nこんな外で……エッチ、してる……っ！",
+      "voice": "50004902/19",
+      "layout": "",
+      "sourceFrameOrder": 34
+    },
+    {
+      "line": 112,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "見つかったら、どうしようって……怖いのに……！\n頭ビリビリして、おまんこ……とろとろになっちゃう……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/20"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 113,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 114,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "見つかったら、どうしようって……怖いのに……！\n頭ビリビリして、おまんこ……とろとろになっちゃう……！",
+      "voice": "50004902/20",
+      "layout": "",
+      "sourceFrameOrder": 35
+    },
+    {
+      "line": 115,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 36,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "誰かに見つかるかもしれないというスリルが、\n今は白奈にとって興奮材料となっているようだ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50004902/55",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50004902/55",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 116,
+      "type": "bgvPlay",
+      "cue": "50004902/55"
+    },
+    {
+      "line": 117,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 118,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "誰かに見つかるかもしれないというスリルが、\n今は白奈にとって興奮材料となっているようだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 36
+    },
+    {
+      "line": 119,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 37,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "膣がキュウキュウと必死に締め付けてくるのがいじらしく、\nこちらの腰の動きもおのずと加速していく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50004902/55",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50004902/55",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 120,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 121,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "膣がキュウキュウと必死に締め付けてくるのがいじらしく、\nこちらの腰の動きもおのずと加速していく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 37
+    },
+    {
+      "line": 122,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 38,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、あぁっ……！　激しく……なってきたっ……！\n%usernameusernameuserna%の……激しいの、すきぃっ……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/21"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 123,
+      "type": "bgvStop"
+    },
+    {
+      "line": 124,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 125,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "あっ、あぁっ……！　激しく……なってきたっ……！\n<user>の……激しいの、すきぃっ……！",
+      "voice": "50004902/21",
+      "layout": "",
+      "sourceFrameOrder": 38
+    },
+    {
+      "line": 126,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 39,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こんな、えっちな恰好で……外なのに……！\n%usernameusernameuserna%にガンガン突かれてっ……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/22"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 127,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 128,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "こんな、えっちな恰好で……外なのに……！\n<user>にガンガン突かれてっ……！",
+      "voice": "50004902/22",
+      "layout": "",
+      "sourceFrameOrder": 39
+    },
+    {
+      "line": 129,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 40,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "大事なところ、全部丸出しで……！\n誰か来たら、絶対に言い訳できないっ……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/23"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 130,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 131,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "大事なところ、全部丸出しで……！\n誰か来たら、絶対に言い訳できないっ……！",
+      "voice": "50004902/23",
+      "layout": "",
+      "sourceFrameOrder": 40
+    },
+    {
+      "line": 132,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 41,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "すごく――すごく、興奮してっ……！　ナカがきゅんきゅんしてっ……！\n%usernameusernameuserna%のをぎゅって締め付けちゃう……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/24"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 133,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 134,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "すごく――すごく、興奮してっ……！　ナカがきゅんきゅんしてっ……！\n<user>のをぎゅって締め付けちゃう……！",
+      "voice": "50004902/24",
+      "layout": "",
+      "sourceFrameOrder": 41
+    },
+    {
+      "line": 135,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 42,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "白奈の淫らな言葉遣いに、ペニスがいっそうガチガチに固くなり、\n亀頭が膨らんでいく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50004902/55",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50004902/55",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 136,
+      "type": "bgvPlay",
+      "cue": "50004902/55"
+    },
+    {
+      "line": 137,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 138,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "白奈の淫らな言葉遣いに、ペニスがいっそうガチガチに固くなり、\n亀頭が膨らんでいく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 42
+    },
+    {
+      "line": 139,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 43,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ……そろそろ、射精、しそうなの……？\nいいよ、ナカに全部、全部注いで……あなたのでいっぱいにして……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/25"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 140,
+      "type": "bgvStop"
+    },
+    {
+      "line": 141,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 142,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "あっ……そろそろ、射精、しそうなの……？\nいいよ、ナカに全部、全部注いで……あなたのでいっぱいにして……！",
+      "voice": "50004902/25",
+      "layout": "",
+      "sourceFrameOrder": 43
+    },
+    {
+      "line": 143,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 44,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だって、わたしは……\n%usernameusernameuserna%専用の、メスだから……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/26"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 144,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 145,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "だって、わたしは……\n<user>専用の、メスだから……！",
+      "voice": "50004902/26",
+      "layout": "",
+      "sourceFrameOrder": 44
+    },
+    {
+      "line": 146,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 45,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "わざとなのか天然なのか――恐らく前者だろう。\nともかく、白奈の淫語遣いは俺の興奮を限界まで跳ね上げた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50004902/55",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50004902/55",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 147,
+      "type": "bgvPlay",
+      "cue": "50004902/55"
+    },
+    {
+      "line": 148,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 149,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "わざとなのか天然なのか――恐らく前者だろう。\nともかく、白奈の淫語遣いは俺の興奮を限界まで跳ね上げた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 45
+    },
+    {
+      "line": 150,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 46,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もはやぶつけに行く勢いで腰を激しく振り、\n一切の容赦なく、白奈の一番奥を肉棒で突き上げていく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50004902/56",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50004902/56",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 151,
+      "type": "bgvStop"
+    },
+    {
+      "line": 152,
+      "type": "bgvPlay",
+      "cue": "50004902/56"
+    },
+    {
+      "line": 153,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 154,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "もはやぶつけに行く勢いで腰を激しく振り、\n一切の容赦なく、白奈の一番奥を肉棒で突き上げていく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 46
+    },
+    {
+      "line": 155,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 47,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ひあぁっ――！？　あ、あっ……！\nおっきいの……おまんこの、奥まで、届いてる……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/27"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 156,
+      "type": "bgvStop"
+    },
+    {
+      "line": 157,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 158,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "ひあぁっ――！？　あ、あっ……！\nおっきいの……おまんこの、奥まで、届いてる……！",
+      "voice": "50004902/27",
+      "layout": "",
+      "sourceFrameOrder": 47
+    },
+    {
+      "line": 159,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 48,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、あんっ！　だめっ、そんなに激しくされたら……っ！\n声……我慢……できないよぉっ……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/28"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 160,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 161,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "あっ、あんっ！　だめっ、そんなに激しくされたら……っ！\n声……我慢……できないよぉっ……！",
+      "voice": "50004902/28",
+      "layout": "",
+      "sourceFrameOrder": 48
+    },
+    {
+      "line": 162,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 49,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あぁぁっ！　んあぁぁっ！　イクっ……わたし、イっちゃう……！\n%usernameusernameuserna%も、一緒に……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/29"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 163,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 164,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "あぁぁっ！　んあぁぁっ！　イクっ……わたし、イっちゃう……！\n<user>も、一緒に……！",
+      "voice": "50004902/29",
+      "layout": "",
+      "sourceFrameOrder": 49
+    },
+    {
+      "line": 165,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 50,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "わたしのナカに、全部注いで……！\n%usernameusernameuserna%の熱と匂いで、パンパンにして……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/30"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 166,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 167,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "わたしのナカに、全部注いで……！\n<user>の熱と匂いで、パンパンにして……！",
+      "voice": "50004902/30",
+      "layout": "",
+      "sourceFrameOrder": 50
+    },
+    {
+      "line": 168,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 51,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "絶頂に向かって全身を脈打たせる白奈を抱き締め、\n俺は一気に高みへと突き進んでいった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50004902/56",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50004902/56",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 169,
+      "type": "bgvPlay",
+      "cue": "50004902/56"
+    },
+    {
+      "line": 170,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 171,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "絶頂に向かって全身を脈打たせる白奈を抱き締め、\n俺は一気に高みへと突き進んでいった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 51
+    },
+    {
+      "line": 172,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 52,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、あっ、あぁぁっ……！ \nもっ、イク、おまんこイク、イクっ、あんっ、んあっ、ふあああっ！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/31"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 173,
+      "type": "bgvStop"
+    },
+    {
+      "line": 174,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 175,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "あっ、あっ、あぁぁっ……！ \nもっ、イク、おまんこイク、イクっ、あんっ、んあっ、ふあああっ！",
+      "voice": "50004902/31",
+      "layout": "",
+      "sourceFrameOrder": 52
+    },
+    {
+      "line": 176,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 53,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こちらの限界も近いのを察知しているのか、白奈の膣内がうごめき、\n強く強くペニスを締め付けて射精を促してくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50004902/56",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50004902/56",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 177,
+      "type": "bgvPlay",
+      "cue": "50004902/56"
+    },
+    {
+      "line": 178,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 179,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "こちらの限界も近いのを察知しているのか、白奈の膣内がうごめき、\n強く強くペニスを締め付けて射精を促してくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 53
+    },
+    {
+      "line": 180,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 54,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "白奈の絶頂に合わせて、下腹部からせり上がって来た熱を放つべく、\n肉棒を最奥まで一気に深く突き入れる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50004902/56",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50004902/56",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 181,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 182,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "白奈の絶頂に合わせて、下腹部からせり上がって来た熱を放つべく、\n肉棒を最奥まで一気に深く突き入れる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 54
+    },
+    {
+      "line": 183,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 55,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もうだめ、我慢できないっ……！ \nあぁぁっ、ひっ、んっ！　んんっ、あっ、あ、イ、イッちゃう――！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/32"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 184,
+      "type": "bgvStop"
+    },
+    {
+      "line": 185,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 186,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "もうだめ、我慢できないっ……！ \nあぁぁっ、ひっ、んっ！　んんっ、あっ、あ、イ、イッちゃう――！",
+      "voice": "50004902/32",
+      "layout": "",
+      "sourceFrameOrder": 55
+    },
+    {
+      "line": 187,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 56,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ひんっ、あ、ああぁぁっ！！\nイク、イクぅっ、んああああぁぁっ――――！！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/33"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 188,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 189,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "ひんっ、あ、ああぁぁっ！！\nイク、イクぅっ、んああああぁぁっ――――！！",
+      "voice": "50004902/33",
+      "layout": "",
+      "sourceFrameOrder": 56
+    },
+    {
+      "line": 190,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 57,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "FadeType": 1,
+            "FadeWaitDurationBefore": 2500,
+            "FadeFlashCount": 3,
+            "FadeFlashDuration": 50,
+            "FadeInDuration": 1000,
+            "FadeWaitDuration": 1200,
+            "FadeOutDuration": -1,
+            "FadeTiming": 1
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "FadeType": 1,
+          "FadeWaitDurationBefore": 2500,
+          "FadeFlashCount": 3,
+          "FadeFlashDuration": 50,
+          "FadeInDuration": 1000,
+          "FadeWaitDuration": 1200,
+          "FadeOutDuration": -1,
+          "FadeTiming": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 191,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 58,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……射精がひと段落してからペニスをゆっくり引き抜くと、\nぽっかりと開いた膣口から、どろっとした精液が零れ落ちた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5,
+            "FadeType": 1,
+            "FadeOutDuration": 2000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5,
+          "FadeType": 1,
+          "FadeOutDuration": 2000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 192,
+      "type": "bgmStop"
+    },
+    {
+      "line": 193,
+      "type": "bgmPlay",
+      "cue": "10014"
+    },
+    {
+      "line": 194,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 195,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "……射精がひと段落してからペニスをゆっくり引き抜くと、\nぽっかりと開いた膣口から、どろっとした精液が零れ落ちた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 58
+    },
+    {
+      "line": 196,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 59,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁっ……はぁっ……\nすごい……こんなに、いっぱい……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/34"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 197,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 198,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "はぁっ……はぁっ……\nすごい……こんなに、いっぱい……",
+      "voice": "50004902/34",
+      "layout": "",
+      "sourceFrameOrder": 59
+    },
+    {
+      "line": 199,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 60,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "%usernameusernameuserna%の…… \nお腹の中に……溢れるくらい、いっぱい注がれちゃった……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/35"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 200,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 201,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "<user>の…… \nお腹の中に……溢れるくらい、いっぱい注がれちゃった……",
+      "voice": "50004902/35",
+      "layout": "",
+      "sourceFrameOrder": 60
+    },
+    {
+      "line": 202,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 61,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "白奈は絶頂の余韻に身体を震わせながらも、\n蕩けた表情でこちらを見やる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 203,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 204,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "白奈は絶頂の余韻に身体を震わせながらも、\n蕩けた表情でこちらを見やる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 61
+    },
+    {
+      "line": 205,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 62,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "すごく、気持ち良かった……\n%usernameusernameuserna%とのエッチ、やっぱり、大好き……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/36"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 206,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 207,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "すごく、気持ち良かった……\n<user>とのエッチ、やっぱり、大好き……",
+      "voice": "50004902/36",
+      "layout": "",
+      "sourceFrameOrder": 62
+    },
+    {
+      "line": 208,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 63,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ……注いでくれたのに、垂れて落ちちゃってる……\nもったいない……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/37"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 209,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 210,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "あっ……注いでくれたのに、垂れて落ちちゃってる……\nもったいない……",
+      "voice": "50004902/37",
+      "layout": "",
+      "sourceFrameOrder": 63
+    },
+    {
+      "line": 211,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 64,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "白奈にうまいこと乗せられたせいなのかどうなのか、\n自分でもちょっと引くぐらいの量が出た。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 212,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 213,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "白奈にうまいこと乗せられたせいなのかどうなのか、\n自分でもちょっと引くぐらいの量が出た。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 64
+    },
+    {
+      "line": 214,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 65,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふふっ……大丈夫。お腹の奥に、まだたくさん残ってるから。\nタプタプいってるぐらい……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/38"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 215,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 216,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "ふふっ……大丈夫。お腹の奥に、まだたくさん残ってるから。\nタプタプいってるぐらい……",
+      "voice": "50004902/38",
+      "layout": "",
+      "sourceFrameOrder": 65
+    },
+    {
+      "line": 217,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 66,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ゾリャーに来てから、ずっと、エッチしたくて……\nうずうずしてたから、たくさん欲しかった……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/39"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 218,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 219,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "ゾリャーに来てから、ずっと、エッチしたくて……\nうずうずしてたから、たくさん欲しかった……",
+      "voice": "50004902/39",
+      "layout": "",
+      "sourceFrameOrder": 66
+    },
+    {
+      "line": 220,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 67,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "白奈の淫らな告白に、あれだけの精液を放出したペニスが、\n次第に鎌首をもたげ始める。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 221,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 222,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "白奈の淫らな告白に、あれだけの精液を放出したペニスが、\n次第に鎌首をもたげ始める。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 67
+    },
+    {
+      "line": 223,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 68,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だから……こうして抱いてくれて、嬉しかった……\nでも、戦いが終わったら、もっとずっと……たくさん抱いて？",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/40"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 224,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 225,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "だから……こうして抱いてくれて、嬉しかった……\nでも、戦いが終わったら、もっとずっと……たくさん抱いて？",
+      "voice": "50004902/40",
+      "layout": "",
+      "sourceFrameOrder": 68
+    },
+    {
+      "line": 226,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 69,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "わたしは、%usernameusernameuserna%専用で、\nあなたにハメ潰されるのが大好きなメスだから……♪",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/41"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 227,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 228,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "わたしは、<user>専用で、\nあなたにハメ潰されるのが大好きなメスだから……♪",
+      "voice": "50004902/41",
+      "layout": "",
+      "sourceFrameOrder": 69
+    },
+    {
+      "line": 229,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 70,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "冗談じゃない――こんな極上の専用メスを前に我慢しろと？\n今ここで望み通りにしてやる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 230,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 231,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "冗談じゃない――こんな極上の専用メスを前に我慢しろと？\n今ここで望み通りにしてやる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 70
+    },
+    {
+      "line": 232,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 71,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "滾る獣欲のまま、ペニスをもう一度膣口に当てがおうとした、その時。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 233,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 234,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "滾る獣欲のまま、ペニスをもう一度膣口に当てがおうとした、その時。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 71
+    },
+    {
+      "line": 235,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 72,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――いやぁ、やっぱ他校舎の機体って面白いね！",
+            "SpeakerName": "エンジニア科の生徒その１",
+            "LogIconType": 1
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 236,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 237,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エンジニア科の生徒その１",
+      "text": "――いやぁ、やっぱ他校舎の機体って面白いね！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 72
+    },
+    {
+      "line": 238,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 73,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "分かるなぁ。ウチとは色々違ったりして参考になるし、\n逆にこっちはこういうのが強みなんだな～って知れるよね。",
+            "SpeakerName": "エンジニア科の生徒その２",
+            "LogIconType": 1
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 239,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 240,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エンジニア科の生徒その２",
+      "text": "分かるなぁ。ウチとは色々違ったりして参考になるし、\n逆にこっちはこういうのが強みなんだな～って知れるよね。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 73
+    },
+    {
+      "line": 241,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 74,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………ッ！？",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/42"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 242,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 243,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "…………ッ！？",
+      "voice": "50004902/42",
+      "layout": "",
+      "sourceFrameOrder": 74
+    },
+    {
+      "line": 244,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 75,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "聞こえてきたのは、騒がしい話し声と足音。\n恐らくはエンジニア科の生徒達だ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 245,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 246,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "聞こえてきたのは、騒がしい話し声と足音。\n恐らくはエンジニア科の生徒達だ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 75
+    },
+    {
+      "line": 247,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 76,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "今俺と白奈がいる場所は、彼女達からモロに視認できる。\nこのままではまずい。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300023",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300023",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 248,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 249,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "今俺と白奈がいる場所は、彼女達からモロに視認できる。\nこのままではまずい。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 76
+    },
+    {
+      "line": 250,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 77,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こっちだ、白奈……！",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "ColorType": 1
+          }
+        },
+        "background": {
+          "ColorType": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 251,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 252,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "こっちだ、白奈……！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 77
+    },
+    {
+      "line": 253,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 78,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺は白奈の手を引いて、物置小屋をぐるっと回り込む形で移動し、\n通りがかる生徒達の死角へと入りこんだ。"
+          },
+          "Background": {
+            "ColorType": 1,
+            "SoundEffect": "walking_ground"
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "SoundEffect": "walking_ground"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 254,
+      "type": "soundEffect",
+      "cue": "walking_ground",
+      "tag": "frame-78"
+    },
+    {
+      "line": 255,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 256,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺は白奈の手を引いて、物置小屋をぐるっと回り込む形で移動し、\n通りがかる生徒達の死角へと入りこんだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 78
+    },
+    {
+      "line": 257,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 79,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――はずだったのだが。"
+          },
+          "Background": {
+            "ColorType": 1
+          }
+        },
+        "background": {
+          "ColorType": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 258,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 259,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "――はずだったのだが。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 79
+    },
+    {
+      "line": 260,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 80,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（しまっ……！　こっちはグラウンド側から丸見えかよ！\nでも、しばらくは動けない……！）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 261,
+      "type": "bgmStop"
+    },
+    {
+      "line": 262,
+      "type": "bgmPlay",
+      "cue": "10009"
+    },
+    {
+      "line": 263,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 264,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（しまっ……！　こっちはグラウンド側から丸見えかよ！\nでも、しばらくは動けない……！）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 80
+    },
+    {
+      "line": 265,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 81,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（せめてスーツの被膜だけでも再展開すれば……\nいや、作動音を聞かれたら一発アウト！　しばらく耐えるしかない！）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 266,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 267,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（せめてスーツの被膜だけでも再展開すれば……\nいや、作動音を聞かれたら一発アウト！　しばらく耐えるしかない！）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 81
+    },
+    {
+      "line": 268,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 82,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺は性器丸出し、白奈はパイロットスーツ被膜解除の超痴女。\nこんな状態で発見されたら全体の士気は終わりだ。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 269,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 270,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺は性器丸出し、白奈はパイロットスーツ被膜解除の超痴女。\nこんな状態で発見されたら全体の士気は終わりだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 82
+    },
+    {
+      "line": 271,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 83,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（幸いにも、今のところグラウンドに人影はない。\nこのまま静かにして、通り過ぎるのを待ちさえすれば――）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 272,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 273,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（幸いにも、今のところグラウンドに人影はない。\nこのまま静かにして、通り過ぎるのを待ちさえすれば――）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 83
+    },
+    {
+      "line": 274,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 84,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んん……っ、あぅ……っ、あっ、ううんっ……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/43"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 275,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 276,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "んん……っ、あぅ……っ、あっ、ううんっ……",
+      "voice": "50004902/43",
+      "layout": "",
+      "sourceFrameOrder": 84
+    },
+    {
+      "line": 277,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 85,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（なんで喘いでんだこいつッ！？）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 278,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 279,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（なんで喘いでんだこいつッ！？）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 85
+    },
+    {
+      "line": 280,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 86,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふぁっ……%usernameusernameuserna%っ、だめ……！\n声……出ちゃう……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/44"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 281,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 282,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "ふぁっ……<user>っ、だめ……！\n声……出ちゃう……！",
+      "voice": "50004902/44",
+      "layout": "",
+      "sourceFrameOrder": 86
+    },
+    {
+      "line": 283,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 87,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや俺何も触ってないんだが……！？\nた、頼むから静かにしてくれ……！",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 284,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 285,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "いや俺何も触ってないんだが……！？\nた、頼むから静かにしてくれ……！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 87
+    },
+    {
+      "line": 286,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 88,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……くうっ……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/45"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 287,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 288,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "ん……くうっ……！",
+      "voice": "50004902/45",
+      "layout": "",
+      "sourceFrameOrder": 88
+    },
+    {
+      "line": 289,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 89,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "白奈は必死に唇を嚙みながら、\nじっとりと濡れた瞳でこちらを見上げてくる。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 290,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 291,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "白奈は必死に唇を嚙みながら、\nじっとりと濡れた瞳でこちらを見上げてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 89
+    },
+    {
+      "line": 292,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 90,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "%usernameusernameuserna%……どうしよう……\nずっと、お腹の奥、熱くて……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/46"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 293,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 294,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "<user>……どうしよう……\nずっと、お腹の奥、熱くて……",
+      "voice": "50004902/46",
+      "layout": "",
+      "sourceFrameOrder": 90
+    },
+    {
+      "line": 295,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 91,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "見られるかもしれないって、そういうスリルを楽しみながら……\nエッチしてたはずなのに……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/47"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 296,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 297,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "見られるかもしれないって、そういうスリルを楽しみながら……\nエッチしてたはずなのに……",
+      "voice": "50004902/47",
+      "layout": "",
+      "sourceFrameOrder": 91
+    },
+    {
+      "line": 298,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 92,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "本当に誰かが来て……こんな風に逃げ隠れて……\n大事なところ丸出しで……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/48"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 299,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 300,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "本当に誰かが来て……こんな風に逃げ隠れて……\n大事なところ丸出しで……！",
+      "voice": "50004902/48",
+      "layout": "",
+      "sourceFrameOrder": 92
+    },
+    {
+      "line": 301,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 93,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "割れ目から……あなたの精子を垂らしたまま、息をひそめてる……\nそう思ったら……身体の奥が、キュンキュン疼いて……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/49"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 302,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 303,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "割れ目から……あなたの精子を垂らしたまま、息をひそめてる……\nそう思ったら……身体の奥が、キュンキュン疼いて……！",
+      "voice": "50004902/49",
+      "layout": "",
+      "sourceFrameOrder": 93
+    },
+    {
+      "line": 304,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 94,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（嘘だろ……こんな状況で、さらに発情してるのか！？）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 305,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 306,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（嘘だろ……こんな状況で、さらに発情してるのか！？）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 94
+    },
+    {
+      "line": 307,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 95,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ……ふぁっ……！　お腹の中の、白いの……！\nドバドバって、こぼれちゃう……！",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/50"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 308,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 309,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "あっ……ふぁっ……！　お腹の中の、白いの……！\nドバドバって、こぼれちゃう……！",
+      "voice": "50004902/50",
+      "layout": "",
+      "sourceFrameOrder": 95
+    },
+    {
+      "line": 310,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 96,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "膣内から零れ落ちないよう、白奈が必死に力むのが分かった、が……\n彼女の割れ目からは、とめどなく俺の精液が地面に落ちていく。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 311,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 312,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "膣内から零れ落ちないよう、白奈が必死に力むのが分かった、が……\n彼女の割れ目からは、とめどなく俺の精液が地面に落ちていく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 96
+    },
+    {
+      "line": 313,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 97,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……っ、こんな風に垂らしちゃって……\nわたし、とってもえっち……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/51"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 314,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 315,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "……っ、こんな風に垂らしちゃって……\nわたし、とってもえっち……",
+      "voice": "50004902/51",
+      "layout": "",
+      "sourceFrameOrder": 97
+    },
+    {
+      "line": 316,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 98,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "おまんこも、ドロドロで……触らなくても、\nぐちゅぐちゅって音、響いちゃいそう……",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/52"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 317,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 318,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "おまんこも、ドロドロで……触らなくても、\nぐちゅぐちゅって音、響いちゃいそう……",
+      "voice": "50004902/52",
+      "layout": "",
+      "sourceFrameOrder": 98
+    },
+    {
+      "line": 319,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 99,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（た、頼むから、あんまり煽らないでくれ……！\nこっちだって勃起しっぱなしで、限界なんだよ……！）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 320,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 321,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（た、頼むから、あんまり煽らないでくれ……！\nこっちだって勃起しっぱなしで、限界なんだよ……！）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 99
+    },
+    {
+      "line": 322,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 100,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――そうこうしているうちに、気づけば足音も話し声も、\n随分と遠くへと過ぎ去っていった。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 323,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 324,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "――そうこうしているうちに、気づけば足音も話し声も、\n随分と遠くへと過ぎ去っていった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 100
+    },
+    {
+      "line": 325,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 101,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ふうっ、なんとか、やり過ごせたな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 326,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 327,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……ふうっ、なんとか、やり過ごせたな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 101
+    },
+    {
+      "line": 328,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 102,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁっ……はぁっ……もう、いいよね……？",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/53"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 329,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 330,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "はぁっ……はぁっ……もう、いいよね……？",
+      "voice": "50004902/53",
+      "layout": "",
+      "sourceFrameOrder": 102
+    },
+    {
+      "line": 331,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 103,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……白奈？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 332,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 333,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……白奈？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 103
+    },
+    {
+      "line": 334,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 104,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "見れば白奈は蕩け切った瞳でこちらを見つめ、\n淫臭を振りまきながらもじもじと腰をくねらせている。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 335,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 336,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "見れば白奈は蕩け切った瞳でこちらを見つめ、\n淫臭を振りまきながらもじもじと腰をくねらせている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 104
+    },
+    {
+      "line": 337,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 105,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ねえ……%usernameusernameuserna%……\nもう誰もいないよね……？",
+            "SpeakerName": "白奈",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50004902/54"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "104302s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 338,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 339,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "白奈",
+      "text": "ねえ……<user>……\nもう誰もいないよね……？",
+      "voice": "50004902/54",
+      "layout": "",
+      "sourceFrameOrder": 105
+    },
+    {
+      "line": 340,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 106,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……白奈が今日一番の興奮をしているのは、\n火を見るよりも明らかだった。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 341,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 342,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "……白奈が今日一番の興奮をしているのは、\n火を見るよりも明らかだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 106
+    },
+    {
+      "line": 343,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 107,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（俺は、開けてはならない扉を\n開けてしまったのかもしれない……）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 344,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 345,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（俺は、開けてはならない扉を\n開けてしまったのかもしれない……）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 107
+    },
+    {
+      "line": 346,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 108,
+        "sceneId": 50005002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "白奈が肉棒に手を伸ばしてくるのを見ながら、\n俺はそう戦慄するのだった。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300023",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300023",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 347,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 348,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "白奈が肉棒に手を伸ばしてくるのを見ながら、\n俺はそう戦慄するのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 108
+    },
+    {
+      "line": 349,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "runtime": "Muv-Luv Girls Garden native-frame interpreter with official Spine WebGL 4.2",
+    "availability": "playable",
+    "source": "用户采集的网页版原始档案",
+    "sourceFrameCount": 108,
+    "branchGraph": {
+      "occurrences": 0,
+      "branchMasterIds": [],
+      "uniqueBranchMasterIds": []
+    }
+  }
+}

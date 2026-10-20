@@ -50,12 +50,14 @@
           "c114301/Shy": "../../assets/muvluv/audio/voice/e3c981d63408a7f4bb266c45e9ccfb06.ogg",
           "c106301/Surprised": "../../assets/muvluv/audio/voice/d57b93ecae9b36c45a3b38f0f06e269d.ogg",
           "c114301/Happiness": "../../assets/muvluv/audio/voice/f1f57d42435dd3f4fb05d71807e3b271.ogg",
+          "c100301/Surprised_2": "../../assets/muvluv/audio/voice/5b959acccf89cd7458e958f36dd54354.ogg",
           "c116301/Laugh": "../../assets/muvluv/audio/voice/ac3b73e359ef86f43b722240319d703c.ogg",
           "c100301/Confused": "../../assets/muvluv/audio/voice/d5975996b4bf4a0478d08b3348c73995.ogg",
           "c110301/Laugh": "../../assets/muvluv/audio/voice/487e2666d1bae1a4d97f0307b6e52d4f.ogg",
           "c114301/Apology": "../../assets/muvluv/audio/voice/06bae005861069446acebbcd15365d8a.ogg",
           "c110301/Confused": "../../assets/muvluv/audio/voice/fc99337e353884640b5d63dca5f81339.ogg",
           "c104301/Confused": "../../assets/muvluv/audio/voice/0dad25e200a4842449d90ecdeb719011.ogg",
+          "c100301/Confused_2": "../../assets/muvluv/audio/voice/b302d8ca3abfde048aa9e3f5bac5ac14.ogg",
           "c106301/Confused_3": "../../assets/muvluv/audio/voice/40027dcea87d3dc47b103ec87eeffa0c.ogg"
         },
         "bgvoice": {},
@@ -5437,11 +5439,11 @@
     },
     {
       "line": 255,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "める",
       "text": "<user>さんとアニスさんが\n見つかったって本当ですか！？",
-      "voice": "",
+      "voice": "c100301/Surprised_2",
       "layout": "",
       "sourceFrameOrder": 71
     },
@@ -8086,11 +8088,11 @@
     },
     {
       "line": 369,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "める",
       "text": "メイズシフターの襲撃で、\n会場もかなり壊されちゃいましたからね……",
-      "voice": "",
+      "voice": "c100301/Confused_2",
       "layout": "",
       "sourceFrameOrder": 102
     },

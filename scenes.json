@@ -2256,6 +2256,78 @@
     "preloaded": false
   },
   {
+    "id": "10310101",
+    "title": "戦いのあと",
+    "rootUrl": "./public/scene/10310101/",
+    "sceneUrl": "./public/scene/10310101/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10310201",
+    "title": "各校区の様子",
+    "rootUrl": "./public/scene/10310201/",
+    "sceneUrl": "./public/scene/10310201/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10310301",
+    "title": "進む復興",
+    "rootUrl": "./public/scene/10310301/",
+    "sceneUrl": "./public/scene/10310301/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10310401",
+    "title": "ここに居たい意志",
+    "rootUrl": "./public/scene/10310401/",
+    "sceneUrl": "./public/scene/10310401/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10320101",
+    "title": "コトハを追って",
+    "rootUrl": "./public/scene/10320101/",
+    "sceneUrl": "./public/scene/10320101/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10320201",
+    "title": "コトハの責任",
+    "rootUrl": "./public/scene/10320201/",
+    "sceneUrl": "./public/scene/10320201/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10320301",
+    "title": "決闘の掟",
+    "rootUrl": "./public/scene/10320301/",
+    "sceneUrl": "./public/scene/10320301/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10320401",
+    "title": "この想いの落ち着くところ",
+    "rootUrl": "./public/scene/10320401/",
+    "sceneUrl": "./public/scene/10320401/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10320501",
+    "title": "新たなる兆し",
+    "rootUrl": "./public/scene/10320501/",
+    "sceneUrl": "./public/scene/10320501/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
     "id": "20010101",
     "title": "はみ出し者チーム",
     "rootUrl": "./public/scene/20010101/",
@@ -3480,6 +3552,14 @@
     "preloaded": false
   },
   {
+    "id": "72000001",
+    "title": "海の向こうの来訪者",
+    "rootUrl": "./public/scene/72000001/",
+    "sceneUrl": "./public/scene/72000001/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
     "id": "40000101",
     "title": "めるの手料理",
     "rootUrl": "./public/scene/40000101/",
@@ -4184,6 +4264,22 @@
     "preloaded": false
   },
   {
+    "id": "40008901",
+    "title": "皆で勝つために",
+    "rootUrl": "./public/scene/40008901/",
+    "sceneUrl": "./public/scene/40008901/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40009001",
+    "title": "はじめてのきもち",
+    "rootUrl": "./public/scene/40009001/",
+    "sceneUrl": "./public/scene/40009001/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
     "id": "40009101",
     "title": "未来の光景",
     "rootUrl": "./public/scene/40009101/",
@@ -4220,6 +4316,22 @@
     "title": "新たなる力",
     "rootUrl": "./public/scene/40009501/",
     "sceneUrl": "./public/scene/40009501/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40009601",
+    "title": "夜空に想いを馳せて",
+    "rootUrl": "./public/scene/40009601/",
+    "sceneUrl": "./public/scene/40009601/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40009701",
+    "title": "ありがとう",
+    "rootUrl": "./public/scene/40009701/",
+    "sceneUrl": "./public/scene/40009701/scene.json",
     "storyType": "character",
     "preloaded": false
   },
@@ -4596,6 +4708,30 @@
     "title": "世界は今、新たな道を描いて",
     "rootUrl": "./public/scene/50004801/",
     "sceneUrl": "./public/scene/50004801/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005001",
+    "title": "最大の幸運は",
+    "rootUrl": "./public/scene/50005001/",
+    "sceneUrl": "./public/scene/50005001/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005101",
+    "title": "コトハの居場所",
+    "rootUrl": "./public/scene/50005101/",
+    "sceneUrl": "./public/scene/50005101/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005201",
+    "title": "取り返した学園生活",
+    "rootUrl": "./public/scene/50005201/",
+    "sceneUrl": "./public/scene/50005201/scene.json",
     "storyType": "memory",
     "preloaded": false
   },
@@ -7640,6 +7776,70 @@
     "preloaded": false
   },
   {
+    "id": "61071001",
+    "title": "久しぶりの教室",
+    "rootUrl": "./public/scene/61071001/",
+    "sceneUrl": "./public/scene/61071001/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61071002",
+    "title": "どちらを選ぶべきか",
+    "rootUrl": "./public/scene/61071002/",
+    "sceneUrl": "./public/scene/61071002/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61071003",
+    "title": "屋上での昼下がり",
+    "rootUrl": "./public/scene/61071003/",
+    "sceneUrl": "./public/scene/61071003/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61071004",
+    "title": "花壇が気になる",
+    "rootUrl": "./public/scene/61071004/",
+    "sceneUrl": "./public/scene/61071004/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61072001",
+    "title": "鉢合わせ",
+    "rootUrl": "./public/scene/61072001/",
+    "sceneUrl": "./public/scene/61072001/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61072002",
+    "title": "食堂の定食クオリティ",
+    "rootUrl": "./public/scene/61072002/",
+    "sceneUrl": "./public/scene/61072002/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61072003",
+    "title": "屋上での遭遇",
+    "rootUrl": "./public/scene/61072003/",
+    "sceneUrl": "./public/scene/61072003/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61072004",
+    "title": "マンツーマンレッスン？",
+    "rootUrl": "./public/scene/61072004/",
+    "sceneUrl": "./public/scene/61072004/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
     "id": "30010101",
     "title": "深淵への潜航",
     "rootUrl": "./public/scene/30010101/",
@@ -7828,6 +8028,14 @@
     "title": "天鎖封祀",
     "rootUrl": "./public/scene/71000009/",
     "sceneUrl": "./public/scene/71000009/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "71000010",
+    "title": "自由への意志",
+    "rootUrl": "./public/scene/71000010/",
+    "sceneUrl": "./public/scene/71000010/scene.json",
     "storyType": "main",
     "preloaded": false
   },
@@ -8536,6 +8744,22 @@
     "preloaded": false
   },
   {
+    "id": "40008902",
+    "title": "皆で勝つために",
+    "rootUrl": "./public/scene/40008902/",
+    "sceneUrl": "./public/scene/40008902/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40009002",
+    "title": "はじめてのきもち",
+    "rootUrl": "./public/scene/40009002/",
+    "sceneUrl": "./public/scene/40009002/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
     "id": "40009102",
     "title": "未来の光景",
     "rootUrl": "./public/scene/40009102/",
@@ -8572,6 +8796,22 @@
     "title": "新たなる力",
     "rootUrl": "./public/scene/40009502/",
     "sceneUrl": "./public/scene/40009502/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40009602",
+    "title": "夜空に想いを馳せて",
+    "rootUrl": "./public/scene/40009602/",
+    "sceneUrl": "./public/scene/40009602/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40009702",
+    "title": "ありがとう",
+    "rootUrl": "./public/scene/40009702/",
+    "sceneUrl": "./public/scene/40009702/scene.json",
     "storyType": "character",
     "preloaded": false
   },
@@ -8948,6 +9188,30 @@
     "title": "世界は今、新たな道を描いて",
     "rootUrl": "./public/scene/50004802/",
     "sceneUrl": "./public/scene/50004802/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005002",
+    "title": "最大の幸運は",
+    "rootUrl": "./public/scene/50005002/",
+    "sceneUrl": "./public/scene/50005002/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005102",
+    "title": "コトハの居場所",
+    "rootUrl": "./public/scene/50005102/",
+    "sceneUrl": "./public/scene/50005102/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005202",
+    "title": "取り返した学園生活",
+    "rootUrl": "./public/scene/50005202/",
+    "sceneUrl": "./public/scene/50005202/scene.json",
     "storyType": "memory",
     "preloaded": false
   }

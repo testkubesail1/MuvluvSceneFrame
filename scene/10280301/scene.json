@@ -521,7 +521,7 @@
           "kind": "cockpit",
           "sourceAssetId": "500301",
           "resolvedAssetId": "500301",
-          "addressableKey": "SBES/500301",
+          "addressableKey": "SBCV/500301",
           "skeleton": "../../assets/muvluv/cockpit/500301/500301.json",
           "atlas": "../../assets/muvluv/cockpit/500301/500301.atlas",
           "textureBase": "../../assets/muvluv/cockpit/500301/",

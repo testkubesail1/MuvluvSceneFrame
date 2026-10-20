@@ -1,0 +1,5940 @@
+{
+  "id": "40009002",
+  "title": "はじめてのきもち",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "40009002",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-80256.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-80256.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-80256.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-80256.png",
+      "backgrounds": {
+        "80256": "../../assets/muvluv/backgrounds/background-80256.png",
+        "c110303": "../../assets/muvluv/backgrounds/adultIllustration-c110303.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10008": "../../assets/muvluv/audio/bgm/10008.ogg",
+          "10022": "../../assets/muvluv/audio/bgm/10022.ogg",
+          "10014": "../../assets/muvluv/audio/bgm/10014.ogg"
+        },
+        "voice": {
+          "40009002/1": "../../assets/muvluv/audio/voice/e2ac002e05419504cbb28c964cc018df.ogg",
+          "40009002/2": "../../assets/muvluv/audio/voice/7caf8b3fd52fe824786bf2f7ae1d40b2.ogg",
+          "40009002/3": "../../assets/muvluv/audio/voice/6259df7e124487644aa96e566983b0f1.ogg",
+          "40009002/4": "../../assets/muvluv/audio/voice/95a8211fbf865334b8d18942fd43d648.ogg",
+          "40009002/5": "../../assets/muvluv/audio/voice/39329040f34584740a00a8233f1e50c1.ogg",
+          "40009002/6": "../../assets/muvluv/audio/voice/bd9bf01ae4cfa25428ac17538b4acb00.ogg",
+          "40009002/7": "../../assets/muvluv/audio/voice/2da0b56468b200d4facc5d7ab7ad7711.ogg",
+          "40009002/8": "../../assets/muvluv/audio/voice/e41db04dbca32b24586b5209c420eeb5.ogg",
+          "40009002/9": "../../assets/muvluv/audio/voice/9de930a49d451f745a24a331b4b07719.ogg",
+          "40009002/10": "../../assets/muvluv/audio/voice/7dca057e0fbffd04a80acdee7f57b881.ogg",
+          "40009002/11": "../../assets/muvluv/audio/voice/e171370c4988c8d4ebfe063246cb189e.ogg",
+          "40009002/12": "../../assets/muvluv/audio/voice/98857392490cf1e459c4f0fdcd400225.ogg",
+          "40009002/13": "../../assets/muvluv/audio/voice/e2add401601d54c449e5173bc7f05e1f.ogg",
+          "40009002/14": "../../assets/muvluv/audio/voice/a0780e0219275b640ae0e76262e6a6df.ogg",
+          "40009002/15": "../../assets/muvluv/audio/voice/dee6a239df935324d85a0774cfe901ea.ogg",
+          "40009002/16": "../../assets/muvluv/audio/voice/dffe4b4cd1a18304cacb51d2ad4dbdda.ogg",
+          "40009002/17": "../../assets/muvluv/audio/voice/8fc8cd70a1404974dbdaf0ab02b5f0c7.ogg",
+          "40009002/18": "../../assets/muvluv/audio/voice/c75176453e8c67242809b50fd4fb44bc.ogg",
+          "40009002/19": "../../assets/muvluv/audio/voice/63693f7f596576f42a9a562876ba4d2d.ogg",
+          "40009002/20": "../../assets/muvluv/audio/voice/b502b29f1ac327546a58296cc989bad6.ogg",
+          "40009002/21": "../../assets/muvluv/audio/voice/36a24430ef012f8409dd8bae23b639dd.ogg",
+          "40009002/22": "../../assets/muvluv/audio/voice/d8533cfc78949474d9312b2d7515ccdb.ogg",
+          "40009002/23": "../../assets/muvluv/audio/voice/f0f20d7690b942145b083c96fbcf4b3d.ogg",
+          "40009002/24": "../../assets/muvluv/audio/voice/bfde7940beccf0345adb65eec9ea4586.ogg",
+          "40009002/25": "../../assets/muvluv/audio/voice/4a45ffe22c2e3b642b2c3c140ac3430d.ogg",
+          "40009002/26": "../../assets/muvluv/audio/voice/7c1eefa0bf67eb84ab512dfe90e8503d.ogg",
+          "40009002/27": "../../assets/muvluv/audio/voice/491a88975ebb72844bb1336a0fdeb422.ogg",
+          "40009002/28": "../../assets/muvluv/audio/voice/b01e00f9eeae7d8488cb64a06c28969c.ogg",
+          "40009002/29": "../../assets/muvluv/audio/voice/5347b68ee9448a749bef795dac2d598b.ogg",
+          "40009002/30": "../../assets/muvluv/audio/voice/e8e0b3fdf2957dd49a08c3e98b84fab6.ogg",
+          "40009002/31": "../../assets/muvluv/audio/voice/22a3e1d19e11f00489086409171b38f3.ogg",
+          "40009002/32": "../../assets/muvluv/audio/voice/4601f3cf23d306b43a9cf260f5e5a30d.ogg",
+          "40009002/33": "../../assets/muvluv/audio/voice/10f1ac2ae2364ee43948cc6ec06e7d54.ogg",
+          "40009002/34": "../../assets/muvluv/audio/voice/417e58c0122907b43a27f093a0523b0f.ogg",
+          "40009002/35": "../../assets/muvluv/audio/voice/ebed5a4f19e64cc41a664d7aeb532132.ogg",
+          "40009002/36": "../../assets/muvluv/audio/voice/0867dacd252333644908c425b792bf1f.ogg",
+          "40009002/37": "../../assets/muvluv/audio/voice/8be5354818cc5f84394a5a9324c84d5e.ogg",
+          "40009002/38": "../../assets/muvluv/audio/voice/18b04f3f783b01f408e33dbe3e5d81b9.ogg",
+          "40009002/39": "../../assets/muvluv/audio/voice/438a97c702ff4b448ad312db50f8ae2b.ogg",
+          "40009002/40": "../../assets/muvluv/audio/voice/a57092652e3e78a40a6b969bc3c281dd.ogg",
+          "40009002/41": "../../assets/muvluv/audio/voice/b8d05780a412bfe428d237b4d26bc0fb.ogg",
+          "40009002/42": "../../assets/muvluv/audio/voice/c4d6b2afd1be2e64388bf30b8886ac18.ogg",
+          "40009002/43": "../../assets/muvluv/audio/voice/a57315a242564c440a469a4538005fb7.ogg",
+          "40009002/44": "../../assets/muvluv/audio/voice/04133b32d67f39240bf04486d8d8eebf.ogg",
+          "40009002/45": "../../assets/muvluv/audio/voice/319021d2ae7658040950b6a0e540d8a6.ogg",
+          "40009002/46": "../../assets/muvluv/audio/voice/2729ba4504810ab4aafdfb9548abfa93.ogg",
+          "40009002/47": "../../assets/muvluv/audio/voice/0a1a2a6f12349d54e81b1a68778ffda5.ogg",
+          "40009002/48": "../../assets/muvluv/audio/voice/8a558b3403c2ed649a9460fdafb56dec.ogg",
+          "40009002/49": "../../assets/muvluv/audio/voice/3bbdea78c4cc1b14db9700597039d951.ogg",
+          "40009002/50": "../../assets/muvluv/audio/voice/bbe1b4c2037e7c24bb2b98961ddfe8cc.ogg",
+          "40009002/51": "../../assets/muvluv/audio/voice/07e2a853792586b44894dca44252a64c.ogg",
+          "40009002/52": "../../assets/muvluv/audio/voice/dd22e6d8210122441a6fa99cd091f7e4.ogg",
+          "40009002/53": "../../assets/muvluv/audio/voice/c18480e4c3818784aa411bff4f0ba07e.ogg"
+        },
+        "bgvoice": {
+          "40009002/54": "../../assets/muvluv/audio/bgvoice/6f13661a62e507d4babb8ac75aa976e7.ogg",
+          "40009002/55": "../../assets/muvluv/audio/bgvoice/19ced521286d7b24188b593e51066888.ogg"
+        },
+        "se": {
+          "huh": "../../assets/muvluv/audio/se/huh.ogg",
+          "hush": "../../assets/muvluv/audio/se/hush.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "110303s": {
+          "key": "110303s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/110303s/110303s.json",
+          "atlas": "../../assets/muvluv/spine/110303s/110303s.atlas",
+          "textureBase": "../../assets/muvluv/spine/110303s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "c110303": {
+          "key": "c110303",
+          "kind": "adultSpine",
+          "skeleton": "../../assets/muvluv/spine/c110303/c110303.json",
+          "atlas": "../../assets/muvluv/spine/c110303/c110303.atlas",
+          "textureBase": "../../assets/muvluv/spine/c110303/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {
+        "c110303": "c110303"
+      }
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10008"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（今日も調整やら何やらで慌ただしかった……\nまあ、準備をしすぎるってことはないからな……）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（今日も調整やら何やらで慌ただしかった……\nまあ、準備をしすぎるってことはないからな……）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（ひとまずは夜の番もないし、\nゆっくりさせてもらうことにしよう）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 8,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（ひとまずは夜の番もないし、\nゆっくりさせてもらうことにしよう）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 9,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "と、思っていたその時――"
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 10,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 11,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "と、思っていたその時――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 12,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……%usernameusernameuserna%、入ってもいい？",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/1"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008",
+            "SoundEffect": "huh"
+          },
+          "HiddenCharacter": {
+            "AssetId": "110303s",
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008",
+          "SoundEffect": "huh"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 13,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-5"
+    },
+    {
+      "line": 14,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 15,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "……<user>、入ってもいい？",
+      "voice": "40009002/1",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 16,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん？　ユリアか、いいぞ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 17,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 18,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ん？　ユリアか、いいぞ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 19,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……遅くに、急に、ごめんね？",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "110303s",
+            "X": -15000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 2000,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 2000,
+            "MovePathEase": 3,
+            "MoveImmediately": 1
+          },
+          "Character2": {
+            "MoveImmediately": 1
+          },
+          "Character3": {
+            "MoveImmediately": 1
+          },
+          "Character4": {
+            "MoveImmediately": 1
+          },
+          "Character5": {
+            "MoveImmediately": 1
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "110303s",
+            "X": -15000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 2000,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 2000,
+            "MovePathEase": 3,
+            "MoveImmediately": 1
+          },
+          {
+            "MoveImmediately": 1
+          },
+          {
+            "MoveImmediately": 1
+          },
+          {
+            "MoveImmediately": 1
+          },
+          {
+            "MoveImmediately": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 20,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 21,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "……遅くに、急に、ごめんね？",
+      "voice": "40009002/2",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 22,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "別に構わないさ。どうしたんだ？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 23,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 24,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "別に構わないさ。どうしたんだ？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 25,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その、私……%usernameusernameuserna%と、え、えっちしたくて。",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/3"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 950,
+            "MovePathXs": [
+              0,
+              500,
+              -500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 950
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 950,
+            "MovePathXs": [
+              0,
+              500,
+              -500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 950
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 26,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 27,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "その、私……<user>と、え、えっちしたくて。",
+      "voice": "40009002/3",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 28,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（……ユリアが言い淀むなんて珍しいな。\n普段ならもっと元気よく、気持ち良くなるために誘ってくるのに）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 29,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 30,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（……ユリアが言い淀むなんて珍しいな。\n普段ならもっと元気よく、気持ち良くなるために誘ってくるのに）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10
+    },
+    {
+      "line": 31,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もちろん、俺は大歓迎だ。\nしかし、そっちは大丈夫なのか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 32,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 33,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "もちろん、俺は大歓迎だ。\nしかし、そっちは大丈夫なのか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11
+    },
+    {
+      "line": 34,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "大丈夫って……何が？",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/4"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 35,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-12"
+    },
+    {
+      "line": 36,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 37,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "大丈夫って……何が？",
+      "voice": "40009002/4",
+      "layout": "",
+      "sourceFrameOrder": 12
+    },
+    {
+      "line": 38,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "今日の昼、様子が変だったし……しいて言えば今もだ。\n普段のお前ならもっと――",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 39,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 40,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "今日の昼、様子が変だったし……しいて言えば今もだ。\n普段のお前ならもっと――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 13
+    },
+    {
+      "line": 41,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "普段とは、違うから……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/5"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 42,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-14"
+    },
+    {
+      "line": 43,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 44,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "普段とは、違うから……",
+      "voice": "40009002/5",
+      "layout": "",
+      "sourceFrameOrder": 14
+    },
+    {
+      "line": 45,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "え？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 46,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 47,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "え？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 15
+    },
+    {
+      "line": 48,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ユリアは頬を赤らめたまま、俺に静かに歩み寄ってくる。"
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "HasMove": 1,
+            "MoveScale": 1800,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -21800
+            ],
+            "MovePathDuration": 800,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "HasMove": 1,
+            "MoveScale": 1800,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -21800
+            ],
+            "MovePathDuration": 800,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 49,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 50,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ユリアは頬を赤らめたまま、俺に静かに歩み寄ってくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16
+    },
+    {
+      "line": 51,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "気持ち良くなりたいから、じゃなくて……私……\n%usernameusernameuserna%と繋がりたいの……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/6"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 52,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 53,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "気持ち良くなりたいから、じゃなくて……私……\n<user>と繋がりたいの……",
+      "voice": "40009002/6",
+      "layout": "",
+      "sourceFrameOrder": 17
+    },
+    {
+      "line": 54,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こんな私、ヘンかな……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/7"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 55,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-18"
+    },
+    {
+      "line": 56,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 57,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "こんな私、ヘンかな……",
+      "voice": "40009002/7",
+      "layout": "",
+      "sourceFrameOrder": 18
+    },
+    {
+      "line": 58,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……変なもんか。さあ、こっちにおいで。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 4
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 4
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 59,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 60,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……変なもんか。さあ、こっちにおいで。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19
+    },
+    {
+      "line": 61,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………うん。",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/8"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "AssetId": "80256",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "80256",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "110303s",
+            "X": 0,
+            "Y": -21800,
+            "Scale": 1800,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 62,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 63,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "…………うん。",
+      "voice": "40009002/8",
+      "layout": "",
+      "sourceFrameOrder": 20
+    },
+    {
+      "line": 64,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "しおらしく、いつになく『女』の顔をしたユリアを、\n優しくベッドに横たえた――"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 65,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 66,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "しおらしく、いつになく『女』の顔をしたユリアを、\n優しくベッドに横たえた――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 21
+    },
+    {
+      "line": 67,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……っ、ねえ、%usernameusernameuserna%。\nそんなにじっと見られると、恥ずかしいよ……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/9"
+            ],
+            "Speakers": [
+              0
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "ColorType": 1,
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeType": 2,
+            "FadeInDuration": 500,
+            "FadeWaitDuration": 100,
+            "FadeOutDuration": 1000,
+            "FadeTiming": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "ColorType": 1,
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeType": 2,
+          "FadeInDuration": 500,
+          "FadeWaitDuration": 100,
+          "FadeOutDuration": 1000,
+          "FadeTiming": 0
+        },
+        "characters": [],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 68,
+      "type": "bgmStop"
+    },
+    {
+      "line": 69,
+      "type": "bgmPlay",
+      "cue": "10022"
+    },
+    {
+      "line": 70,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 71,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "……っ、ねえ、<user>。\nそんなにじっと見られると、恥ずかしいよ……",
+      "voice": "40009002/9",
+      "layout": "",
+      "sourceFrameOrder": 22
+    },
+    {
+      "line": 72,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "でも……離れないで。私の手を、離さないで。\n私の全部をあげるから、%usernameusernameuserna%のこともちょうだい？",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/10"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 73,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 74,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "でも……離れないで。私の手を、離さないで。\n私の全部をあげるから、<user>のこともちょうだい？",
+      "voice": "40009002/10",
+      "layout": "",
+      "sourceFrameOrder": 23
+    },
+    {
+      "line": 75,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "今俺が組み敷いているのは、本当にユリアなのか――"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 76,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 77,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "今俺が組み敷いているのは、本当にユリアなのか――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 24
+    },
+    {
+      "line": 78,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そんな失礼な思考がよぎるほどに、\n彼女は恥じらいを見せつつ、切なげに甘い吐息を漏らす。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 79,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 80,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そんな失礼な思考がよぎるほどに、\n彼女は恥じらいを見せつつ、切なげに甘い吐息を漏らす。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25
+    },
+    {
+      "line": 81,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "私はもう、準備できちゃってて……いつでも、いいから。\n%usernameusernameuserna%の好きなタイミングで……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/11"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 82,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 83,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "私はもう、準備できちゃってて……いつでも、いいから。\n<user>の好きなタイミングで……",
+      "voice": "40009002/11",
+      "layout": "",
+      "sourceFrameOrder": 26
+    },
+    {
+      "line": 84,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ごめん。やっぱり、違うかも。\n私……私、早く%usernameusernameuserna%のことを感じたい……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/12"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 85,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 86,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "……ごめん。やっぱり、違うかも。\n私……私、早く<user>のことを感じたい……",
+      "voice": "40009002/12",
+      "layout": "",
+      "sourceFrameOrder": 27
+    },
+    {
+      "line": 87,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "普段とは違う態度で、\n濡れた視線と共に誘い文句を放つユリア。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 88,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 89,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "普段とは違う態度で、\n濡れた視線と共に誘い文句を放つユリア。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 28
+    },
+    {
+      "line": 90,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その言葉に、俺は静かに頷いて腰を沈めていった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeOutDuration": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeOutDuration": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 91,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 92,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その言葉に、俺は静かに頷いて腰を沈めていった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 29
+    },
+    {
+      "line": 93,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "WaitAnimation": 1
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "WaitAnimation": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 94,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あんっ……！　入って、きた……っ！\n%usernameusernameuserna%のが……私の中にっ……！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/13"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 2
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 2
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 95,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 96,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "あんっ……！　入って、きた……っ！\n<user>のが……私の中にっ……！",
+      "voice": "40009002/13",
+      "layout": "",
+      "sourceFrameOrder": 31
+    },
+    {
+      "line": 97,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んぁっ……すごい熱いっ……！\n私の中、埋め尽くされちゃってるっ……！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/14"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 2
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 2
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 98,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 99,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "んぁっ……すごい熱いっ……！\n私の中、埋め尽くされちゃってるっ……！",
+      "voice": "40009002/14",
+      "layout": "",
+      "sourceFrameOrder": 32
+    },
+    {
+      "line": 100,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "蕩けた顔でこちらを見上げてくるユリア。\nその瞳に映る甘い光に、ぐらりと思考が溶ける。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 2
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 2
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 101,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 102,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "蕩けた顔でこちらを見上げてくるユリア。\nその瞳に映る甘い光に、ぐらりと思考が溶ける。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 33
+    },
+    {
+      "line": 103,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁっ……ねえ、%usernameusernameuserna%……気持ちいい？\n私の、お腹の奥……びくびくしてるの、分かる……？",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/15"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 2
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 2
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 104,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 105,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "はぁっ……ねえ、<user>……気持ちいい？\n私の、お腹の奥……びくびくしてるの、分かる……？",
+      "voice": "40009002/15",
+      "layout": "",
+      "sourceFrameOrder": 34
+    },
+    {
+      "line": 106,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "今ね、すっごく嬉しくて……ドキドキして……\nこれまでのエッチと全然違うんだ……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/16"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 2
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 2
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 107,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 108,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "今ね、すっごく嬉しくて……ドキドキして……\nこれまでのエッチと全然違うんだ……",
+      "voice": "40009002/16",
+      "layout": "",
+      "sourceFrameOrder": 35
+    },
+    {
+      "line": 109,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 36,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんだか、私と%usernameusernameuserna%が、もっと深くで繋がって……\nひとつに溶け合っちゃってるみたいで……それでね……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/17"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 2
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 2
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 110,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 111,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "なんだか、私と<user>が、もっと深くで繋がって……\nひとつに溶け合っちゃってるみたいで……それでね……",
+      "voice": "40009002/17",
+      "layout": "",
+      "sourceFrameOrder": 36
+    },
+    {
+      "line": 112,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 37,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ぎゅっと強く手を握ってくるユリアは、言葉にせずとも、\nこちらが動き始めるのを求めていた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 2,
+            "FadeOutDuration": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 2,
+          "FadeOutDuration": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 113,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 114,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ぎゅっと強く手を握ってくるユリアは、言葉にせずとも、\nこちらが動き始めるのを求めていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 37
+    },
+    {
+      "line": 115,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 38,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺は彼女の白い手を握り返し、\n締めあげてくる狭い膣内の中で、陰茎をゆっくり往復させ始める。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/54",
+            "AdultStillAnimationType": 3,
+            "WaitAnimation": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/54",
+          "AdultStillAnimationType": 3,
+          "WaitAnimation": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 116,
+      "type": "bgvPlay",
+      "cue": "40009002/54"
+    },
+    {
+      "line": 117,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 118,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺は彼女の白い手を握り返し、\n締めあげてくる狭い膣内の中で、陰茎をゆっくり往復させ始める。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 38
+    },
+    {
+      "line": 119,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 39,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んああっ……！　はぁっ、あっ、んんっ！　あっ……！\nす、ご……っ、奥まで、届いてるよぉっ……！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/18"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 120,
+      "type": "bgvStop"
+    },
+    {
+      "line": 121,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 122,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "んああっ……！　はぁっ、あっ、んんっ！　あっ……！\nす、ご……っ、奥まで、届いてるよぉっ……！",
+      "voice": "40009002/18",
+      "layout": "",
+      "sourceFrameOrder": 39
+    },
+    {
+      "line": 123,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 40,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "うあっ……ふあっ……だ、だめっ……！\nお腹のナカ、ゾクゾクしちゃって、止まらない……！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/19"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 124,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 125,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "うあっ……ふあっ……だ、だめっ……！\nお腹のナカ、ゾクゾクしちゃって、止まらない……！",
+      "voice": "40009002/19",
+      "layout": "",
+      "sourceFrameOrder": 40
+    },
+    {
+      "line": 126,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 41,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ユリアの膣内はあまりにもキツく、\n常に絶頂しているのではないかと思ってしまうほど締め付けてくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/54",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/54",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 127,
+      "type": "bgvPlay",
+      "cue": "40009002/54"
+    },
+    {
+      "line": 128,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 129,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ユリアの膣内はあまりにもキツく、\n常に絶頂しているのではないかと思ってしまうほど締め付けてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 41
+    },
+    {
+      "line": 130,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 42,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それだけでなく、ピストンのたびに揺れる乳房も、\nずっとこちらを見つめる情欲に濡れた瞳も――すべてが本能を刺激する。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/54",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/54",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 131,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 132,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "それだけでなく、ピストンのたびに揺れる乳房も、\nずっとこちらを見つめる情欲に濡れた瞳も――すべてが本能を刺激する。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 42
+    },
+    {
+      "line": 133,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 43,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、あっ、あっ……んううっ！　まだ、ゆっくりなのに……！\n出し入れされるたびに……頭、真っ白になっちゃう……！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/20"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 134,
+      "type": "bgvStop"
+    },
+    {
+      "line": 135,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 136,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "あっ、あっ、あっ……んううっ！　まだ、ゆっくりなのに……！\n出し入れされるたびに……頭、真っ白になっちゃう……！",
+      "voice": "40009002/20",
+      "layout": "",
+      "sourceFrameOrder": 43
+    },
+    {
+      "line": 137,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 44,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "前より、ずっと、ずっと……っ！\n私のナカに、%usernameusernameuserna%を感じるよっ……！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/21"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 138,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 139,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "前より、ずっと、ずっと……っ！\n私のナカに、<user>を感じるよっ……！",
+      "voice": "40009002/21",
+      "layout": "",
+      "sourceFrameOrder": 44
+    },
+    {
+      "line": 140,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 45,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……今日のユリアは、本当にいつもと違う。\n今までにないぐらい『女』として見てしまう。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/54",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/54",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 141,
+      "type": "bgvPlay",
+      "cue": "40009002/54"
+    },
+    {
+      "line": 142,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 143,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "……今日のユリアは、本当にいつもと違う。\n今までにないぐらい『女』として見てしまう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 45
+    },
+    {
+      "line": 144,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 46,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "決戦を前にした昂ぶりがそうさせるのか――いや違う。\n今目の前で、少女が、羽化の時を迎えているのだ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/54",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/54",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 145,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 146,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "決戦を前にした昂ぶりがそうさせるのか――いや違う。\n今目の前で、少女が、羽化の時を迎えているのだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 46
+    },
+    {
+      "line": 147,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 47,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ねえ……%usernameusernameuserna%……っ！\n私のこと……もっと見て……っ！　私だけを……見て……っ！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/22"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 148,
+      "type": "bgvStop"
+    },
+    {
+      "line": 149,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 150,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "ねえ……<user>……っ！\n私のこと……もっと見て……っ！　私だけを……見て……っ！",
+      "voice": "40009002/22",
+      "layout": "",
+      "sourceFrameOrder": 47
+    },
+    {
+      "line": 151,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 48,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "私も……っ！　もう、%usernameusernameuserna%のことしか、\n考えられないからぁっ……！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/23"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 152,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 153,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "私も……っ！　もう、<user>のことしか、\n考えられないからぁっ……！",
+      "voice": "40009002/23",
+      "layout": "",
+      "sourceFrameOrder": 48
+    },
+    {
+      "line": 154,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 49,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だから%usernameusernameuserna%も、んうっ！　私に、夢中になってっ！\n私のナカで、私のこと、大好きになって……っ！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/24"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 155,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 156,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "だから<user>も、んうっ！　私に、夢中になってっ！\n私のナカで、私のこと、大好きになって……っ！",
+      "voice": "40009002/24",
+      "layout": "",
+      "sourceFrameOrder": 49
+    },
+    {
+      "line": 157,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 50,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "嬌声混じりの切実な叫びが脳髄を激しく揺さぶり、\n俺の腰をいっそう激しく突き動かさせる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/54",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/54",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 158,
+      "type": "bgvPlay",
+      "cue": "40009002/54"
+    },
+    {
+      "line": 159,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 160,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "嬌声混じりの切実な叫びが脳髄を激しく揺さぶり、\n俺の腰をいっそう激しく突き動かさせる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 50
+    },
+    {
+      "line": 161,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 51,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ！　あっ、あっ、あううぅっ！\n速く、なったぁ……っ！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/25"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 162,
+      "type": "bgvStop"
+    },
+    {
+      "line": 163,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 164,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "あっ！　あっ、あっ、あううぅっ！\n速く、なったぁ……っ！",
+      "voice": "40009002/25",
+      "layout": "",
+      "sourceFrameOrder": 51
+    },
+    {
+      "line": 165,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 52,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あんっ！　す、すごいよぉっ！　あんっ、あっ、はあっ……！\n奥、ごりごり、されてるっ！　もっと、もっとしてぇっ……！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/26"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 166,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 167,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "あんっ！　す、すごいよぉっ！　あんっ、あっ、はあっ……！\n奥、ごりごり、されてるっ！　もっと、もっとしてぇっ……！",
+      "voice": "40009002/26",
+      "layout": "",
+      "sourceFrameOrder": 52
+    },
+    {
+      "line": 168,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 53,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "私のこと……っ！　求めてっ！　あっあっ、んんんっ！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/27"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 169,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 170,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "私のこと……っ！　求めてっ！　あっあっ、んんんっ！",
+      "voice": "40009002/27",
+      "layout": "",
+      "sourceFrameOrder": 53
+    },
+    {
+      "line": 171,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 54,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ユリアが身体を大きく震わせると同時に、\nただでさえ狭い膣がぎゅっと締め付けを強くする。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/54",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/54",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 172,
+      "type": "bgvPlay",
+      "cue": "40009002/54"
+    },
+    {
+      "line": 173,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 174,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ユリアが身体を大きく震わせると同時に、\nただでさえ狭い膣がぎゅっと締め付けを強くする。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 54
+    },
+    {
+      "line": 175,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 55,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "慣れ親しんだはずの彼女の内側は、\nまるで初めて侵入したように新鮮な刺激と快感を与えてきていた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/54",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/54",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 176,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 177,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "慣れ親しんだはずの彼女の内側は、\nまるで初めて侵入したように新鮮な刺激と快感を与えてきていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 55
+    },
+    {
+      "line": 178,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 56,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あはっ……%usernameusernameuserna%……っ！\n私……私ね……気付いちゃったの……っ！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/28"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 179,
+      "type": "bgvStop"
+    },
+    {
+      "line": 180,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 181,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "あはっ……<user>……っ！\n私……私ね……気付いちゃったの……っ！",
+      "voice": "40009002/28",
+      "layout": "",
+      "sourceFrameOrder": 56
+    },
+    {
+      "line": 182,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 57,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "身体の繋がりだけじゃ……嫌だったんだ……っ！\n%usernameusernameuserna%の心も……全部……欲しかったの……っ！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/29"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 183,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 184,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "身体の繋がりだけじゃ……嫌だったんだ……っ！\n<user>の心も……全部……欲しかったの……っ！",
+      "voice": "40009002/29",
+      "layout": "",
+      "sourceFrameOrder": 57
+    },
+    {
+      "line": 185,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 58,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "歓喜に満ちた女の声と部屋に響く淫らな水音に、\n下腹部の内側が煮えていく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/54",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/54",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 186,
+      "type": "bgvPlay",
+      "cue": "40009002/54"
+    },
+    {
+      "line": 187,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 188,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "歓喜に満ちた女の声と部屋に響く淫らな水音に、\n下腹部の内側が煮えていく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 58
+    },
+    {
+      "line": 189,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 59,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "握った手から伝わる温度に、\nそのまま脳をぐずぐずにされているようだった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/54",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/54",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 190,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 191,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "握った手から伝わる温度に、\nそのまま脳をぐずぐずにされているようだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 59
+    },
+    {
+      "line": 192,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 60,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "心の伴った行為は、これほどまでに互いを狂わせるのか――\n俺の方も、理性が吹き飛びそうになる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/54",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/54",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 193,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 194,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "心の伴った行為は、これほどまでに互いを狂わせるのか――\n俺の方も、理性が吹き飛びそうになる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 60
+    },
+    {
+      "line": 195,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 61,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "おかしくなっちゃう……っ！\n%usernameusernameuserna%の熱いので……っ！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/30"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 196,
+      "type": "bgvStop"
+    },
+    {
+      "line": 197,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 198,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "おかしくなっちゃう……っ！\n<user>の熱いので……っ！",
+      "voice": "40009002/30",
+      "layout": "",
+      "sourceFrameOrder": 61
+    },
+    {
+      "line": 199,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 62,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "私の中が……全部満たされてく……っ！\nあぁ……ふあっ、あ、ああぁぁ……！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/31"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 200,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 201,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "私の中が……全部満たされてく……っ！\nあぁ……ふあっ、あ、ああぁぁ……！",
+      "voice": "40009002/31",
+      "layout": "",
+      "sourceFrameOrder": 62
+    },
+    {
+      "line": 202,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 63,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "呼気を混ぜ合いながら、俺はもっと深く、一番奥へと、\nパンパンに膨れた亀頭を何度も叩きつける。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/54",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/54",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 203,
+      "type": "bgvPlay",
+      "cue": "40009002/54"
+    },
+    {
+      "line": 204,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 205,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "呼気を混ぜ合いながら、俺はもっと深く、一番奥へと、\nパンパンに膨れた亀頭を何度も叩きつける。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 63
+    },
+    {
+      "line": 206,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 64,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "私っ……自分がこんなに……欲張りだったなんて……\n知らなかったよ……っ！　ああっ……！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/32"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 207,
+      "type": "bgvStop"
+    },
+    {
+      "line": 208,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 209,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "私っ……自分がこんなに……欲張りだったなんて……\n知らなかったよ……っ！　ああっ……！",
+      "voice": "40009002/32",
+      "layout": "",
+      "sourceFrameOrder": 64
+    },
+    {
+      "line": 210,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 65,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "温度も……息づかいも……全部、独り占めしたい……っ！\nもっと私を%usernameusernameuserna%でいっぱいにして……っ！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/33"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 211,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 212,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "温度も……息づかいも……全部、独り占めしたい……っ！\nもっと私を<user>でいっぱいにして……っ！",
+      "voice": "40009002/33",
+      "layout": "",
+      "sourceFrameOrder": 65
+    },
+    {
+      "line": 213,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 66,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その言葉に、腰の奥から何かがぐっとせり上がってくるのを感じた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/54",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/54",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 214,
+      "type": "bgvPlay",
+      "cue": "40009002/54"
+    },
+    {
+      "line": 215,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 216,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その言葉に、腰の奥から何かがぐっとせり上がってくるのを感じた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 66
+    },
+    {
+      "line": 217,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 67,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もう後先を考えることもなく、俺は全身を使って、\nユリアの最奥を汚すため必死に腰を振る。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/55",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/55",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 218,
+      "type": "bgvStop"
+    },
+    {
+      "line": 219,
+      "type": "bgvPlay",
+      "cue": "40009002/55"
+    },
+    {
+      "line": 220,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 221,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "もう後先を考えることもなく、俺は全身を使って、\nユリアの最奥を汚すため必死に腰を振る。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 67
+    },
+    {
+      "line": 222,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 68,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ……あぁぁっ……！　%usernameusernameuserna%……っ！\nそう……っ、そうやって激しくして……っ！　私を狂わせて……っ！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/34"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 223,
+      "type": "bgvStop"
+    },
+    {
+      "line": 224,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 225,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "あっ……あぁぁっ……！　<user>……っ！\nそう……っ、そうやって激しくして……っ！　私を狂わせて……っ！",
+      "voice": "40009002/34",
+      "layout": "",
+      "sourceFrameOrder": 68
+    },
+    {
+      "line": 226,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 69,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いっぱいに、私の中全部全部全部！\n全部埋めて、頭真っ白にしてぇ……っ！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/35"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 227,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 228,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "いっぱいに、私の中全部全部全部！\n全部埋めて、頭真っ白にしてぇ……っ！",
+      "voice": "40009002/35",
+      "layout": "",
+      "sourceFrameOrder": 69
+    },
+    {
+      "line": 229,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 70,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、ああ、ああっ！　きちゃう、すごいのきちゃう……！\n一緒、一緒がいいっ！　一緒にぃっ……！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/36"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 230,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 231,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "あっ、ああ、ああっ！　きちゃう、すごいのきちゃう……！\n一緒、一緒がいいっ！　一緒にぃっ……！",
+      "voice": "40009002/36",
+      "layout": "",
+      "sourceFrameOrder": 70
+    },
+    {
+      "line": 232,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 71,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "溢れ出した感情が奔流となって二人を飲み込み、\n高まり続ける熱の中で互いを求め合う。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/55",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/55",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 233,
+      "type": "bgvPlay",
+      "cue": "40009002/55"
+    },
+    {
+      "line": 234,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 235,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "溢れ出した感情が奔流となって二人を飲み込み、\n高まり続ける熱の中で互いを求め合う。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 71
+    },
+    {
+      "line": 236,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 72,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "相手が限界を迎えつつあるのが手に取るように分かるし、\n向こうも同じように、こちらのことを分かっている。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/55",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/55",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 237,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 238,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "相手が限界を迎えつつあるのが手に取るように分かるし、\n向こうも同じように、こちらのことを分かっている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 72
+    },
+    {
+      "line": 239,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 73,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んあぁぁっ……！　だめ……っ、もう……限界……っ！\n%usernameusernameuserna%……っ、いっしょに……いこ……っ！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/37"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 240,
+      "type": "bgvStop"
+    },
+    {
+      "line": 241,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 242,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "んあぁぁっ……！　だめ……っ、もう……限界……っ！\n<user>……っ、いっしょに……いこ……っ！",
+      "voice": "40009002/37",
+      "layout": "",
+      "sourceFrameOrder": 73
+    },
+    {
+      "line": 243,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 74,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "感情と熱量が同時にピークを迎え、\n俺は彼女を強く抱き締めながら最奥を貫く。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/55",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/55",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 244,
+      "type": "bgvPlay",
+      "cue": "40009002/55"
+    },
+    {
+      "line": 245,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 246,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "感情と熱量が同時にピークを迎え、\n俺は彼女を強く抱き締めながら最奥を貫く。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 74
+    },
+    {
+      "line": 247,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 75,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "波打つ膣が激しく締めつけ、弾けるようにして達すると同時、\n俺は彼女の最も穢れない場所に熱い昂ぶりを解き放ち――"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40009002/55",
+            "AdultStillAnimationType": 3,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40009002/55",
+          "AdultStillAnimationType": 3,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 248,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 249,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "波打つ膣が激しく締めつけ、弾けるようにして達すると同時、\n俺は彼女の最も穢れない場所に熱い昂ぶりを解き放ち――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 75
+    },
+    {
+      "line": 250,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 76,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あああぁぁぁあああぁぁぁっ！\nイクッ、イッ、くうぅううぅううぅぅ！",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/38"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "FadeOutDuration": 1000,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "FadeOutDuration": 1000,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 251,
+      "type": "bgvStop"
+    },
+    {
+      "line": 252,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 253,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "あああぁぁぁあああぁぁぁっ！\nイクッ、イッ、くうぅううぅううぅぅ！",
+      "voice": "40009002/38",
+      "layout": "",
+      "sourceFrameOrder": 76
+    },
+    {
+      "line": 254,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 77,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 5,
+            "WaitAnimation": 1,
+            "FadeType": 1,
+            "FadeFlashCount": 3,
+            "FadeFlashDuration": 50,
+            "FadeInDuration": 2000,
+            "FadeWaitDuration": 1200,
+            "FadeOutDuration": -1,
+            "FadeTiming": 1
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 5,
+          "WaitAnimation": 1,
+          "FadeType": 1,
+          "FadeFlashCount": 3,
+          "FadeFlashDuration": 50,
+          "FadeInDuration": 2000,
+          "FadeWaitDuration": 1200,
+          "FadeOutDuration": -1,
+          "FadeTiming": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 255,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 78,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んんぁぁぁっ……！！　ひぅ……っ、ん、ふぁああぁぁ……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/39"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 7,
+            "FadeType": 1,
+            "FadeOutDuration": 2000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 7,
+          "FadeType": 1,
+          "FadeOutDuration": 2000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 256,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 257,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "んんぁぁぁっ……！！　ひぅ……っ、ん、ふぁああぁぁ……",
+      "voice": "40009002/39",
+      "layout": "",
+      "sourceFrameOrder": 78
+    },
+    {
+      "line": 258,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 79,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "激しい波が去ったあと、\n俺はゆっくりとユリアの膣内から自身のモノを引き抜いた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 7
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 7
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 259,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 260,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "激しい波が去ったあと、\n俺はゆっくりとユリアの膣内から自身のモノを引き抜いた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 79
+    },
+    {
+      "line": 261,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 80,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はあっ……はあっ……\nすごかった……ね……私……まだ、クラクラする……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/40"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 7
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 7
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 262,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 263,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "はあっ……はあっ……\nすごかった……ね……私……まだ、クラクラする……",
+      "voice": "40009002/40",
+      "layout": "",
+      "sourceFrameOrder": 80
+    },
+    {
+      "line": 264,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 81,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "%usernameusernameuserna%の心臓……\nすっごく早くて……私とおそろいだね……ふふっ……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/41"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 7
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 7
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 265,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 266,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "<user>の心臓……\nすっごく早くて……私とおそろいだね……ふふっ……",
+      "voice": "40009002/41",
+      "layout": "",
+      "sourceFrameOrder": 81
+    },
+    {
+      "line": 267,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 82,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んっ、はぁっ……\nまだ……胸のドキドキが……全然おさまってくれない……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/42"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 7
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 7
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 268,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 269,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "んっ、はぁっ……\nまだ……胸のドキドキが……全然おさまってくれない……",
+      "voice": "40009002/42",
+      "layout": "",
+      "sourceFrameOrder": 82
+    },
+    {
+      "line": 270,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 83,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "呼吸を整えようと深く息を吸い込みながらも、\nユリアは愛おしそうに俺の首元へ顔を摺り寄せてくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 7
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 7
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 271,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 272,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "呼吸を整えようと深く息を吸い込みながらも、\nユリアは愛おしそうに俺の首元へ顔を摺り寄せてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 83
+    },
+    {
+      "line": 273,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 84,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "自身の心臓の拍動が、身体を動かしたからなのか、\nユリアから伝わる体温のせいなのか、もう分からない。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 7
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 7
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 274,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 275,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "自身の心臓の拍動が、身体を動かしたからなのか、\nユリアから伝わる体温のせいなのか、もう分からない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 84
+    },
+    {
+      "line": 276,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 85,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "身体の奥も……胸の中も……あたたかくて……すごく幸せ……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/43"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c110303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 7
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c110303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 7
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 277,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 278,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "身体の奥も……胸の中も……あたたかくて……すごく幸せ……",
+      "voice": "40009002/43",
+      "layout": "",
+      "sourceFrameOrder": 85
+    },
+    {
+      "line": 279,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 86,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "息をゆっくりと吐きながら、\n俺は枕をぎゅっと抱えているユリアの隣に横たわった。"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 280,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 281,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "息をゆっくりと吐きながら、\n俺は枕をぎゅっと抱えているユリアの隣に横たわった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 86
+    },
+    {
+      "line": 282,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 87,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……ふふっ、なあに……？\nそんなにじっと見つめられたら……恥ずかしいよ……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/44"
+            ],
+            "Speakers": [
+              0
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "ColorType": 1,
+            "BgmAssetId": "10014",
+            "FadeType": 2,
+            "FadeInDuration": 500,
+            "FadeWaitDuration": 100,
+            "FadeOutDuration": 1000,
+            "FadeTiming": 0,
+            "X": 225000,
+            "Y": 0,
+            "Scale": 1500
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "ColorType": 1,
+          "BgmAssetId": "10014",
+          "FadeType": 2,
+          "FadeInDuration": 500,
+          "FadeWaitDuration": 100,
+          "FadeOutDuration": 1000,
+          "FadeTiming": 0,
+          "X": 225000,
+          "Y": 0,
+          "Scale": 1500
+        },
+        "characters": [],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 283,
+      "type": "bgmStop"
+    },
+    {
+      "line": 284,
+      "type": "bgmPlay",
+      "cue": "10014"
+    },
+    {
+      "line": 285,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 286,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "ん……ふふっ、なあに……？\nそんなにじっと見つめられたら……恥ずかしいよ……",
+      "voice": "40009002/44",
+      "layout": "",
+      "sourceFrameOrder": 87
+    },
+    {
+      "line": 287,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 88,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺の視線に気付いたユリアは、上気した顔を枕にうずめながら、\n嬉しそうに目を細めた。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014",
+            "X": 225000,
+            "Y": 0,
+            "Scale": 1500
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014",
+          "X": 225000,
+          "Y": 0,
+          "Scale": 1500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 288,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 289,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺の視線に気付いたユリアは、上気した顔を枕にうずめながら、\n嬉しそうに目を細めた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 88
+    },
+    {
+      "line": 290,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 89,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ねえ……%usernameusernameuserna%……\n最初にえっちした時のこと……覚えてる……？",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/45"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014",
+            "X": 225000,
+            "Y": 0,
+            "Scale": 1500
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014",
+          "X": 225000,
+          "Y": 0,
+          "Scale": 1500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 291,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 292,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "ねえ……<user>……\n最初にえっちした時のこと……覚えてる……？",
+      "voice": "40009002/45",
+      "layout": "",
+      "sourceFrameOrder": 89
+    },
+    {
+      "line": 293,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 90,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、もちろん覚えてるぞ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014",
+            "X": 225000,
+            "Y": 0,
+            "Scale": 1500
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014",
+          "X": 225000,
+          "Y": 0,
+          "Scale": 1500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 294,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 295,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ、もちろん覚えてるぞ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 90
+    },
+    {
+      "line": 296,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 91,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あの時は……なんか勢いというか、ノリみたいな感じだったよね。",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/46"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014",
+            "X": 225000,
+            "Y": 0,
+            "Scale": 1500
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014",
+          "X": 225000,
+          "Y": 0,
+          "Scale": 1500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 297,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 298,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "あの時は……なんか勢いというか、ノリみたいな感じだったよね。",
+      "voice": "40009002/46",
+      "layout": "",
+      "sourceFrameOrder": 91
+    },
+    {
+      "line": 299,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 92,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "でも……今日は全然違ったよ。私の心も……\n%usernameusernameuserna%の触れ方も……ぜんぶ。",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/47"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014",
+            "X": 225000,
+            "Y": 0,
+            "Scale": 1500
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014",
+          "X": 225000,
+          "Y": 0,
+          "Scale": 1500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 300,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 301,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "でも……今日は全然違ったよ。私の心も……\n<user>の触れ方も……ぜんぶ。",
+      "voice": "40009002/47",
+      "layout": "",
+      "sourceFrameOrder": 92
+    },
+    {
+      "line": 302,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 93,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（……本当に今日のユリアは、\n艶やかで、色っぽくて……心臓に悪い……）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014",
+            "X": 225000,
+            "Y": 0,
+            "Scale": 1500,
+            "HasMove": 1,
+            "MoveDuration": 900,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 900
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014",
+          "X": 225000,
+          "Y": 0,
+          "Scale": 1500,
+          "HasMove": 1,
+          "MoveDuration": 900,
+          "MoveScale": 1000,
+          "MoveScaleDuration": 900
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 303,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 304,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（……本当に今日のユリアは、\n艶やかで、色っぽくて……心臓に悪い……）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 93
+    },
+    {
+      "line": 305,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 94,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "前はね、気持ちいいだけ……っていうか、不思議な感覚だったの。\nでも今日は……胸の奥がずっと甘くて、苦しくて……熱くて。",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/48"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014",
+            "Scale": 1000
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014",
+          "Scale": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 306,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 307,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "前はね、気持ちいいだけ……っていうか、不思議な感覚だったの。\nでも今日は……胸の奥がずっと甘くて、苦しくて……熱くて。",
+      "voice": "40009002/48",
+      "layout": "",
+      "sourceFrameOrder": 94
+    },
+    {
+      "line": 308,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 95,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "手が触れるたびに……なんか意味もなく、\n泣きたくなっちゃうくらいだった。あ、悲しいとかじゃないよ。",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/49"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 309,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 310,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "手が触れるたびに……なんか意味もなく、\n泣きたくなっちゃうくらいだった。あ、悲しいとかじゃないよ。",
+      "voice": "40009002/49",
+      "layout": "",
+      "sourceFrameOrder": 95
+    },
+    {
+      "line": 311,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 96,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ねえ……私……変わったかな……？\n少しは、可愛くなれた……？",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/50"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 312,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 313,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "ねえ……私……変わったかな……？\n少しは、可愛くなれた……？",
+      "voice": "40009002/50",
+      "layout": "",
+      "sourceFrameOrder": 96
+    },
+    {
+      "line": 314,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 97,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お前は……最初から、ずっと可愛かった。\nでも今日は、出会ってから一番きれいで、魅力的だったよ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 315,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 316,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "お前は……最初から、ずっと可愛かった。\nでも今日は、出会ってから一番きれいで、魅力的だったよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 97
+    },
+    {
+      "line": 317,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 98,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "も、もう……そういうことをサラッと言って……\nそっか、皆これに困らされてるんだなあ……",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/51"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 318,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 319,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "も、もう……そういうことをサラッと言って……\nそっか、皆これに困らされてるんだなあ……",
+      "voice": "40009002/51",
+      "layout": "",
+      "sourceFrameOrder": 98
+    },
+    {
+      "line": 320,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 99,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "何事かに納得した様子で、数度うなずいた後。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 321,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 322,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "何事かに納得した様子で、数度うなずいた後。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 99
+    },
+    {
+      "line": 323,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 100,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ユリアは枕を抱える手に少しだけ力を込めると、\nじっとまっすぐ俺の目を見つめてきた。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 324,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 325,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ユリアは枕を抱える手に少しだけ力を込めると、\nじっとまっすぐ俺の目を見つめてきた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 100
+    },
+    {
+      "line": 326,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 101,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "%usernameusernameuserna%……私ね、いつまでも子どもじゃないよ。",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/52"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 327,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 328,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "<user>……私ね、いつまでも子どもじゃないよ。",
+      "voice": "40009002/52",
+      "layout": "",
+      "sourceFrameOrder": 101
+    },
+    {
+      "line": 329,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 102,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "え……？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 330,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 331,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "え……？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 102
+    },
+    {
+      "line": 332,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 103,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふふっ……なんでもないの。\n今は……もう十分幸せにしてもらったから。",
+            "SpeakerName": "ユリア",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40009002/53"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "110303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 333,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 334,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ユリア",
+      "text": "ふふっ……なんでもないの。\n今は……もう十分幸せにしてもらったから。",
+      "voice": "40009002/53",
+      "layout": "",
+      "sourceFrameOrder": 103
+    },
+    {
+      "line": 335,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 104,
+        "sceneId": 40009002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そう言って満足そうに微笑むユリアの瞳には、\n少しだけ大人びた、静かな熱が宿っているのだった。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c110303",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c110303",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 336,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 337,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そう言って満足そうに微笑むユリアの瞳には、\n少しだけ大人びた、静かな熱が宿っているのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 104
+    },
+    {
+      "line": 338,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "runtime": "Muv-Luv Girls Garden native-frame interpreter with official Spine WebGL 4.2",
+    "availability": "playable",
+    "source": "用户采集的网页版原始档案",
+    "sourceFrameCount": 104,
+    "branchGraph": {
+      "occurrences": 0,
+      "branchMasterIds": [],
+      "uniqueBranchMasterIds": []
+    }
+  }
+}

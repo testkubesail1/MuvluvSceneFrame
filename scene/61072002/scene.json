@@ -1,0 +1,2748 @@
+{
+  "id": "61072002",
+  "title": "食堂の定食クオリティ",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "61072002",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-30032.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-30032.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-30032.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-30032.png",
+      "backgrounds": {
+        "30032": "../../assets/muvluv/backgrounds/background-30032.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10001": "../../assets/muvluv/audio/bgm/10001.ogg"
+        },
+        "voice": {
+          "c154301/CallOut": "../../assets/muvluv/audio/voice/f3a8c658228451146877b106c3f89d9e.ogg",
+          "c154301/Anger_2": "../../assets/muvluv/audio/voice/980d6f65ef585e84280b2129bd51ab50.ogg",
+          "c154301/Surprised_2": "../../assets/muvluv/audio/voice/3d44ec07669a76943b3d66c97d102cf1.ogg",
+          "c154301/Sadness_2": "../../assets/muvluv/audio/voice/28f5a53e7fa7d284e9b15e16b1e828a0.ogg",
+          "c154301/Happiness_2": "../../assets/muvluv/audio/voice/a76784b3a5082bf40a97295956497702.ogg"
+        },
+        "bgvoice": {},
+        "se": {
+          "gasp": "../../assets/muvluv/audio/se/gasp.ogg",
+          "surprise": "../../assets/muvluv/audio/se/surprise.ogg",
+          "sigh": "../../assets/muvluv/audio/se/sigh.ogg",
+          "grump": "../../assets/muvluv/audio/se/grump.ogg",
+          "rage": "../../assets/muvluv/audio/se/rage.ogg",
+          "whoosh": "../../assets/muvluv/audio/se/whoosh.ogg",
+          "laugh": "../../assets/muvluv/audio/se/laugh.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "154302s": {
+          "key": "154302s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/154302s/154302s.json",
+          "atlas": "../../assets/muvluv/spine/154302s/154302s.atlas",
+          "textureBase": "../../assets/muvluv/spine/154302s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": true,
+      "index": "../../assets/muvluv/screen_effects/index.json",
+      "effects": [
+        "ADV_Swing"
+      ],
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "anchor": "Center"
+    },
+    "muvluv": {
+      "backgroundSpines": {}
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10001"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ねぇ、ちょっといい？",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "c154301/CallOut"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001",
+            "SoundEffect": "gasp"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 9,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001",
+          "SoundEffect": "gasp"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 9,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "soundEffect",
+      "cue": "gasp",
+      "tag": "frame-2"
+    },
+    {
+      "line": 5,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 6,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "ねぇ、ちょっといい？",
+      "voice": "c154301/CallOut",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 7,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "食事をしようと定食片手に空いている席を探していると、\nコトハに声をかけられた。"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 8,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 9,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "食事をしようと定食片手に空いている席を探していると、\nコトハに声をかけられた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 10,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんだ、どうした？\n食堂の使い方がわからない――ってわけじゃないよな？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 11,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 12,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "なんだ、どうした？\n食堂の使い方がわからない――ってわけじゃないよな？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 13,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "目の前のテーブルを見ると、\nコトハの前には食べかけのミックスフライ定食が置かれている。"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 14,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 15,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "目の前のテーブルを見ると、\nコトハの前には食べかけのミックスフライ定食が置かれている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 16,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "見ればわかるでしょ。普通に使えてるわよ。\nそれより、この料理は何なのよ！",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 17,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-6"
+    },
+    {
+      "line": 18,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 19,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "見ればわかるでしょ。普通に使えてるわよ。\nそれより、この料理は何なのよ！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 20,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんだ、『シェフを呼べ！』とでも言いたいのか？\n今日のシェフなら向こうのおばちゃんがそうだぞ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 21,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 22,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "なんだ、『シェフを呼べ！』とでも言いたいのか？\n今日のシェフなら向こうのおばちゃんがそうだぞ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 23,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 61072002,
+        "branchId": 6119601,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "違うわよ！　作った人がどうこうじゃなくて、\n私が言いたいのはこの料理そのものについてよ！",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "c154301/Anger_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 24,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-8"
+    },
+    {
+      "line": 25,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 26,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "違うわよ！　作った人がどうこうじゃなくて、\n私が言いたいのはこの料理そのものについてよ！",
+      "voice": "c154301/Anger_2",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 27,
+      "type": "choice",
+      "branchMasterId": 6119601,
+      "branchType": 3,
+      "requiresSelection": false,
+      "sourceFrameOrder": 8,
+      "options": [
+        {
+          "id": 61196011,
+          "text": "ちょっと味見させてくれ",
+          "isSelectSuccess": true,
+          "sceneBranchSelectAffectionMasterId": 1543021
+        },
+        {
+          "id": 61196012,
+          "text": "食べられないものでもあったのか？",
+          "isSelectSuccess": false,
+          "sceneBranchSelectAffectionMasterId": 1543022
+        }
+      ]
+    },
+    {
+      "line": 28,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196012,
+        "configuration": {
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 29,
+      "type": "bgmPlay",
+      "cue": "10001",
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 30,
+      "type": "bgvStop",
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 31,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196012,
+        "configuration": {
+          "Phrase": {
+            "Text": "食べられないものでもあったのか？　好き嫌いはよくないぞ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 32,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 33,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "食べられないものでもあったのか？　好き嫌いはよくないぞ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 34,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196012,
+        "configuration": {
+          "Phrase": {
+            "Text": "保護者みたいなこと言ってんじゃないわよ。\nそうじゃなくて、ここの料理……なんでこんなに安くて美味しいのよ！",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "c154301/Anger_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 1500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11500,
+              -11000
+            ],
+            "MovePathDuration": 1500
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 1500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11500,
+              -11000
+            ],
+            "MovePathDuration": 1500
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 35,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-11",
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 36,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 37,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "保護者みたいなこと言ってんじゃないわよ。\nそうじゃなくて、ここの料理……なんでこんなに安くて美味しいのよ！",
+      "voice": "c154301/Anger_2",
+      "layout": "",
+      "sourceFrameOrder": 11,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 38,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196012,
+        "configuration": {
+          "Phrase": {
+            "Text": "……美味いならいいんじゃないか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 39,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 40,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……美味いならいいんじゃないか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 12,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 41,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196012,
+        "configuration": {
+          "Phrase": {
+            "Text": "いいけど、よくないのよ！　こんな値段でこんなものが食べられるって\n知ってたら、双頭の斧のみんなにもお弁当とか――",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001",
+            "SoundEffect": "grump"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 14
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 14
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 42,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-13",
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 43,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 44,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "いいけど、よくないのよ！　こんな値段でこんなものが食べられるって\n知ってたら、双頭の斧のみんなにもお弁当とか――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 13,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 45,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196012,
+        "configuration": {
+          "Phrase": {
+            "Text": "何やら悔やんでいる様子のコトハ。\n昔の苦い思い出でも思い出しているのだろう。"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 46,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 47,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "何やら悔やんでいる様子のコトハ。\n昔の苦い思い出でも思い出しているのだろう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 14,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 48,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196012,
+        "configuration": {
+          "Phrase": {
+            "Text": "……えっと、大変だったな？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 49,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 50,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……えっと、大変だったな？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 15,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 51,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196012,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺は、一口食べるごとに悔しがるコトハを労わるために、\n俺の定食についていたデザートをそっと差し出したのだった。"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 52,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 53,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺は、一口食べるごとに悔しがるコトハを労わるために、\n俺の定食についていたデザートをそっと差し出したのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196012
+    },
+    {
+      "line": 54,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 55,
+      "type": "bgmPlay",
+      "cue": "10001",
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 56,
+      "type": "bgvStop",
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 57,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんだ、味でもおかしいのか？　ちょっと味見させてくれ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 58,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 59,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "なんだ、味でもおかしいのか？　ちょっと味見させてくれ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 18,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 60,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ！？　何するのよ！　私のフライ！",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "c154301/Surprised_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 950,
+            "MovePathXs": [
+              0,
+              500,
+              -500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 950
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 950,
+            "MovePathXs": [
+              0,
+              500,
+              -500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 950
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 61,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-19",
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 62,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 63,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "あっ！？　何するのよ！　私のフライ！",
+      "voice": "c154301/Surprised_2",
+      "layout": "",
+      "sourceFrameOrder": 19,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 64,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "……うん、いつも通り美味いが。何が不満なんだ？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 65,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 66,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……うん、いつも通り美味いが。何が不満なんだ？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 67,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "誰も不満だなんて言ってないでしょ！　値段も味も大満足よ！\nむしろなんでこんなにいいもの食べてるのかって言いたかっただけよ！",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "c154301/Anger_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001",
+            "SoundEffect": "rage"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 0
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001",
+          "SoundEffect": "rage"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 68,
+      "type": "soundEffect",
+      "cue": "rage",
+      "tag": "frame-21",
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 69,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 70,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "誰も不満だなんて言ってないでしょ！　値段も味も大満足よ！\nむしろなんでこんなにいいもの食べてるのかって言いたかっただけよ！",
+      "voice": "c154301/Anger_2",
+      "layout": "",
+      "sourceFrameOrder": 21,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 71,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんだ、それならそうと早く言えばよかっただろ。\nてっきり何か不満があるのかと思ってたぞ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 72,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 73,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "なんだ、それならそうと早く言えばよかっただろ。\nてっきり何か不満があるのかと思ってたぞ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 22,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 74,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "……不満があるとすれば、私のフライを食べたあんたに対してだけよ！",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001",
+            "SoundEffect": "rage"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001",
+          "SoundEffect": "rage"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 75,
+      "type": "soundEffect",
+      "cue": "rage",
+      "tag": "frame-23",
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 76,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 77,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "……不満があるとすれば、私のフライを食べたあんたに対してだけよ！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 23,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 78,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "悪い悪い。代わりにこれをやるから許してくれ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 79,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 80,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "悪い悪い。代わりにこれをやるから許してくれ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 24,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 81,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "言いながら、俺は自分の刺身定食の皿から、\n付け合わせのわさびをそっと分けてやる。"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 82,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 83,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "言いながら、俺は自分の刺身定食の皿から、\n付け合わせのわさびをそっと分けてやる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 84,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "……これは、宣戦布告と受け取っていいのよね？",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "c154301/Sadness_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001",
+            "SoundEffect": "rage"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 0
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001",
+          "SoundEffect": "rage"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 85,
+      "type": "soundEffect",
+      "cue": "rage",
+      "tag": "frame-26",
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 86,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 87,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "……これは、宣戦布告と受け取っていいのよね？",
+      "voice": "c154301/Sadness_2",
+      "layout": "",
+      "sourceFrameOrder": 26,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 88,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "コトハの目が据わっている。"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 89,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 90,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "コトハの目が据わっている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 27,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 91,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "だとしたら、どうする――",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 92,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 93,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "だとしたら、どうする――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 28,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 94,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10001",
+            "ScreenAssetIds": [
+              "ADV_Swing"
+            ],
+            "SoundEffect": "whoosh"
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10001",
+          "ScreenAssetIds": [
+            "ADV_Swing"
+          ],
+          "SoundEffect": "whoosh"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 95,
+      "type": "soundEffect",
+      "cue": "whoosh",
+      "tag": "frame-29",
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 96,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "――ああっ！？\nお、俺の刺身が……！？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30032",
+            "ColorType": 1,
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "ColorType": 1,
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 97,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 98,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "――ああっ！？\nお、俺の刺身が……！？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 30,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 99,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "つい、面白がってコトハを挑発すると、\n目にもとまらぬ速さでメインの刺身を奪われた。"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 100,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 101,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "つい、面白がってコトハを挑発すると、\n目にもとまらぬ速さでメインの刺身を奪われた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 31,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 102,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "油断大敵ね。\nこれでも食べ物の奪い合いには慣れてるのよ。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "c154301/Happiness_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001",
+            "SoundEffect": "laugh"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001",
+          "SoundEffect": "laugh"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 103,
+      "type": "soundEffect",
+      "cue": "laugh",
+      "tag": "frame-32",
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 104,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 105,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "油断大敵ね。\nこれでも食べ物の奪い合いには慣れてるのよ。",
+      "voice": "c154301/Happiness_2",
+      "layout": "",
+      "sourceFrameOrder": 32,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 106,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "コトハは俺に見せつけるように、奪った刺身を悠々と口に運ぶ。"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 107,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 108,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "コトハは俺に見せつけるように、奪った刺身を悠々と口に運ぶ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 33,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 109,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "くっ、やりやがったな！　それなら――",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 110,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 111,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "くっ、やりやがったな！　それなら――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 34,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 112,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 61072002,
+        "branchId": null,
+        "selectedBranchId": 61196011,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺はそうしてコトハとおかずを奪い合いながら、\nにぎやかに昼食を楽しんだのだった。"
+          },
+          "Background": {
+            "AssetId": "30032",
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "30032",
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 113,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 114,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺はそうしてコトハとおかずを奪い合いながら、\nにぎやかに昼食を楽しんだのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 35,
+      "branchMasterId": 6119601,
+      "branchSelectionId": 61196011
+    },
+    {
+      "line": 115,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "runtime": "Muv-Luv Girls Garden native-frame interpreter with official Spine WebGL 4.2",
+    "availability": "playable",
+    "source": "登录后的 Windows 客户端资源下载",
+    "sourceFrameCount": 35,
+    "branchGraph": {
+      "occurrences": 1,
+      "branchMasterIds": [
+        6119601
+      ],
+      "uniqueBranchMasterIds": [
+        6119601
+      ]
+    }
+  }
+}

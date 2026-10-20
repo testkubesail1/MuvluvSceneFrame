@@ -38,6 +38,7 @@
           "c114301/Surprised_3": "../../assets/muvluv/audio/voice/67c13dc862f3095419383bd5e9b7180a.ogg",
           "c106301/Special": "../../assets/muvluv/audio/voice/377b1fb01445a01489fa7a738ff54752.ogg",
           "c110301/Confused": "../../assets/muvluv/audio/voice/fc99337e353884640b5d63dca5f81339.ogg",
+          "c100301/Confused_2": "../../assets/muvluv/audio/voice/b302d8ca3abfde048aa9e3f5bac5ac14.ogg",
           "c114301/Happiness_2": "../../assets/muvluv/audio/voice/356e02dce7bae7449a81546e6ed9f415.ogg",
           "c110301/Laugh": "../../assets/muvluv/audio/voice/487e2666d1bae1a4d97f0307b6e52d4f.ogg",
           "c100301/ResponseGood": "../../assets/muvluv/audio/voice/20ca6452fcc50634ca1f6380356b5e96.ogg",
@@ -56,6 +57,8 @@
           "c110301/Surprised_2": "../../assets/muvluv/audio/voice/7353e5ced9af1a94f8b6f19b40043326.ogg",
           "c100301/Confused": "../../assets/muvluv/audio/voice/d5975996b4bf4a0478d08b3348c73995.ogg",
           "c100301/Surprised": "../../assets/muvluv/audio/voice/311edac9c1f07d34b81d65b1a3e98bf9.ogg",
+          "c100301/Surprised_3": "../../assets/muvluv/audio/voice/2010436e4d1826a44b8709fbcea5f3ec.ogg",
+          "c100301/Surprised_2": "../../assets/muvluv/audio/voice/5b959acccf89cd7458e958f36dd54354.ogg",
           "c114301/Crying_3": "../../assets/muvluv/audio/voice/b4b44a71df2bff945ad8eaa66803f88d.ogg",
           "c106301/Pleasure_2": "../../assets/muvluv/audio/voice/006e2a1e33034ce438f4fcca08d12155.ogg",
           "c114301/Thank": "../../assets/muvluv/audio/voice/96b4cc1fc3e72a54397398c7c517a303.ogg",
@@ -1126,11 +1129,11 @@
     },
     {
       "line": 40,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "める",
       "text": "初撃のタイミングを読まれていたみたいですね。",
-      "voice": "",
+      "voice": "c100301/Confused_2",
       "layout": "",
       "sourceFrameOrder": 10
     },
@@ -6124,11 +6127,11 @@
     },
     {
       "line": 246,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "める",
       "text": "仕方ありません！　ユリアさんはアニスさんを！\n私がうるうさんを追いかけます！",
-      "voice": "",
+      "voice": "c100301/Surprised_3",
       "layout": "",
       "sourceFrameOrder": 65
     },
@@ -7424,11 +7427,11 @@
     },
     {
       "line": 302,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "める",
       "text": "ど、どうしましょう……足跡と痕跡で違う方向を指してます……\n片方はダミー？　だとしたら、どっちに行けば……",
-      "voice": "",
+      "voice": "c100301/Surprised_3",
       "layout": "",
       "sourceFrameOrder": 81
     },
@@ -7574,11 +7577,11 @@
     },
     {
       "line": 310,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "める",
       "text": "ん……今の、音は――",
-      "voice": "",
+      "voice": "c100301/Surprised_2",
       "layout": "",
       "sourceFrameOrder": 83
     },
