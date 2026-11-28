@@ -50,8 +50,10 @@
           "c119301/Happiness": "../../assets/muvluv/audio/voice/138baec86675be5469779b7bd852cc48.ogg",
           "c120301/Panic": "../../assets/muvluv/audio/voice/4f784ceb4820494419d756cb82c9b4ae.ogg",
           "c120301/Anger_2": "../../assets/muvluv/audio/voice/7ce824281c2a92e4ca3bb34274591e05.ogg",
+          "c117301/Confused_2": "../../assets/muvluv/audio/voice/6b520946bd430dc4ebb3cb457e676fbf.ogg",
           "c119301/Hesitation": "../../assets/muvluv/audio/voice/9f6ca134b370df04b91f806cd04a5f2d.ogg",
           "c120301/Surprised_2": "../../assets/muvluv/audio/voice/eb6adce739b084342b689621820535cf.ogg",
+          "c117301/Surprised_2": "../../assets/muvluv/audio/voice/16b46638b354d9f479fc9af4c38fd29a.ogg",
           "c116301/Panic": "../../assets/muvluv/audio/voice/1ec25c3d30084b7468f2cb09027f559b.ogg"
         },
         "bgvoice": {},
@@ -5846,11 +5848,11 @@
     },
     {
       "line": 280,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "まあ、そんなわけ。\n頼りのレイラからのアイデアがなくてって感じ。",
-      "voice": "",
+      "voice": "c117301/Confused_2",
       "layout": "",
       "sourceFrameOrder": 81
     },
@@ -7028,11 +7030,11 @@
     },
     {
       "line": 336,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "私もちょっと糖分ほしかったんだよね。貰って良い？",
-      "voice": "",
+      "voice": "c117301/Surprised_2",
       "layout": "",
       "sourceFrameOrder": 96
     },

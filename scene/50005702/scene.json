@@ -1,0 +1,7677 @@
+{
+  "id": "50005702",
+  "title": "紡いだ絆のカタチ",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "50005702",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-30366.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-30366.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-30366.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-30366.png",
+      "backgrounds": {
+        "30366": "../../assets/muvluv/backgrounds/background-30366.png",
+        "s300027": "../../assets/muvluv/backgrounds/adultIllustration-s300027.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10008": "../../assets/muvluv/audio/bgm/10008.ogg",
+          "10022": "../../assets/muvluv/audio/bgm/10022.ogg",
+          "10014": "../../assets/muvluv/audio/bgm/10014.ogg"
+        },
+        "voice": {
+          "50005702/1": "../../assets/muvluv/audio/voice/0a233eb9a14643341a7311858d364816.ogg",
+          "50005702/2": "../../assets/muvluv/audio/voice/1db1f2fc6cd2fc2438d7e08e7a3d721b.ogg",
+          "50005702/3": "../../assets/muvluv/audio/voice/435194d43794e41428b4b9542c59f289.ogg",
+          "50005702/4": "../../assets/muvluv/audio/voice/42add0b475dedee499a2250502a6308c.ogg",
+          "50005702/5": "../../assets/muvluv/audio/voice/3b2c1fc109c2e7d429deb3537b555893.ogg",
+          "50005702/6": "../../assets/muvluv/audio/voice/60908fe50641f1945b120742d8c0200e.ogg",
+          "50005702/7": "../../assets/muvluv/audio/voice/46cc2e68923dfe64fb40c6f557c3602d.ogg",
+          "50005702/8": "../../assets/muvluv/audio/voice/d3dae6f2af1db4f4c9ca57f6a66b7019.ogg",
+          "50005702/9": "../../assets/muvluv/audio/voice/adba1a906bd116b40ad5c0abe271fb32.ogg",
+          "50005702/10": "../../assets/muvluv/audio/voice/0822457bf87447d43a7d9ae89ad0cd5a.ogg",
+          "50005702/11": "../../assets/muvluv/audio/voice/ae632c16a5d11034a9062e12e2297a8a.ogg",
+          "50005702/12": "../../assets/muvluv/audio/voice/bde48d7d87a85ce498f18bcbf1388378.ogg",
+          "50005702/13": "../../assets/muvluv/audio/voice/d855a4e76cfa9254e95e2f9f112464bb.ogg",
+          "50005702/14": "../../assets/muvluv/audio/voice/698891d94d60e9b44bd9b755baff9b0e.ogg",
+          "50005702/15": "../../assets/muvluv/audio/voice/0b1f706d79fb53a489fe1cb020c577b1.ogg",
+          "50005702/16": "../../assets/muvluv/audio/voice/545d1d326c99a6446a0c7cf9398e6afe.ogg",
+          "50005702/17": "../../assets/muvluv/audio/voice/997361184e9432c4f9ddfede55eb5901.ogg",
+          "50005702/18": "../../assets/muvluv/audio/voice/6f87fd4f15a390c439ed5c16d6cace5e.ogg",
+          "50005702/19": "../../assets/muvluv/audio/voice/91aecac06e11acd4887582d52dc1a01b.ogg",
+          "50005702/20": "../../assets/muvluv/audio/voice/593ad0530c1a3cb4e93c796e1ec61d00.ogg",
+          "50005702/21": "../../assets/muvluv/audio/voice/628fc50072eb8f541b17397328c17371.ogg",
+          "50005702/22": "../../assets/muvluv/audio/voice/52241e7329cf2304cadb5599fbf36b16.ogg",
+          "50005702/23": "../../assets/muvluv/audio/voice/0659cab2b9a43dd45949064a151b909f.ogg",
+          "50005702/24": "../../assets/muvluv/audio/voice/d8c9db07a7bbad54780530ce450737b6.ogg",
+          "50005702/25": "../../assets/muvluv/audio/voice/cd054e63a5f3f6347a6e604aa11de462.ogg",
+          "50005702/26": "../../assets/muvluv/audio/voice/ab8b325d7cb577242b6e9cda06d1d390.ogg",
+          "50005702/27": "../../assets/muvluv/audio/voice/1825fe72901e20042b241bcf18b1a0d1.ogg",
+          "50005702/28": "../../assets/muvluv/audio/voice/a4ff896810aab6b42a0242c8639e196c.ogg",
+          "50005702/29": "../../assets/muvluv/audio/voice/d54743b8a88d7014399dcd6852653f4b.ogg",
+          "50005702/30": "../../assets/muvluv/audio/voice/7f6e5e678c2d85147a014556157b3ef2.ogg",
+          "50005702/31": "../../assets/muvluv/audio/voice/153fb8368460ba44f8055e9d4558707e.ogg",
+          "50005702/32": "../../assets/muvluv/audio/voice/a2393e8ba5732894d9e9e046dce19e0e.ogg",
+          "50005702/33": "../../assets/muvluv/audio/voice/763728ab3df84e440bacce5bf1a67ab3.ogg",
+          "50005702/34": "../../assets/muvluv/audio/voice/a90125f761f2c374895dd360bd2f7e2f.ogg",
+          "50005702/35": "../../assets/muvluv/audio/voice/f871329f16f978947a9989463b43dfdb.ogg",
+          "50005702/36": "../../assets/muvluv/audio/voice/5a65fd6c89272054ba0cedeb042f5dbe.ogg",
+          "50005702/37": "../../assets/muvluv/audio/voice/469d2f743e1ac824fae0e2edd8c43196.ogg",
+          "50005702/38": "../../assets/muvluv/audio/voice/c47bf8dc5dfcbe34887876900c8b084c.ogg",
+          "50005702/39": "../../assets/muvluv/audio/voice/6b133beffb626f4469a6c5c28b19c1c5.ogg",
+          "50005702/40": "../../assets/muvluv/audio/voice/df36c57ed41fa01478cf90ad1f72d688.ogg",
+          "50005702/41": "../../assets/muvluv/audio/voice/7ffddc9d3ef08944889065d49944fc85.ogg",
+          "50005702/42": "../../assets/muvluv/audio/voice/de3fcc050a9d0924ea30d555451cff24.ogg",
+          "50005702/43": "../../assets/muvluv/audio/voice/706a85b743bb4e54290809e7fa19362e.ogg",
+          "50005702/44": "../../assets/muvluv/audio/voice/87ec9ba5811047c468b2812b2b5ece4f.ogg",
+          "50005702/45": "../../assets/muvluv/audio/voice/50266ba290124f8488a509a2c15399c0.ogg",
+          "50005702/46": "../../assets/muvluv/audio/voice/7b824bacb09aab348b71304864ff1bec.ogg",
+          "50005702/47": "../../assets/muvluv/audio/voice/2f4ae7341c8729b4f86516d424bdc601.ogg",
+          "50005702/48": "../../assets/muvluv/audio/voice/815dd0bf8a331bb4bbb45a221a80a94a.ogg",
+          "50005702/49": "../../assets/muvluv/audio/voice/916b449da4eb4b34a996c9988bc68837.ogg",
+          "50005702/50": "../../assets/muvluv/audio/voice/d7dc843cf06098d40b08caf85a1a7d68.ogg",
+          "50005702/51": "../../assets/muvluv/audio/voice/182c8967db9cdc04a841642dbb72994c.ogg",
+          "50005702/52": "../../assets/muvluv/audio/voice/3232e65b192466d44a8a182323bb31ac.ogg",
+          "50005702/53": "../../assets/muvluv/audio/voice/526cd6c4b9d9477459f6865bebd1f16a.ogg",
+          "50005702/54": "../../assets/muvluv/audio/voice/accc17993eeba3a4da9c3bb54bfe11c6.ogg",
+          "50005702/55": "../../assets/muvluv/audio/voice/0f779c6dc1136ad4e9f416133657cfa7.ogg",
+          "50005702/56": "../../assets/muvluv/audio/voice/eaaf19f79e5846245be04996e3b69f31.ogg",
+          "50005702/57": "../../assets/muvluv/audio/voice/eee95d8767661fc4d898822d7ccf2cde.ogg",
+          "50005702/58": "../../assets/muvluv/audio/voice/adff180bbb7d8894ab8e9ac7428d68fc.ogg",
+          "50005702/59": "../../assets/muvluv/audio/voice/b1c4ca026ebd30c48b8f7ac04cb70b18.ogg",
+          "50005702/60": "../../assets/muvluv/audio/voice/b36070c70d5b825468e99eb528c58a3e.ogg",
+          "50005702/61": "../../assets/muvluv/audio/voice/0431766f29de9554cb8279190f09abd1.ogg",
+          "50005702/62": "../../assets/muvluv/audio/voice/e1d55e3dc524a674295fce91c0e39d3f.ogg",
+          "50005702/63": "../../assets/muvluv/audio/voice/e182740d1fdcd5746854b6c1afc2400b.ogg",
+          "50005702/64": "../../assets/muvluv/audio/voice/af20d13014de52a4bb227e3da1ea19f2.ogg",
+          "50005702/65": "../../assets/muvluv/audio/voice/53d699142cac1f245bc410fcdee8c5fa.ogg",
+          "50005702/66": "../../assets/muvluv/audio/voice/96ca56e2f3b8f4f47b5d8d8cc9faf4c6.ogg",
+          "50005702/67": "../../assets/muvluv/audio/voice/02128d9740fd9af40a27ec0efd2ccd63.ogg",
+          "50005702/68": "../../assets/muvluv/audio/voice/3d7e13d77ad9c54478d9d19ab65bee07.ogg",
+          "50005702/69": "../../assets/muvluv/audio/voice/516bcf32f97953f468844baa7acb7add.ogg"
+        },
+        "bgvoice": {
+          "50005702/70": "../../assets/muvluv/audio/bgvoice/4732ee0427d81e548b958ec64d066b37.ogg",
+          "50005702/71": "../../assets/muvluv/audio/bgvoice/194f7e7273422e64aa6ba2f9132fe35f.ogg"
+        },
+        "se": {
+          "sigh": "../../assets/muvluv/audio/se/sigh.ogg",
+          "hush": "../../assets/muvluv/audio/se/hush.ogg",
+          "grump": "../../assets/muvluv/audio/se/grump.ogg",
+          "gasp": "../../assets/muvluv/audio/se/gasp.ogg",
+          "love": "../../assets/muvluv/audio/se/love.ogg",
+          "surprise": "../../assets/muvluv/audio/se/surprise.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "120002c": {
+          "key": "120002c",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/120002c-de221dba4cf3/120002c.json",
+          "atlas": "../../assets/muvluv/spine/120002c-de221dba4cf3/120002c.atlas",
+          "textureBase": "../../assets/muvluv/spine/120002c-de221dba4cf3/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "s300027": {
+          "key": "s300027",
+          "kind": "adultSpine",
+          "skeleton": "../../assets/muvluv/spine/s300027/s300027.json",
+          "atlas": "../../assets/muvluv/spine/s300027/s300027.atlas",
+          "textureBase": "../../assets/muvluv/spine/s300027/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {
+        "s300027": "s300027"
+      }
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10008"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "球技大会が終わり、会場の撤去が進んでいく中、\n運搬されていくオブジェを見つめる知り合いの姿があった。"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "球技大会が終わり、会場の撤去が進んでいく中、\n運搬されていくオブジェを見つめる知り合いの姿があった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………ふう。",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/1"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-3"
+    },
+    {
+      "line": 8,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 9,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "…………ふう。",
+      "voice": "50005702/1",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 10,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんだか寂しそうだな、先輩。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 11,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 12,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "なんだか寂しそうだな、先輩。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 13,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "後輩クン……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 14,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 15,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "後輩クン……",
+      "voice": "50005702/2",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 16,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "オブジェももう撤去されちゃうから、お見送りしなきゃって……\n気づけばあっという間に本番で、あっという間に終わっちゃった。",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/3"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 17,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-6"
+    },
+    {
+      "line": 18,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 19,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "オブジェももう撤去されちゃうから、お見送りしなきゃって……\n気づけばあっという間に本番で、あっという間に終わっちゃった。",
+      "voice": "50005702/3",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 20,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "確かにな。あれだけ準備に追われてたのが嘘みたいだ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 21,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 22,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "確かにな。あれだけ準備に追われてたのが嘘みたいだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 23,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "でしょ？",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/4"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 24,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 25,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "でしょ？",
+      "voice": "50005702/4",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 26,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "準備も本番もすごく楽しかったから、\nよけいに寂しく感じちゃうわ。",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/5"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008",
+            "SoundEffect": "grump"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 14
+          },
+          "Cockpit1": {
+            "MoveImmediately": 0
+          },
+          "Cockpit2": {
+            "MoveImmediately": 0
+          },
+          "Cockpit3": {
+            "MoveImmediately": 0
+          },
+          "Cockpit4": {
+            "MoveImmediately": 0
+          },
+          "Cockpit5": {
+            "MoveImmediately": 0
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 14
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 27,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-9"
+    },
+    {
+      "line": 28,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 29,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "準備も本番もすごく楽しかったから、\nよけいに寂しく感じちゃうわ。",
+      "voice": "50005702/5",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 30,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "片付け作業を続ける生徒達を眺めながら、哀愁を漂わせるロージー。\nその隣に寄り添い、俺も片付けを見守る。"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 31,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 32,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "片付け作業を続ける生徒達を眺めながら、哀愁を漂わせるロージー。\nその隣に寄り添い、俺も片付けを見守る。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10
+    },
+    {
+      "line": 33,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……運営委員の皆もいい表情をしてる。\n今日の大会が成功した証拠だ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 34,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 35,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……運営委員の皆もいい表情をしてる。\n今日の大会が成功した証拠だ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11
+    },
+    {
+      "line": 36,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "この大会のために、色々と試行錯誤して……\n本番も全力で挑んだものね。",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/6"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 37,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 38,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "この大会のために、色々と試行錯誤して……\n本番も全力で挑んだものね。",
+      "voice": "50005702/6",
+      "layout": "",
+      "sourceFrameOrder": 12
+    },
+    {
+      "line": 39,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ。全力だったからこそ……目に見えない、\n明確な形を持たない、だけど確かに美しいものが残っている。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 40,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 41,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ。全力だったからこそ……目に見えない、\n明確な形を持たない、だけど確かに美しいものが残っている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 13
+    },
+    {
+      "line": 42,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だからこの光景は、寂しいだけのものじゃないはずだ。\n先輩もそう感じないか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 43,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 44,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "だからこの光景は、寂しいだけのものじゃないはずだ。\n先輩もそう感じないか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 14
+    },
+    {
+      "line": 45,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……確かに、後輩クンの言う通りね。\nいいこと言うじゃない。",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/7"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008",
+            "SoundEffect": "gasp"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 9
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008",
+          "SoundEffect": "gasp"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 9
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 46,
+      "type": "soundEffect",
+      "cue": "gasp",
+      "tag": "frame-15"
+    },
+    {
+      "line": 47,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 48,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "……確かに、後輩クンの言う通りね。\nいいこと言うじゃない。",
+      "voice": "50005702/7",
+      "layout": "",
+      "sourceFrameOrder": 15
+    },
+    {
+      "line": 49,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お役に立てたなら何よりだ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 50,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 51,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "お役に立てたなら何よりだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16
+    },
+    {
+      "line": 52,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それじゃ、後輩クン。\nついでってわけじゃないんだけど……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/8"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 53,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 54,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "それじゃ、後輩クン。\nついでってわけじゃないんだけど……",
+      "voice": "50005702/8",
+      "layout": "",
+      "sourceFrameOrder": 17
+    },
+    {
+      "line": 55,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ロージーが服の袖をそっと引いてくる。"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 56,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 57,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ロージーが服の袖をそっと引いてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 18
+    },
+    {
+      "line": 58,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ロージーお姉さんってば、こんなに頑張っちゃったんだから、\n少しぐらいご褒美をもらってもいいわよね？",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/9"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008",
+            "SoundEffect": "love"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "EmotionType": 7,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008",
+          "SoundEffect": "love"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "EmotionType": 7,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 59,
+      "type": "soundEffect",
+      "cue": "love",
+      "tag": "frame-19"
+    },
+    {
+      "line": 60,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 61,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ロージーお姉さんってば、こんなに頑張っちゃったんだから、\n少しぐらいご褒美をもらってもいいわよね？",
+      "voice": "50005702/9",
+      "layout": "",
+      "sourceFrameOrder": 19
+    },
+    {
+      "line": 62,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "は？　先輩、何の話だ？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 63,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 64,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "は？　先輩、何の話だ？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20
+    },
+    {
+      "line": 65,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もう、とぼけないの。\n後輩クンからの太くて固いご褒美をちょうだい？　ほら、早く！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/10"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1600,
+            "MoveScaleDuration": 300,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -18650,
+              -18900
+            ],
+            "MovePathDuration": 300
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1600,
+            "MoveScaleDuration": 300,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -18650,
+              -18900
+            ],
+            "MovePathDuration": 300
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 66,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-21"
+    },
+    {
+      "line": 67,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 68,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "もう、とぼけないの。\n後輩クンからの太くて固いご褒美をちょうだい？　ほら、早く！",
+      "voice": "50005702/10",
+      "layout": "",
+      "sourceFrameOrder": 21
+    },
+    {
+      "line": 69,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "おいおい先輩……さすがにその言い方は――",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 70,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 71,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "おいおい先輩……さすがにその言い方は――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 22
+    },
+    {
+      "line": 72,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その時俺は、ロージーの瞳の中に、\n普段は見せない寂しさが宿っていることに気づいた。"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 73,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 74,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その時俺は、ロージーの瞳の中に、\n普段は見せない寂しさが宿っていることに気づいた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 23
+    },
+    {
+      "line": 75,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（言葉に表してこそいないが……\n先輩が心の隙間を埋めてほしがっているなら、応じるべきだな）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 76,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 77,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（言葉に表してこそいないが……\n先輩が心の隙間を埋めてほしがっているなら、応じるべきだな）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 24
+    },
+    {
+      "line": 78,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……分かったよ、先輩。あっちの、人気のない方に移動しよう。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 79,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 80,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……分かったよ、先輩。あっちの、人気のない方に移動しよう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25
+    },
+    {
+      "line": 81,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あら、後輩クンにしては物分かりがいいじゃない。",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/11"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "AssetId": "30366",
+            "BgmAssetId": "10008",
+            "SoundEffect": "love"
+          },
+          "Character1": {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 7,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30366",
+          "BgmAssetId": "10008",
+          "SoundEffect": "love"
+        },
+        "characters": [
+          {
+            "AssetId": "120002c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 7,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 82,
+      "type": "soundEffect",
+      "cue": "love",
+      "tag": "frame-26"
+    },
+    {
+      "line": 83,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 84,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "あら、後輩クンにしては物分かりがいいじゃない。",
+      "voice": "50005702/11",
+      "layout": "",
+      "sourceFrameOrder": 26
+    },
+    {
+      "line": 85,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺はロージーの手を引いて移動しながら、\n彼女に温もりを与えることを決心した。"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10008"
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10008"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 86,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 87,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺はロージーの手を引いて移動しながら、\n彼女に温もりを与えることを決心した。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 27
+    },
+    {
+      "line": 88,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "既に撤去が終わったエリアの物陰で、\nロージーを正面から抱え上げ、その割れ目に肉棒を挿入する。",
+            "NeedsHideText": 1
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "ColorType": 1,
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeType": 2,
+            "FadeInDuration": 750,
+            "FadeWaitDuration": 150,
+            "FadeOutDuration": 1500,
+            "FadeTiming": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "ColorType": 1,
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeType": 2,
+          "FadeInDuration": 750,
+          "FadeWaitDuration": 150,
+          "FadeOutDuration": 1500,
+          "FadeTiming": 0
+        },
+        "characters": [],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 89,
+      "type": "bgmStop"
+    },
+    {
+      "line": 90,
+      "type": "bgmPlay",
+      "cue": "10022"
+    },
+    {
+      "line": 91,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 92,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "既に撤去が終わったエリアの物陰で、\nロージーを正面から抱え上げ、その割れ目に肉棒を挿入する。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 28
+    },
+    {
+      "line": 93,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んっ、はぁぁっ……後輩クンの、奥まで入ってきたぁ……\nはぁんっ、ふぅ……ん、くぅんっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/12"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 94,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 95,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "んっ、はぁぁっ……後輩クンの、奥まで入ってきたぁ……\nはぁんっ、ふぅ……ん、くぅんっ……",
+      "voice": "50005702/12",
+      "layout": "",
+      "sourceFrameOrder": 29
+    },
+    {
+      "line": 96,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "すごいね、もうこんなに熱いの……っ、はぁ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/13"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 97,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 98,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "すごいね、もうこんなに熱いの……っ、はぁ……",
+      "voice": "50005702/13",
+      "layout": "",
+      "sourceFrameOrder": 30
+    },
+    {
+      "line": 99,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "運営委員の仕事で疲れてると思ったのに……ん、ぁっ……\nまだ、こんなに元気が残ってるなんて……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/14"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 100,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 101,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "運営委員の仕事で疲れてると思ったのに……ん、ぁっ……\nまだ、こんなに元気が残ってるなんて……",
+      "voice": "50005702/14",
+      "layout": "",
+      "sourceFrameOrder": 31
+    },
+    {
+      "line": 102,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あ、あっ……またおっきく……\nん、はぅん……んっ……ふふ、さすが後輩クンね……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/15"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 103,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 104,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "あ、あっ……またおっきく……\nん、はぅん……んっ……ふふ、さすが後輩クンね……",
+      "voice": "50005702/15",
+      "layout": "",
+      "sourceFrameOrder": 32
+    },
+    {
+      "line": 105,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そう言いながら、ロージーは気持ちよさそうに目を蕩けさせ、\n膣内を締めつけてくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeOutDuration": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeOutDuration": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 106,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 107,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そう言いながら、ロージーは気持ちよさそうに目を蕩けさせ、\n膣内を締めつけてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 33
+    },
+    {
+      "line": 108,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "とろとろに潤う柔肉が、俺の怒張を優しく包み込んでくる――\nその感触に、たまらず腰を動かし始めた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "WaitAnimation": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "WaitAnimation": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 109,
+      "type": "bgvPlay",
+      "cue": "50005702/70"
+    },
+    {
+      "line": 110,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 111,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "とろとろに潤う柔肉が、俺の怒張を優しく包み込んでくる――\nその感触に、たまらず腰を動かし始めた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 34
+    },
+    {
+      "line": 112,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁっ、ぁ、んんっ……後輩クンも、大胆ね……\nこんな外でするなんて……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/16"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 113,
+      "type": "bgvStop"
+    },
+    {
+      "line": 114,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 115,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "はぁっ、ぁ、んんっ……後輩クンも、大胆ね……\nこんな外でするなんて……",
+      "voice": "50005702/16",
+      "layout": "",
+      "sourceFrameOrder": 35
+    },
+    {
+      "line": 116,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 36,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "誘ってきたのはそっちだろと言い返しながらも、\nいつ人が来てもおかしくないという事実に緊張がこみ上げる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 117,
+      "type": "bgvPlay",
+      "cue": "50005702/70"
+    },
+    {
+      "line": 118,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 119,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "誘ってきたのはそっちだろと言い返しながらも、\nいつ人が来てもおかしくないという事実に緊張がこみ上げる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 36
+    },
+    {
+      "line": 120,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 37,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "とはいえ――ロージーの誘いに我慢できなくなっていた上、\n一度始めたからには止まることはできない。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 121,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 122,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "とはいえ――ロージーの誘いに我慢できなくなっていた上、\n一度始めたからには止まることはできない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 37
+    },
+    {
+      "line": 123,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 38,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん、ぁっ……ぁ、ああっ……そんなに突き上げたら……\nいっぱい、声が出ちゃうっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/17"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 124,
+      "type": "bgvStop"
+    },
+    {
+      "line": 125,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 126,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ん、ぁっ……ぁ、ああっ……そんなに突き上げたら……\nいっぱい、声が出ちゃうっ……",
+      "voice": "50005702/17",
+      "layout": "",
+      "sourceFrameOrder": 38
+    },
+    {
+      "line": 127,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 39,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふぁっ、あ、ああああっ……はぅ、んんっ……\nあ、ああっ……ん、ぁっ……いい、これ……好きっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/18"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 128,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 129,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ふぁっ、あ、ああああっ……はぅ、んんっ……\nあ、ああっ……ん、ぁっ……いい、これ……好きっ……",
+      "voice": "50005702/18",
+      "layout": "",
+      "sourceFrameOrder": 39
+    },
+    {
+      "line": 130,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 40,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "後輩クンっ……後輩クン、もっとよ……\nもっと……温もりをちょうだいっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/19"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 131,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 132,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "後輩クンっ……後輩クン、もっとよ……\nもっと……温もりをちょうだいっ……",
+      "voice": "50005702/19",
+      "layout": "",
+      "sourceFrameOrder": 40
+    },
+    {
+      "line": 133,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 41,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ロージーのおねだりはいつもと同じように見えて、\nその中に、微かにだが切なそうな色が秘められていた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 134,
+      "type": "bgvPlay",
+      "cue": "50005702/70"
+    },
+    {
+      "line": 135,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 136,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ロージーのおねだりはいつもと同じように見えて、\nその中に、微かにだが切なそうな色が秘められていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 41
+    },
+    {
+      "line": 137,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 42,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "誘われるがまま、同時に彼女を少しでも満足させてやろうと、\n絡みつく膣壁の中を激しく突き上げる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 138,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 139,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "誘われるがまま、同時に彼女を少しでも満足させてやろうと、\n絡みつく膣壁の中を激しく突き上げる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 42
+    },
+    {
+      "line": 140,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 43,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん、ぁっ、あ、ああっ……はぁっ……んん……\n後輩クン、その調子……ね、もっといっぱい擦って……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/20"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 141,
+      "type": "bgvStop"
+    },
+    {
+      "line": 142,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 143,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ん、ぁっ、あ、ああっ……はぁっ……んん……\n後輩クン、その調子……ね、もっといっぱい擦って……",
+      "voice": "50005702/20",
+      "layout": "",
+      "sourceFrameOrder": 43
+    },
+    {
+      "line": 144,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 44,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ひゃうんっ……あ、んぅっ……今の、いいっ……\nあ、あ、ふぁっ、ん……くぅっ……ん、ぁっ、あ、ああああっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/21"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 145,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 146,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ひゃうんっ……あ、んぅっ……今の、いいっ……\nあ、あ、ふぁっ、ん……くぅっ……ん、ぁっ、あ、ああああっ……",
+      "voice": "50005702/21",
+      "layout": "",
+      "sourceFrameOrder": 44
+    },
+    {
+      "line": 147,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 45,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もし、こんなことしてるの見られたらって思うとドキドキして……\nはぁっ、ん……く、んぅううっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/22"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 148,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 149,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "もし、こんなことしてるの見られたらって思うとドキドキして……\nはぁっ、ん……く、んぅううっ……",
+      "voice": "50005702/22",
+      "layout": "",
+      "sourceFrameOrder": 45
+    },
+    {
+      "line": 150,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 46,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ロージーの興奮をそのまま表すように膣襞がヒクヒクと収縮し、\n波打つように蠢く。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 151,
+      "type": "bgvPlay",
+      "cue": "50005702/70"
+    },
+    {
+      "line": 152,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 153,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ロージーの興奮をそのまま表すように膣襞がヒクヒクと収縮し、\n波打つように蠢く。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 46
+    },
+    {
+      "line": 154,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 47,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "幹に絡みつく濡れそぼった内壁は熱く、\nペニスが溶かされてしまいそうだった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 155,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 156,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "幹に絡みつく濡れそぼった内壁は熱く、\nペニスが溶かされてしまいそうだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 47
+    },
+    {
+      "line": 157,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 48,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んっ……はあっ……ね、後輩クンもドキドキするでしょ？\nこんなところ、見られちゃったらって……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/23"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 158,
+      "type": "bgvStop"
+    },
+    {
+      "line": 159,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 160,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "んっ……はあっ……ね、後輩クンもドキドキするでしょ？\nこんなところ、見られちゃったらって……",
+      "voice": "50005702/23",
+      "layout": "",
+      "sourceFrameOrder": 48
+    },
+    {
+      "line": 161,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 49,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ロージーの言う通り、野外で交わっているという背徳感は、\n肉棒を熱く滾らせるいいスパイスになっていた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 162,
+      "type": "bgvPlay",
+      "cue": "50005702/70"
+    },
+    {
+      "line": 163,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 164,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ロージーの言う通り、野外で交わっているという背徳感は、\n肉棒を熱く滾らせるいいスパイスになっていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 49
+    },
+    {
+      "line": 165,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 50,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺は上下に揺さぶる動きを大きくして、\n亀頭を膣の最奥部にぐりぐりと押し付ける。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 166,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 167,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺は上下に揺さぶる動きを大きくして、\n亀頭を膣の最奥部にぐりぐりと押し付ける。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 50
+    },
+    {
+      "line": 168,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 51,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふぁぁっ、んっ、お、おなかっ……奥ぅっ……！\nぁっ、そ、そんなにぐりぐりしちゃ、ふぁっ、あ、ああっ！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/24"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 169,
+      "type": "bgvStop"
+    },
+    {
+      "line": 170,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 171,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ふぁぁっ、んっ、お、おなかっ……奥ぅっ……！\nぁっ、そ、そんなにぐりぐりしちゃ、ふぁっ、あ、ああっ！",
+      "voice": "50005702/24",
+      "layout": "",
+      "sourceFrameOrder": 51
+    },
+    {
+      "line": 172,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 52,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あんまり……ぁっ、おっきい、声っ……出しちゃ……\nだめなのに……ふぁっ……あ、んぅっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/25"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 173,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 174,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "あんまり……ぁっ、おっきい、声っ……出しちゃ……\nだめなのに……ふぁっ……あ、んぅっ……",
+      "voice": "50005702/25",
+      "layout": "",
+      "sourceFrameOrder": 52
+    },
+    {
+      "line": 175,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 53,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、ああっ、出ちゃうっ……声、出ちゃうっ……！\n気持ちよくて、頭の中がふわふわして……はぁっ、んひゃうっ……！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/26"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 176,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 177,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "あっ、ああっ、出ちゃうっ……声、出ちゃうっ……！\n気持ちよくて、頭の中がふわふわして……はぁっ、んひゃうっ……！",
+      "voice": "50005702/26",
+      "layout": "",
+      "sourceFrameOrder": 53
+    },
+    {
+      "line": 178,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 54,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ひぁっ、あ、あああっ、ん、ああっ……そんな、奥まで……！\n硬いので突き上げちゃ、だめぇっ……！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/27"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 179,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 180,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ひぁっ、あ、あああっ、ん、ああっ……そんな、奥まで……！\n硬いので突き上げちゃ、だめぇっ……！",
+      "voice": "50005702/27",
+      "layout": "",
+      "sourceFrameOrder": 54
+    },
+    {
+      "line": 181,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 55,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そう言いながらも、ロージーの膣内はペニスを歓迎するようにうねり、\nむしろどんどん奥へと引き込んでくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 182,
+      "type": "bgvPlay",
+      "cue": "50005702/70"
+    },
+    {
+      "line": 183,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 184,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そう言いながらも、ロージーの膣内はペニスを歓迎するようにうねり、\nむしろどんどん奥へと引き込んでくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 55
+    },
+    {
+      "line": 185,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 56,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "さらには腰振りも激しくなっており、彼女自ら、\n積極的に肉棒を膣壁へ擦りつけている。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 186,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 187,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "さらには腰振りも激しくなっており、彼女自ら、\n積極的に肉棒を膣壁へ擦りつけている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 56
+    },
+    {
+      "line": 188,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 57,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁんっ、後輩クン！　後輩クンの、あたしの中でドクドクって\n脈打ってるっ……ん、はぅっ、んんんっ！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/28"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 189,
+      "type": "bgvStop"
+    },
+    {
+      "line": 190,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 191,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "はぁんっ、後輩クン！　後輩クンの、あたしの中でドクドクって\n脈打ってるっ……ん、はぅっ、んんんっ！",
+      "voice": "50005702/28",
+      "layout": "",
+      "sourceFrameOrder": 57
+    },
+    {
+      "line": 192,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 58,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "後輩クンが興奮してるのが伝わってきてっ……\nあたし……ん、はぁ……いっぱい、感じちゃってる！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/29"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 193,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 194,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "後輩クンが興奮してるのが伝わってきてっ……\nあたし……ん、はぁ……いっぱい、感じちゃってる！",
+      "voice": "50005702/29",
+      "layout": "",
+      "sourceFrameOrder": 58
+    },
+    {
+      "line": 195,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 59,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ペニスを出し入れして膣を耕すたび、\nにちゅにちゅと、粘性を伴う淫靡な水音が辺りに響く。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 196,
+      "type": "bgvPlay",
+      "cue": "50005702/70"
+    },
+    {
+      "line": 197,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 198,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ペニスを出し入れして膣を耕すたび、\nにちゅにちゅと、粘性を伴う淫靡な水音が辺りに響く。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 59
+    },
+    {
+      "line": 199,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 60,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その水音以外にも、間近に聞こえるロージーの乱れた吐息が、\n俺の耳を通して興奮を高めてくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 200,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 201,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その水音以外にも、間近に聞こえるロージーの乱れた吐息が、\n俺の耳を通して興奮を高めてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 60
+    },
+    {
+      "line": 202,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 61,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あはっ……はぁっ……んっ、ふうっ……ぁっ……んっ……\n身体が勝手に動いちゃうっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/30"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 203,
+      "type": "bgvStop"
+    },
+    {
+      "line": 204,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 205,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "あはっ……はぁっ……んっ、ふうっ……ぁっ……んっ……\n身体が勝手に動いちゃうっ……",
+      "voice": "50005702/30",
+      "layout": "",
+      "sourceFrameOrder": 61
+    },
+    {
+      "line": 206,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 62,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あたしが後輩クンにぎゅってして、\n腰を振ってるの、見られちゃったら……あ、ああっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/31"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 207,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 208,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "あたしが後輩クンにぎゅってして、\n腰を振ってるの、見られちゃったら……あ、ああっ……",
+      "voice": "50005702/31",
+      "layout": "",
+      "sourceFrameOrder": 62
+    },
+    {
+      "line": 209,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 63,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ひぁんっ、あ、あうっ……ん、くぅっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/32"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 210,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 211,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ひぁんっ、あ、あうっ……ん、くぅっ……",
+      "voice": "50005702/32",
+      "layout": "",
+      "sourceFrameOrder": 63
+    },
+    {
+      "line": 212,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 64,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "どうしよう……あたしから、おねだりしたのにっ……\n気持ち良すぎて、頭、真っ白になっちゃうっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/33"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 213,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 214,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "どうしよう……あたしから、おねだりしたのにっ……\n気持ち良すぎて、頭、真っ白になっちゃうっ……",
+      "voice": "50005702/33",
+      "layout": "",
+      "sourceFrameOrder": 64
+    },
+    {
+      "line": 215,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 65,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "甘く弾んだ吐息をもらすロージーに、\nそれでいい、もっと気持ち良くなってほしいと告げる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 216,
+      "type": "bgvPlay",
+      "cue": "50005702/70"
+    },
+    {
+      "line": 217,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 218,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "甘く弾んだ吐息をもらすロージーに、\nそれでいい、もっと気持ち良くなってほしいと告げる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 65
+    },
+    {
+      "line": 219,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 66,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その言葉に、ロージーは瞳に淫らな光を宿しながらも、\n動揺の息をこぼした。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 220,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 221,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その言葉に、ロージーは瞳に淫らな光を宿しながらも、\n動揺の息をこぼした。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 66
+    },
+    {
+      "line": 222,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 67,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んっ……どうしたの、後輩クン……\nもしかして、お姉さんをよがらせたい気分なのっ……？",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/34"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 223,
+      "type": "bgvStop"
+    },
+    {
+      "line": 224,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 225,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "んっ……どうしたの、後輩クン……\nもしかして、お姉さんをよがらせたい気分なのっ……？",
+      "voice": "50005702/34",
+      "layout": "",
+      "sourceFrameOrder": 67
+    },
+    {
+      "line": 226,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 68,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、ああっ……そんな簡単には、いかないんだから……\nあたしだって、後輩クンのこと……気持ち良くさせてあげるっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/35"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 227,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 228,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "あっ、ああっ……そんな簡単には、いかないんだから……\nあたしだって、後輩クンのこと……気持ち良くさせてあげるっ……",
+      "voice": "50005702/35",
+      "layout": "",
+      "sourceFrameOrder": 68
+    },
+    {
+      "line": 229,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 69,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ねえ、どう……？\nぐちゅぐちゅって擦れて……気持ち、いいでしょっ……？",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/36"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 230,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 231,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ねえ、どう……？\nぐちゅぐちゅって擦れて……気持ち、いいでしょっ……？",
+      "voice": "50005702/36",
+      "layout": "",
+      "sourceFrameOrder": 69
+    },
+    {
+      "line": 232,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 70,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こちらを煽るような言葉――効果は抜群だ。\n高まるばかりの性感に、ペニスはこれ以上ないほど固くなっている。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 233,
+      "type": "bgvPlay",
+      "cue": "50005702/70"
+    },
+    {
+      "line": 234,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 235,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "こちらを煽るような言葉――効果は抜群だ。\n高まるばかりの性感に、ペニスはこれ以上ないほど固くなっている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 70
+    },
+    {
+      "line": 236,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 71,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺はきつく締め付けてくる膣の感触を存分に味わいながらも、\n腰のストロークを緩めることなくロージーの最奥を小突き続けた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 237,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 238,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺はきつく締め付けてくる膣の感触を存分に味わいながらも、\n腰のストロークを緩めることなくロージーの最奥を小突き続けた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 71
+    },
+    {
+      "line": 239,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 72,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ、はぁっ……ん、はぁっ……後輩クン、すごく積極的ね……\nでも……あたしだって……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/37"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 240,
+      "type": "bgvStop"
+    },
+    {
+      "line": 241,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 242,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "はぁ、はぁっ……ん、はぁっ……後輩クン、すごく積極的ね……\nでも……あたしだって……",
+      "voice": "50005702/37",
+      "layout": "",
+      "sourceFrameOrder": 72
+    },
+    {
+      "line": 243,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 73,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん、んぅっ、ん……くぅんっ……はあ、ああっ……\nひぁっ……ん、んぅうううっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/38"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 244,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 245,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ん、んぅっ、ん……くぅんっ……はあ、ああっ……\nひぁっ……ん、んぅうううっ……",
+      "voice": "50005702/38",
+      "layout": "",
+      "sourceFrameOrder": 73
+    },
+    {
+      "line": 246,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 74,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こちらが腰を前後させて陰茎を愛液濡れにするたび、\nロージーの嬌声が激しく乱れていく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 247,
+      "type": "bgvPlay",
+      "cue": "50005702/70"
+    },
+    {
+      "line": 248,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 249,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "こちらが腰を前後させて陰茎を愛液濡れにするたび、\nロージーの嬌声が激しく乱れていく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 74
+    },
+    {
+      "line": 250,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 75,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "連動して、膣内もこちらを強く締め付けてくる――\n早く種汁を寄越せと言わんばかりの動きに、息が詰まりそうになる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 251,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 252,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "連動して、膣内もこちらを強く締め付けてくる――\n早く種汁を寄越せと言わんばかりの動きに、息が詰まりそうになる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 75
+    },
+    {
+      "line": 253,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 76,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふふっ……んっ、この格好だとっ……すっごく奥まで、\n後輩クンのを感じられて、いいかも……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/39"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 254,
+      "type": "bgvStop"
+    },
+    {
+      "line": 255,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 256,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ふふっ……んっ、この格好だとっ……すっごく奥まで、\n後輩クンのを感じられて、いいかも……",
+      "voice": "50005702/39",
+      "layout": "",
+      "sourceFrameOrder": 76
+    },
+    {
+      "line": 257,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 77,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ぎゅーって抱き合えるし……んぅぅっ……\nほら……お互いのがいっぱいいっぱい、こすれてっ……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/40"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 258,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 259,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ぎゅーって抱き合えるし……んぅぅっ……\nほら……お互いのがいっぱいいっぱい、こすれてっ……",
+      "voice": "50005702/40",
+      "layout": "",
+      "sourceFrameOrder": 77
+    },
+    {
+      "line": 260,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 78,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ぁっ、んっ……ん、はぁっ……んんぅ……ふふっ……\nおかげで、後輩クンのカタチになっちゃった……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/41"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 261,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 262,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ぁっ、んっ……ん、はぁっ……んんぅ……ふふっ……\nおかげで、後輩クンのカタチになっちゃった……",
+      "voice": "50005702/41",
+      "layout": "",
+      "sourceFrameOrder": 78
+    },
+    {
+      "line": 263,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 79,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺を興奮させるようなことばかり囁いてくるロージーに、\n俺も負けじと膣奥へ先端を叩きつける。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 264,
+      "type": "bgvPlay",
+      "cue": "50005702/70"
+    },
+    {
+      "line": 265,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 266,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺を興奮させるようなことばかり囁いてくるロージーに、\n俺も負けじと膣奥へ先端を叩きつける。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 79
+    },
+    {
+      "line": 267,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 80,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あ、ああああっ！　ん、ひゃぅううううんっ！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/42"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 268,
+      "type": "bgvStop"
+    },
+    {
+      "line": 269,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 270,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "あ、ああああっ！　ん、ひゃぅううううんっ！",
+      "voice": "50005702/42",
+      "layout": "",
+      "sourceFrameOrder": 80
+    },
+    {
+      "line": 271,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 81,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "深く深くにまで亀頭を何度も出し入れして、\n膣奥のコリコリとした箇所を執拗に擦り上げる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 272,
+      "type": "bgvPlay",
+      "cue": "50005702/70"
+    },
+    {
+      "line": 273,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 274,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "深く深くにまで亀頭を何度も出し入れして、\n膣奥のコリコリとした箇所を執拗に擦り上げる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 81
+    },
+    {
+      "line": 275,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 82,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ここ、好きっ……後輩クンので押し上げられるのっ……\nはぁっ、あ、んんっ……すごいのきちゃう……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/43"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 276,
+      "type": "bgvStop"
+    },
+    {
+      "line": 277,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 278,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ここ、好きっ……後輩クンので押し上げられるのっ……\nはぁっ、あ、んんっ……すごいのきちゃう……",
+      "voice": "50005702/43",
+      "layout": "",
+      "sourceFrameOrder": 82
+    },
+    {
+      "line": 279,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 83,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "後輩クン……ね、お願い……もっとしてっ……\nあたしもぎゅーってしてあげるから……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/44"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 280,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 281,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "後輩クン……ね、お願い……もっとしてっ……\nあたしもぎゅーってしてあげるから……",
+      "voice": "50005702/44",
+      "layout": "",
+      "sourceFrameOrder": 83
+    },
+    {
+      "line": 282,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 84,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "熱っぽく吐息を絡ませながら、\nロージーがいつになく甘いおねだりをしてくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/70",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/70",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 283,
+      "type": "bgvPlay",
+      "cue": "50005702/70"
+    },
+    {
+      "line": 284,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 285,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "熱っぽく吐息を絡ませながら、\nロージーがいつになく甘いおねだりをしてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 84
+    },
+    {
+      "line": 286,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 85,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その誘いに応えるべく、俺は強く彼女を突き上げ、\n膣道を全力で耕し始めた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/71",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/71",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 287,
+      "type": "bgvStop"
+    },
+    {
+      "line": 288,
+      "type": "bgvPlay",
+      "cue": "50005702/71"
+    },
+    {
+      "line": 289,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 290,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その誘いに応えるべく、俺は強く彼女を突き上げ、\n膣道を全力で耕し始めた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 85
+    },
+    {
+      "line": 291,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 86,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んぁっ、あ、ああっ！　あああっ……！\nそ、それっ……！　それ、いいっ！　いいのぉっ！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/45"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 292,
+      "type": "bgvStop"
+    },
+    {
+      "line": 293,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 294,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "んぁっ、あ、ああっ！　あああっ……！\nそ、それっ……！　それ、いいっ！　いいのぉっ！",
+      "voice": "50005702/45",
+      "layout": "",
+      "sourceFrameOrder": 86
+    },
+    {
+      "line": 295,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 87,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ピストンを激しくすると、ぎゅっと膣が締まり、\nどろりとした蜜液が一気に溢れ出す。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/71",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/71",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 296,
+      "type": "bgvPlay",
+      "cue": "50005702/71"
+    },
+    {
+      "line": 297,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 298,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ピストンを激しくすると、ぎゅっと膣が締まり、\nどろりとした蜜液が一気に溢れ出す。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 87
+    },
+    {
+      "line": 299,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 88,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "快楽に開きっぱなしになっているロージーの口の端から、\n唾液が伝っていく。そのだらしない表情がまた興奮を高めてくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/71",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/71",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 300,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 301,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "快楽に開きっぱなしになっているロージーの口の端から、\n唾液が伝っていく。そのだらしない表情がまた興奮を高めてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 88
+    },
+    {
+      "line": 302,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 89,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁっ、あ、んぅっ！　あ、ああっ！　ひゃうんっ！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/46"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 303,
+      "type": "bgvStop"
+    },
+    {
+      "line": 304,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 305,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "はぁっ、あ、んぅっ！　あ、ああっ！　ひゃうんっ！",
+      "voice": "50005702/46",
+      "layout": "",
+      "sourceFrameOrder": 89
+    },
+    {
+      "line": 306,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 90,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "突き上げるごとに膣襞がぐちゅりと幹をしごきあげ、\n全体へといやらしく吸いついてくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/71",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/71",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 307,
+      "type": "bgvPlay",
+      "cue": "50005702/71"
+    },
+    {
+      "line": 308,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 309,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "突き上げるごとに膣襞がぐちゅりと幹をしごきあげ、\n全体へといやらしく吸いついてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 90
+    },
+    {
+      "line": 310,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 91,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁっ、ぁ、んっ、んんっ！　あたし、後輩クンと……っ！\nこんなに深く繋がってるっ……ん、はぁっ、あ、ああんっ……！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/47"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 311,
+      "type": "bgvStop"
+    },
+    {
+      "line": 312,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 313,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "はぁっ、ぁ、んっ、んんっ！　あたし、後輩クンと……っ！\nこんなに深く繋がってるっ……ん、はぁっ、あ、ああんっ……！",
+      "voice": "50005702/47",
+      "layout": "",
+      "sourceFrameOrder": 91
+    },
+    {
+      "line": 314,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 92,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あたしの中……後輩クンでいっぱいにされてる……！\n奥をずっとコツコツされて、頭、真っ白になる……っ！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/48"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 315,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 316,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "あたしの中……後輩クンでいっぱいにされてる……！\n奥をずっとコツコツされて、頭、真っ白になる……っ！",
+      "voice": "50005702/48",
+      "layout": "",
+      "sourceFrameOrder": 92
+    },
+    {
+      "line": 317,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 93,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ロージーが絡めた両脚に力を入れ、\nますます奥深くまで、限界まで膨れ上がったペニスを飲み込む。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/71",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/71",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 318,
+      "type": "bgvPlay",
+      "cue": "50005702/71"
+    },
+    {
+      "line": 319,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 320,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ロージーが絡めた両脚に力を入れ、\nますます奥深くまで、限界まで膨れ上がったペニスを飲み込む。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 93
+    },
+    {
+      "line": 321,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 94,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "後輩クンのっ……すっごく、おっきくなってる……！\nはぁっ、ん、んひぅっ！　はぁっ、でも……もっとぉっ……！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/49"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 322,
+      "type": "bgvStop"
+    },
+    {
+      "line": 323,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 324,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "後輩クンのっ……すっごく、おっきくなってる……！\nはぁっ、ん、んひぅっ！　はぁっ、でも……もっとぉっ……！",
+      "voice": "50005702/49",
+      "layout": "",
+      "sourceFrameOrder": 94
+    },
+    {
+      "line": 325,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 95,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "遠くに聞こえる撤去作業の音や、生徒達の声を聞きながら、\nロージーがさらに自身の体重を預け、深く密着してくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/71",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/71",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 326,
+      "type": "bgvPlay",
+      "cue": "50005702/71"
+    },
+    {
+      "line": 327,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 328,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "遠くに聞こえる撤去作業の音や、生徒達の声を聞きながら、\nロージーがさらに自身の体重を預け、深く密着してくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 95
+    },
+    {
+      "line": 329,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 96,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "最奥を何度も何度も小突くたびに、ロージーが嬌声と共に乱れ、\n膣全体がひときわ激しく波打った。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/71",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/71",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 330,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 331,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "最奥を何度も何度も小突くたびに、ロージーが嬌声と共に乱れ、\n膣全体がひときわ激しく波打った。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 96
+    },
+    {
+      "line": 332,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 97,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁっ、ぁ、んんっ！\nあ、ああっ、後輩クン、後輩クン！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/50"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 333,
+      "type": "bgvStop"
+    },
+    {
+      "line": 334,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 335,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "はぁっ、ぁ、んんっ！\nあ、ああっ、後輩クン、後輩クン！",
+      "voice": "50005702/50",
+      "layout": "",
+      "sourceFrameOrder": 97
+    },
+    {
+      "line": 336,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 98,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "限界が近づいてきているのか、ロージーの両脚が大きく震える。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/71",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/71",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 337,
+      "type": "bgvPlay",
+      "cue": "50005702/71"
+    },
+    {
+      "line": 338,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 339,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "限界が近づいてきているのか、ロージーの両脚が大きく震える。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 98
+    },
+    {
+      "line": 340,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 99,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺も射精する直前のぞくぞくとした快感が背中に走るのを感じ、\n絶頂を迎えるため、勢いよく腰を打ちつけた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/71",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/71",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 341,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 342,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺も射精する直前のぞくぞくとした快感が背中に走るのを感じ、\n絶頂を迎えるため、勢いよく腰を打ちつけた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 99
+    },
+    {
+      "line": 343,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 100,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ひゃぅっ……ぁっ、こ、後輩クンのっ、また膨らんで……！\nあ、あ、激しっ……！　ん、はぅっ、んくぅうう！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/51"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 344,
+      "type": "bgvStop"
+    },
+    {
+      "line": 345,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 346,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ひゃぅっ……ぁっ、こ、後輩クンのっ、また膨らんで……！\nあ、あ、激しっ……！　ん、はぅっ、んくぅうう！",
+      "voice": "50005702/51",
+      "layout": "",
+      "sourceFrameOrder": 100
+    },
+    {
+      "line": 347,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 101,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふぁぁぁっ、んっ、はぁぁぁっ、ぁぁぁぁっ、そ、そこおっ！\nぁっ、んっ、も、もう、あたし……イっちゃう……！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/52"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 348,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 349,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ふぁぁぁっ、んっ、はぁぁぁっ、ぁぁぁぁっ、そ、そこおっ！\nぁっ、んっ、も、もう、あたし……イっちゃう……！",
+      "voice": "50005702/52",
+      "layout": "",
+      "sourceFrameOrder": 101
+    },
+    {
+      "line": 350,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 102,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "イく、イくううっ、あたし、もうっ！\nあ、んぅっ、後輩クン、後輩クンも一緒にっ……！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/53"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 351,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 352,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "イく、イくううっ、あたし、もうっ！\nあ、んぅっ、後輩クン、後輩クンも一緒にっ……！",
+      "voice": "50005702/53",
+      "layout": "",
+      "sourceFrameOrder": 102
+    },
+    {
+      "line": 353,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 103,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "出して……あたしの、お腹の中にっ……！\n後輩クンの熱いの、ぁ、ああっ……ん、はぁんっ……！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/54"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 354,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 355,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "出して……あたしの、お腹の中にっ……！\n後輩クンの熱いの、ぁ、ああっ……ん、はぁんっ……！",
+      "voice": "50005702/54",
+      "layout": "",
+      "sourceFrameOrder": 103
+    },
+    {
+      "line": 356,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 104,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "狭まった子宮口をこじあけるように奥を突き上げる。\nそして、ロージーの中に液体を迸らせ……"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005702/71",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005702/71",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 357,
+      "type": "bgvPlay",
+      "cue": "50005702/71"
+    },
+    {
+      "line": 358,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 359,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "狭まった子宮口をこじあけるように奥を突き上げる。\nそして、ロージーの中に液体を迸らせ……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 104
+    },
+    {
+      "line": 360,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 105,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あ、ああ、イく、イくイく！　イっちゃう！\nんっ、ぅううううっ！！！！",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/55"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 361,
+      "type": "bgvStop"
+    },
+    {
+      "line": 362,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 363,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "あ、ああ、イく、イくイく！　イっちゃう！\nんっ、ぅううううっ！！！！",
+      "voice": "50005702/55",
+      "layout": "",
+      "sourceFrameOrder": 105
+    },
+    {
+      "line": 364,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 106,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "FadeType": 1,
+            "FadeWaitDurationBefore": 2000,
+            "FadeFlashCount": 3,
+            "FadeFlashDuration": 50,
+            "FadeInDuration": 800,
+            "FadeWaitDuration": 1200,
+            "FadeOutDuration": -1,
+            "FadeTiming": 1
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "FadeType": 1,
+          "FadeWaitDurationBefore": 2000,
+          "FadeFlashCount": 3,
+          "FadeFlashDuration": 50,
+          "FadeInDuration": 800,
+          "FadeWaitDuration": 1200,
+          "FadeOutDuration": -1,
+          "FadeTiming": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 365,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 107,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ロージーの膣内が大きく痙攣し、\n俺の出した精液を一滴残らず搾り取ってくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5,
+            "FadeType": 1,
+            "FadeOutDuration": 2000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5,
+          "FadeType": 1,
+          "FadeOutDuration": 2000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 366,
+      "type": "bgmStop"
+    },
+    {
+      "line": 367,
+      "type": "bgmPlay",
+      "cue": "10014"
+    },
+    {
+      "line": 368,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 369,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ロージーの膣内が大きく痙攣し、\n俺の出した精液を一滴残らず搾り取ってくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 107
+    },
+    {
+      "line": 370,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 108,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ぁっ、はぁっ……ん……ぁ、ふふっ……\nすごい、びくびくしてる……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/56"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 371,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 372,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ぁっ、はぁっ……ん……ぁ、ふふっ……\nすごい、びくびくしてる……",
+      "voice": "50005702/56",
+      "layout": "",
+      "sourceFrameOrder": 108
+    },
+    {
+      "line": 373,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 109,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ロージーが満足そうに微笑み、\nからかうように、射精後のペニスを締めつけてくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 374,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 375,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ロージーが満足そうに微笑み、\nからかうように、射精後のペニスを締めつけてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 109
+    },
+    {
+      "line": 376,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 110,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もう……なんだか、色々考えてたはずなのに……\n後輩クンとエッチしたら、全部吹っ飛んじゃったわ♪",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/57"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 377,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 378,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "もう……なんだか、色々考えてたはずなのに……\n後輩クンとエッチしたら、全部吹っ飛んじゃったわ♪",
+      "voice": "50005702/57",
+      "layout": "",
+      "sourceFrameOrder": 110
+    },
+    {
+      "line": 379,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 111,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "気持ち良かったし、後輩クンにはぎゅってしてもらえたし……\n思い返すと、なんだか普段より甘やかされちゃったみたいね。",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/58"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 380,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 381,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "気持ち良かったし、後輩クンにはぎゅってしてもらえたし……\n思い返すと、なんだか普段より甘やかされちゃったみたいね。",
+      "voice": "50005702/58",
+      "layout": "",
+      "sourceFrameOrder": 111
+    },
+    {
+      "line": 382,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 112,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "でも後輩クンも……あんなにびくびくして、\nあたしの中にたくさんどぴゅどぴゅして、気持ち良かったでしょ？",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/59"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 383,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 384,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "でも後輩クンも……あんなにびくびくして、\nあたしの中にたくさんどぴゅどぴゅして、気持ち良かったでしょ？",
+      "voice": "50005702/59",
+      "layout": "",
+      "sourceFrameOrder": 112
+    },
+    {
+      "line": 385,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 113,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "答えるまでもない。\n俺は陰茎を挿れたまま、ロージーの身体をぐっと抱き寄せる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 386,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 387,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "答えるまでもない。\n俺は陰茎を挿れたまま、ロージーの身体をぐっと抱き寄せる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 113
+    },
+    {
+      "line": 388,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 114,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふふっ、ロージーお姉さんに感謝しなさいよね。\nこんなにエッチなことしてあげる子、なかなかいないんだから♪",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/60"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 389,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 390,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ふふっ、ロージーお姉さんに感謝しなさいよね。\nこんなにエッチなことしてあげる子、なかなかいないんだから♪",
+      "voice": "50005702/60",
+      "layout": "",
+      "sourceFrameOrder": 114
+    },
+    {
+      "line": 391,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 115,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それから――"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 392,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 393,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "それから――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 115
+    },
+    {
+      "line": 394,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 116,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "会場の片付けはまだ終わっておらず、\n俺たちは物陰に隠れたまま、身体を寄せ合っていた。",
+            "NeedsHideText": 1
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "ColorType": 1,
+            "BgmAssetId": "10014",
+            "FadeType": 2,
+            "FadeInDuration": 250,
+            "FadeWaitDuration": 50,
+            "FadeOutDuration": 700,
+            "FadeTiming": 0
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "ColorType": 1,
+          "BgmAssetId": "10014",
+          "FadeType": 2,
+          "FadeInDuration": 250,
+          "FadeWaitDuration": 50,
+          "FadeOutDuration": 700,
+          "FadeTiming": 0
+        },
+        "characters": [],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 395,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 396,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "会場の片付けはまだ終わっておらず、\n俺たちは物陰に隠れたまま、身体を寄せ合っていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 116
+    },
+    {
+      "line": 397,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 117,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……先輩、服を直さなくていいのか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 398,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 399,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……先輩、服を直さなくていいのか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 117
+    },
+    {
+      "line": 400,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 118,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なーに？\nあたしとこうしてるの、嫌？",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/61"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 401,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 402,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "なーに？\nあたしとこうしてるの、嫌？",
+      "voice": "50005702/61",
+      "layout": "",
+      "sourceFrameOrder": 118
+    },
+    {
+      "line": 403,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 119,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "嫌なわけないだろ。どっちかっていうと、その……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 404,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 405,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "嫌なわけないだろ。どっちかっていうと、その……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 119
+    },
+    {
+      "line": 406,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 120,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ドキドキしちゃう？　うふふ。",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/62"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 407,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 408,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ドキドキしちゃう？　うふふ。",
+      "voice": "50005702/62",
+      "layout": "",
+      "sourceFrameOrder": 120
+    },
+    {
+      "line": 409,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 121,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "図星で、俺は自分の耳が赤くなるのを感じた。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 410,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 411,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "図星で、俺は自分の耳が赤くなるのを感じた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 121
+    },
+    {
+      "line": 412,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 122,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "精液と愛液を垂らしたままの秘所や、\n汗でしっとりとした胸に、ついつい視線が引き寄せられてしまう。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 413,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 414,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "精液と愛液を垂らしたままの秘所や、\n汗でしっとりとした胸に、ついつい視線が引き寄せられてしまう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 122
+    },
+    {
+      "line": 415,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 123,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あら、あたしのおっぱいもアソコも……\nさっきまで好き放題してたのに、まだ気になるの？",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/63"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 416,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 417,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "あら、あたしのおっぱいもアソコも……\nさっきまで好き放題してたのに、まだ気になるの？",
+      "voice": "50005702/63",
+      "layout": "",
+      "sourceFrameOrder": 123
+    },
+    {
+      "line": 418,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 124,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "後輩クンってば本当にエッチなんだから♪",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/64"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 419,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 420,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "後輩クンってば本当にエッチなんだから♪",
+      "voice": "50005702/64",
+      "layout": "",
+      "sourceFrameOrder": 124
+    },
+    {
+      "line": 421,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 125,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それはそっちが服をなかなか着ないからだろ……！\n俺はエッチなんかじゃない……！",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 422,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 423,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "それはそっちが服をなかなか着ないからだろ……！\n俺はエッチなんかじゃない……！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 125
+    },
+    {
+      "line": 424,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 126,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それは嘘♪　あんなにおちんちん固くして、激しく腰を振って、\nあたしにパンパンしてたのを忘れちゃった？",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/65"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 425,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 426,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "それは嘘♪　あんなにおちんちん固くして、激しく腰を振って、\nあたしにパンパンしてたのを忘れちゃった？",
+      "voice": "50005702/65",
+      "layout": "",
+      "sourceFrameOrder": 126
+    },
+    {
+      "line": 427,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 127,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "しかもこんな、誰かに見つかるかもしれない場所で。",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/66"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 428,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 429,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "しかもこんな、誰かに見つかるかもしれない場所で。",
+      "voice": "50005702/66",
+      "layout": "",
+      "sourceFrameOrder": 127
+    },
+    {
+      "line": 430,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 128,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……だから、誘ったのは先輩の方だろ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 431,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 432,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……だから、誘ったのは先輩の方だろ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 128
+    },
+    {
+      "line": 433,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 129,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だって楽しかったんだもの。\n後輩クンだってスリルを満喫してたでしょ？",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/67"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 434,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 435,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "だって楽しかったんだもの。\n後輩クンだってスリルを満喫してたでしょ？",
+      "voice": "50005702/67",
+      "layout": "",
+      "sourceFrameOrder": 129
+    },
+    {
+      "line": 436,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 130,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……それは、まあ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 437,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 438,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……それは、まあ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 130
+    },
+    {
+      "line": 439,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 131,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "今もゆっくりしてると片付けを担当してる委員の子たちが\n来ちゃうかもってドキドキしてる……",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/68"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 440,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 441,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "今もゆっくりしてると片付けを担当してる委員の子たちが\n来ちゃうかもってドキドキしてる……",
+      "voice": "50005702/68",
+      "layout": "",
+      "sourceFrameOrder": 131
+    },
+    {
+      "line": 442,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 132,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふふっ、ちょっと興奮しちゃうわね♪",
+            "SpeakerName": "ロージー",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "50005702/69"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "120002c"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 443,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 444,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ロージー",
+      "text": "ふふっ、ちょっと興奮しちゃうわね♪",
+      "voice": "50005702/69",
+      "layout": "",
+      "sourceFrameOrder": 132
+    },
+    {
+      "line": 445,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 133,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ……勘弁してくれ……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 446,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 447,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "はぁ……勘弁してくれ……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 133
+    },
+    {
+      "line": 448,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 134,
+        "sceneId": 50005702,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "すっかり調子を取り戻して、いつも通り振り回してくるロージーに、\n俺は呆れて嘆息するしかないのだった。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "s300027",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "s300027",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 449,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 450,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "すっかり調子を取り戻して、いつも通り振り回してくるロージーに、\n俺は呆れて嘆息するしかないのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 134
+    },
+    {
+      "line": 451,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "availability": "playable",
+    "source": "原始bin",
+    "sourceSha256": "501a7596903f8a2c2d4b096c668ac82af6fa4d56eb60635a6c7c80271f78ef99",
+    "sourceFrameCount": 134,
+    "masterVersion": "1794900888_1794900887",
+    "branchGraph": {
+      "occurrences": 0,
+      "branchMasterIds": [],
+      "uniqueBranchMasterIds": []
+    }
+  }
+}

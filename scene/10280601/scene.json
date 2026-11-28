@@ -34,6 +34,8 @@
           "10280601/1": "../../assets/muvluv/audio/voice/e10e5d320593847409fccbd9680aaf10.ogg",
           "10280601/2": "../../assets/muvluv/audio/voice/abc2ea4c3bc972b47be869f3ef9794f9.ogg",
           "10280601/3": "../../assets/muvluv/audio/voice/fb4d553934d3be54b80433a61abdf8ed.ogg",
+          "c117301/Surprised_2": "../../assets/muvluv/audio/voice/16b46638b354d9f479fc9af4c38fd29a.ogg",
+          "c117301/Pleasure_2": "../../assets/muvluv/audio/voice/159c55c2d5e60884493058c68ceb3a25.ogg",
           "10280601/4": "../../assets/muvluv/audio/voice/eb3861354c932a742b3b93094eaff3b9.ogg",
           "10280601/5": "../../assets/muvluv/audio/voice/d538a754137bbbc4dad914eda6f636c9.ogg",
           "10280601/6": "../../assets/muvluv/audio/voice/9268133c5e682c34083ac4e588c5775f.ogg",
@@ -59,6 +61,7 @@
           "10280601/26": "../../assets/muvluv/audio/voice/fdc5e6e687a8a3541878217885ccebd8.ogg",
           "10280601/27": "../../assets/muvluv/audio/voice/5ebac14492208464d82dcdabdd3a54d6.ogg",
           "c120301/Confused_2": "../../assets/muvluv/audio/voice/4d212a1d3a8e68f44967ae782b66b900.ogg",
+          "c117301/Confused_3": "../../assets/muvluv/audio/voice/537a014ae2d127745b45d41de354d865.ogg",
           "10280601/28": "../../assets/muvluv/audio/voice/f5e52168aeb09494cbed270eed17a525.ogg",
           "10280601/29": "../../assets/muvluv/audio/voice/58b3c03fb00ae6b4eb98fac2c1f65aa3.ogg",
           "10280601/30": "../../assets/muvluv/audio/voice/6ef52df315b50f04b832ef2a2e49d562.ogg",
@@ -1980,11 +1983,11 @@
     },
     {
       "line": 75,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "もしかして、怖気づいた？",
-      "voice": "",
+      "voice": "c117301/Surprised_2",
       "layout": "",
       "sourceFrameOrder": 24
     },
@@ -2177,11 +2180,11 @@
     },
     {
       "line": 82,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "くす、期待してるね？",
-      "voice": "",
+      "voice": "c117301/Pleasure_2",
       "layout": "",
       "sourceFrameOrder": 26
     },
@@ -4992,11 +4995,11 @@
     },
     {
       "line": 234,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "さすがに、そう簡単にはいかないからね……！",
-      "voice": "",
+      "voice": "c117301/Confused_3",
       "layout": "",
       "sourceFrameOrder": 68
     },

@@ -1,0 +1,6903 @@
+{
+  "id": "20210101",
+  "title": "夢中になれるもの",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "20210101",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-20090.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-20090.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-20090.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-20090.png",
+      "backgrounds": {
+        "20090": "../../assets/muvluv/backgrounds/background-20090.png",
+        "20042": "../../assets/muvluv/backgrounds/background-20042.png",
+        "30332": "../../assets/muvluv/backgrounds/background-30332.png",
+        "20082": "../../assets/muvluv/backgrounds/background-20082.png",
+        "40042": "../../assets/muvluv/backgrounds/background-40042.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10042": "../../assets/muvluv/audio/bgm/10042.ogg",
+          "10040": "../../assets/muvluv/audio/bgm/10040.ogg",
+          "10001": "../../assets/muvluv/audio/bgm/10001.ogg"
+        },
+        "voice": {
+          "c117301/Crying_2": "../../assets/muvluv/audio/voice/46158cb804a8b5c4c8881419f1cade34.ogg",
+          "c117301/Confused": "../../assets/muvluv/audio/voice/4ef3ad10487bd3546bd7e24d361c6539.ogg",
+          "c117301/Happiness_2": "../../assets/muvluv/audio/voice/73431be175a8e7b41b8308365e647bdc.ogg",
+          "c117301/Thank": "../../assets/muvluv/audio/voice/3cee1f8bdbbfe464589d41cff8f9b211.ogg",
+          "c117301/Confused_2": "../../assets/muvluv/audio/voice/6b520946bd430dc4ebb3cb457e676fbf.ogg",
+          "c117301/Surprised_2": "../../assets/muvluv/audio/voice/16b46638b354d9f479fc9af4c38fd29a.ogg",
+          "c117301/Anger_2": "../../assets/muvluv/audio/voice/826b6ab091e1ec446a55fa3d58cf1a70.ogg",
+          "c117301/Hesitation": "../../assets/muvluv/audio/voice/8ed7233bf8e9e80419638cc34ea08354.ogg",
+          "c117301/Objection": "../../assets/muvluv/audio/voice/55de2fabe4760944597e8784ac385763.ogg",
+          "c117301/Apology": "../../assets/muvluv/audio/voice/1e4372f15483dd6408d0e7f4f1acb1b5.ogg",
+          "c117301/Confused_3": "../../assets/muvluv/audio/voice/537a014ae2d127745b45d41de354d865.ogg",
+          "c117301/Surprised_3": "../../assets/muvluv/audio/voice/4df662e8aa83199488d50035d9170a2b.ogg"
+        },
+        "bgvoice": {},
+        "se": {
+          "joy": "../../assets/muvluv/audio/se/joy.ogg",
+          "grump": "../../assets/muvluv/audio/se/grump.ogg",
+          "laugh": "../../assets/muvluv/audio/se/laugh.ogg",
+          "hush": "../../assets/muvluv/audio/se/hush.ogg",
+          "huh": "../../assets/muvluv/audio/se/huh.ogg",
+          "sigh": "../../assets/muvluv/audio/se/sigh.ogg",
+          "depression": "../../assets/muvluv/audio/se/depression.ogg",
+          "rage": "../../assets/muvluv/audio/se/rage.ogg",
+          "jam": "../../assets/muvluv/audio/se/jam.ogg",
+          "panic": "../../assets/muvluv/audio/se/panic.ogg",
+          "gasp": "../../assets/muvluv/audio/se/gasp.ogg",
+          "surprise": "../../assets/muvluv/audio/se/surprise.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "117301s": {
+          "key": "117301s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/117301s/117301s.json",
+          "atlas": "../../assets/muvluv/spine/117301s/117301s.atlas",
+          "textureBase": "../../assets/muvluv/spine/117301s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {}
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "20090"
+          }
+        },
+        "background": {
+          "AssetId": "20090"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20090"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 3,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 4,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "…………",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 5,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……あの時……セレノシア島で、\nザルトゥームの未来をかけて戦った時……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20090"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "20090"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 6,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 7,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……あの時……セレノシア島で、\nザルトゥームの未来をかけて戦った時……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 8,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "一緒に戦った皆……それに、敵であるイザナミでさえ、\n理想や強い想いを持っていて、そのために戦ってた……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20090"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20090"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 9,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 10,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "一緒に戦った皆……それに、敵であるイザナミでさえ、\n理想や強い想いを持っていて、そのために戦ってた……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 11,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だけど、私は……私、は――――",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20090"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 12,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 13,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "だけど、私は……私、は――――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 14,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ふぅ。この案件はこれでよしと。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Crying_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "ColorType": 1,
+            "BgmAssetId": "10042",
+            "FadeType": 2,
+            "FadeInDuration": 750,
+            "FadeWaitDuration": 150,
+            "FadeOutDuration": 1500,
+            "FadeTiming": 0,
+            "SoundEffect": "joy"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "EmotionType": 1,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "ColorType": 1,
+          "BgmAssetId": "10042",
+          "FadeType": 2,
+          "FadeInDuration": 750,
+          "FadeWaitDuration": 150,
+          "FadeOutDuration": 1500,
+          "FadeTiming": 0,
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "EmotionType": 1,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 15,
+      "type": "bgmPlay",
+      "cue": "10042"
+    },
+    {
+      "line": 16,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-6"
+    },
+    {
+      "line": 17,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 18,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……ふぅ。この案件はこれでよしと。",
+      "voice": "c117301/Crying_2",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 19,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "今日のタスクは……まだ結構残ってるね。\n最近は依頼も多いし、みんな新しい社会に不安を抱いてるってことかな。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042",
+            "SoundEffect": "grump"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 14
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 14
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 20,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-7"
+    },
+    {
+      "line": 21,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 22,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "今日のタスクは……まだ結構残ってるね。\n最近は依頼も多いし、みんな新しい社会に不安を抱いてるってことかな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 23,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ま、実はザルトゥーム島が昔からイザナミに管理されてるって判明して、\nそれを戦って倒して……これからについて、怖がらない方が難しいよね。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Confused"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 24,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 25,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ま、実はザルトゥーム島が昔からイザナミに管理されてるって判明して、\nそれを戦って倒して……これからについて、怖がらない方が難しいよね。",
+      "voice": "c117301/Confused",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 26,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（……私もその戦いにいたはずなのに、\nなんで他人事みたいに考えちゃうんだろう）",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 27,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 28,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "（……私もその戦いにいたはずなのに、\nなんで他人事みたいに考えちゃうんだろう）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 29,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（ううん、理由は分かってる。あの時私は……\nみんなほど熱くなれなかったんだ）",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 30,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 31,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "（ううん、理由は分かってる。あの時私は……\nみんなほど熱くなれなかったんだ）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10
+    },
+    {
+      "line": 32,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（役立つハッキング技術を持っていても『夢中になれるもの』がない。\n譲れない信念とか、理想とか、強い想いとか……それが、私にはない）",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 33,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 34,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "（役立つハッキング技術を持っていても『夢中になれるもの』がない。\n譲れない信念とか、理想とか、強い想いとか……それが、私にはない）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11
+    },
+    {
+      "line": 35,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……はあ。こんな気分のまま仕事を続けるなんてコスパ悪すぎ。\nいったん集中！　パパっと終わらせちゃおう！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Crying_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042",
+            "SoundEffect": "grump"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 8,
+            "EmotionType": 14,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 1
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 8,
+            "EmotionType": 14,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 36,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-12"
+    },
+    {
+      "line": 37,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 38,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……はあ。こんな気分のまま仕事を続けるなんてコスパ悪すぎ。\nいったん集中！　パパっと終わらせちゃおう！",
+      "voice": "c117301/Crying_2",
+      "layout": "",
+      "sourceFrameOrder": 12
+    },
+    {
+      "line": 39,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あと――仕事が終わったら、相談相手でも呼ぼうかな。\nひとりで悩んでても、限界があるだろうし。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Happiness_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042",
+            "SoundEffect": "joy"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 40,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-13"
+    },
+    {
+      "line": 41,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 42,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "あと――仕事が終わったら、相談相手でも呼ぼうかな。\nひとりで悩んでても、限界があるだろうし。",
+      "voice": "c117301/Happiness_2",
+      "layout": "",
+      "sourceFrameOrder": 13
+    },
+    {
+      "line": 43,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……で、俺が呼び出されたってわけか。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042",
+            "FadeType": 3,
+            "FadeTiming": 0
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042",
+          "FadeType": 3,
+          "FadeTiming": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 44,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 45,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……で、俺が呼び出されたってわけか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 14
+    },
+    {
+      "line": 46,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "来てくれてありがとう。%usernameusernameuserna%なら、\n何を話しても大丈夫かなと思ってさ。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Thank"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042",
+            "SoundEffect": "laugh"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 13,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042",
+          "SoundEffect": "laugh"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 13,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 47,
+      "type": "soundEffect",
+      "cue": "laugh",
+      "tag": "frame-15"
+    },
+    {
+      "line": 48,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 49,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "来てくれてありがとう。<user>なら、\n何を話しても大丈夫かなと思ってさ。",
+      "voice": "c117301/Thank",
+      "layout": "",
+      "sourceFrameOrder": 15
+    },
+    {
+      "line": 50,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もちろん、なんでも話してくれ。\n……ちなみに仕事の方は大丈夫なのか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 51,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 52,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "もちろん、なんでも話してくれ。\n……ちなみに仕事の方は大丈夫なのか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16
+    },
+    {
+      "line": 53,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "うん、ちょうどさっきひと段落したところだよ。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 54,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 55,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "うん、ちょうどさっきひと段落したところだよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 17
+    },
+    {
+      "line": 56,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……それで、まあ、深刻な悩みとかじゃないんだけどさ。\n今の私の、私自身に対する考え？　みたいなものを聞いてほしくって。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Confused_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042",
+            "SoundEffect": "grump"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 14,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 950,
+            "MovePathXs": [
+              0,
+              500,
+              -500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 950
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 14,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 950,
+            "MovePathXs": [
+              0,
+              500,
+              -500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 950
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 57,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-18"
+    },
+    {
+      "line": 58,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 59,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……それで、まあ、深刻な悩みとかじゃないんだけどさ。\n今の私の、私自身に対する考え？　みたいなものを聞いてほしくって。",
+      "voice": "c117301/Confused_2",
+      "layout": "",
+      "sourceFrameOrder": 18
+    },
+    {
+      "line": 60,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お前の、お前自身に対する考え……？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 61,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 62,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "お前の、お前自身に対する考え……？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19
+    },
+    {
+      "line": 63,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "イザナミとの戦いを振り返った時に……\n%usernameusernameuserna%や皆には、理想や強い想いがあった。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 64,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 65,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "イザナミとの戦いを振り返った時に……\n<user>や皆には、理想や強い想いがあった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20
+    },
+    {
+      "line": 66,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そして、敵であるイザナミだって、\n譲れないものがあるからこそ戦っていた……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "20042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 67,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 68,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "そして、敵であるイザナミだって、\n譲れないものがあるからこそ戦っていた……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 21
+    },
+    {
+      "line": 69,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あの場で、もしかしたら、私だけが……\nそういう『熱』を持ててなかったんじゃないかって。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Crying_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040",
+            "SoundEffect": "hush"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 70,
+      "type": "bgmStop"
+    },
+    {
+      "line": 71,
+      "type": "bgmPlay",
+      "cue": "10040"
+    },
+    {
+      "line": 72,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-22"
+    },
+    {
+      "line": 73,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 74,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "あの場で、もしかしたら、私だけが……\nそういう『熱』を持ててなかったんじゃないかって。",
+      "voice": "c117301/Crying_2",
+      "layout": "",
+      "sourceFrameOrder": 22
+    },
+    {
+      "line": 75,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……そうは言っても、エヴィはあの時、\nめちゃくちゃ貢献してくれたじゃないか。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 76,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 77,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……そうは言っても、エヴィはあの時、\nめちゃくちゃ貢献してくれたじゃないか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 23
+    },
+    {
+      "line": 78,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "マスドライバーの制御系統をハッキングしたこと？\nあれはできることをやっただけだよ。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Surprised_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040",
+            "SoundEffect": "huh"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 79,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-24"
+    },
+    {
+      "line": 80,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 81,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "マスドライバーの制御系統をハッキングしたこと？\nあれはできることをやっただけだよ。",
+      "voice": "c117301/Surprised_2",
+      "layout": "",
+      "sourceFrameOrder": 24
+    },
+    {
+      "line": 82,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "別に使命感とか責任感とか、そういう強い意志があったわけじゃない。\n大体、ファルファッラがいたからできたことだし。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 83,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 84,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "別に使命感とか責任感とか、そういう強い意志があったわけじゃない。\n大体、ファルファッラがいたからできたことだし。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25
+    },
+    {
+      "line": 85,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……その『熱』を持ってるかどうかって、\nそんなに大事なことなのか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 86,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 87,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……その『熱』を持ってるかどうかって、\nそんなに大事なことなのか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 26
+    },
+    {
+      "line": 88,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "皆は……当たり前みたいに持ってるから、\n分からないかもしれないけど。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Anger_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040",
+            "SoundEffect": "hush"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 89,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-27"
+    },
+    {
+      "line": 90,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 91,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "皆は……当たり前みたいに持ってるから、\n分からないかもしれないけど。",
+      "voice": "c117301/Anger_2",
+      "layout": "",
+      "sourceFrameOrder": 27
+    },
+    {
+      "line": 92,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "持ってない側からしたら……なんて言ったらいいんだろう。\n眩しいというか、羨ましいというか。でも、違うような……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Hesitation"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 93,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 94,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "持ってない側からしたら……なんて言ったらいいんだろう。\n眩しいというか、羨ましいというか。でも、違うような……",
+      "voice": "c117301/Hesitation",
+      "layout": "",
+      "sourceFrameOrder": 28
+    },
+    {
+      "line": 95,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あった方がいいのかなって、思ったりするよ。\nでも、どうやって見つけるのかすら分からない。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040",
+            "SoundEffect": "grump"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 14
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 14
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 96,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-29"
+    },
+    {
+      "line": 97,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 98,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "あった方がいいのかなって、思ったりするよ。\nでも、どうやって見つけるのかすら分からない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 29
+    },
+    {
+      "line": 99,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "強い想いのよりどころ……『夢中になれるもの』とか、そういうの。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 100,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 101,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "強い想いのよりどころ……『夢中になれるもの』とか、そういうの。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 30
+    },
+    {
+      "line": 102,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "エヴィの場合、セキュリティコンサルの仕事とか、\nハッキングで悪い奴を懲らしめるとかは違うのか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 103,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 104,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "エヴィの場合、セキュリティコンサルの仕事とか、\nハッキングで悪い奴を懲らしめるとかは違うのか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 31
+    },
+    {
+      "line": 105,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "実際、イザナミとの戦いに限らなくたって、\nお前はその技術で多くの人々を助けてきたはずだろ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 106,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 107,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "実際、イザナミとの戦いに限らなくたって、\nお前はその技術で多くの人々を助けてきたはずだろ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 32
+    },
+    {
+      "line": 108,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だったら、やりがいを感じたり、熱意をもって取り組んだりしていても\n不思議じゃないと思うんだが。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 109,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 110,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "だったら、やりがいを感じたり、熱意をもって取り組んだりしていても\n不思議じゃないと思うんだが。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 33
+    },
+    {
+      "line": 111,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……確かにこの技術は役立つし、頑張って習得した能力だよ。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Confused"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 112,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 113,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……確かにこの技術は役立つし、頑張って習得した能力だよ。",
+      "voice": "c117301/Confused",
+      "layout": "",
+      "sourceFrameOrder": 34
+    },
+    {
+      "line": 114,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "でも最近は、むしろ……これを活用するのは、\n本当に正しいことなのかなって……そう考えちゃうんだ。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Objection"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040",
+            "SoundEffect": "grump"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 14
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 14
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 115,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-35"
+    },
+    {
+      "line": 116,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 117,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "でも最近は、むしろ……これを活用するのは、\n本当に正しいことなのかなって……そう考えちゃうんだ。",
+      "voice": "c117301/Objection",
+      "layout": "",
+      "sourceFrameOrder": 35
+    },
+    {
+      "line": 118,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 36,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（……おいおい、これでどこが『深刻な悩みじゃない』だって？\n本人が自覚してるよりもずっと重症じゃないか……）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 119,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 120,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（……おいおい、これでどこが『深刻な悩みじゃない』だって？\n本人が自覚してるよりもずっと重症じゃないか……）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 36
+    },
+    {
+      "line": 121,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 37,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……もちろん、これは私が勝手に考え込んでるだけで、\n皆に聞けばそんなことないって言ってくれると思う。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 122,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 123,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……もちろん、これは私が勝手に考え込んでるだけで、\n皆に聞けばそんなことないって言ってくれると思う。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 37
+    },
+    {
+      "line": 124,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 38,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それでも……皆みたいに『熱意』や『情熱』を持ってない人間が、\n技術だけは持っていて、たまたま今は役立ってるってだけで……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Objection"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 125,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 126,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "それでも……皆みたいに『熱意』や『情熱』を持ってない人間が、\n技術だけは持っていて、たまたま今は役立ってるってだけで……",
+      "voice": "c117301/Objection",
+      "layout": "",
+      "sourceFrameOrder": 38
+    },
+    {
+      "line": 127,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 39,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "褒められるようなことは、何もないんだよね。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Crying_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040",
+            "SoundEffect": "sigh"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 10
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 10
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 128,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-39"
+    },
+    {
+      "line": 129,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 130,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "褒められるようなことは、何もないんだよね。",
+      "voice": "c117301/Crying_2",
+      "layout": "",
+      "sourceFrameOrder": 39
+    },
+    {
+      "line": 131,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 40,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そんなことはないだろ――って言っても、か。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 132,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 133,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "そんなことはないだろ――って言っても、か。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 40
+    },
+    {
+      "line": 134,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 41,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "うん。別に慰めてほしいわけじゃないし、自分が悲観的に\nなりすぎてるっていうのも分かってるよ。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Crying_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 135,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 136,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "うん。別に慰めてほしいわけじゃないし、自分が悲観的に\nなりすぎてるっていうのも分かってるよ。",
+      "voice": "c117301/Crying_2",
+      "layout": "",
+      "sourceFrameOrder": 41
+    },
+    {
+      "line": 137,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 42,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それでひとりでぐるぐる考え込んで、パフォーマンスを下げるなんて、\nコスパが悪すぎる。だから話を聞いてもらったんだ。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Confused_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040",
+            "SoundEffect": "depression"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 138,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-42"
+    },
+    {
+      "line": 139,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 140,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "それでひとりでぐるぐる考え込んで、パフォーマンスを下げるなんて、\nコスパが悪すぎる。だから話を聞いてもらったんだ。",
+      "voice": "c117301/Confused_2",
+      "layout": "",
+      "sourceFrameOrder": 42
+    },
+    {
+      "line": 141,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 43,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なるほどな……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 142,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 143,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "なるほどな……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 43
+    },
+    {
+      "line": 144,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 44,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（エヴィにとっては、『熱意』や『情熱』を持っているかどうか、\nそれが重要で……持ってない自分が後ろめたいってことか）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 145,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 146,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（エヴィにとっては、『熱意』や『情熱』を持っているかどうか、\nそれが重要で……持ってない自分が後ろめたいってことか）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 44
+    },
+    {
+      "line": 147,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 45,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（もちろん、恥ずかしく思う必要なんて一切ない。\n俺からすりゃ、学生やりつつ仕事をこなすエヴィは立派だ）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 148,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 149,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（もちろん、恥ずかしく思う必要なんて一切ない。\n俺からすりゃ、学生やりつつ仕事をこなすエヴィは立派だ）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 45
+    },
+    {
+      "line": 150,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 46,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（……でも、それだけじゃ足りなく感じるぐらい、\nあの戦いで刺激を受けて、考え方が変わりつつあるんだな）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 151,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 152,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（……でも、それだけじゃ足りなく感じるぐらい、\nあの戦いで刺激を受けて、考え方が変わりつつあるんだな）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 46
+    },
+    {
+      "line": 153,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 47,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ごめん、思ってたよりも話し込んじゃったね。\nでも多少スッキリしたよ、ありがとう。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Apology"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "SoundEffect": "depression"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 5,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 5,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 154,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-47"
+    },
+    {
+      "line": 155,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 156,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……ごめん、思ってたよりも話し込んじゃったね。\nでも多少スッキリしたよ、ありがとう。",
+      "voice": "c117301/Apology",
+      "layout": "",
+      "sourceFrameOrder": 47
+    },
+    {
+      "line": 157,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 48,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "スッキリしたのなら良かったが……どうするんだ？\nさっき、見つけようにも見つけ方が分からないって言ってただろ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 158,
+      "type": "bgmStop"
+    },
+    {
+      "line": 159,
+      "type": "bgmPlay",
+      "cue": "10042"
+    },
+    {
+      "line": 160,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 161,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "スッキリしたのなら良かったが……どうするんだ？\nさっき、見つけようにも見つけ方が分からないって言ってただろ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 48
+    },
+    {
+      "line": 162,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 49,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "今すぐ答えを出すっていうのも無理でしょ？\nそこに時間を割き続けるのはコスパ悪いよ。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 163,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 164,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "今すぐ答えを出すっていうのも無理でしょ？\nそこに時間を割き続けるのはコスパ悪いよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 49
+    },
+    {
+      "line": 165,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 50,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "私だけでもそうなのに、%usernameusernameuserna%まで付き合わせたら、\nもうコスパ大赤字になっちゃう。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Hesitation"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042",
+            "SoundEffect": "grump"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 14,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 950,
+            "MovePathXs": [
+              0,
+              500,
+              -500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 950
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 14,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 950,
+            "MovePathXs": [
+              0,
+              500,
+              -500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 950
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 166,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-50"
+    },
+    {
+      "line": 167,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 168,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "私だけでもそうなのに、<user>まで付き合わせたら、\nもうコスパ大赤字になっちゃう。",
+      "voice": "c117301/Hesitation",
+      "layout": "",
+      "sourceFrameOrder": 50
+    },
+    {
+      "line": 169,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 51,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "初めて聞いたな、コスパ大赤字……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 170,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 171,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "初めて聞いたな、コスパ大赤字……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 51
+    },
+    {
+      "line": 172,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 52,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だから、ゆっくり考えていこうかなって。\n幸いにも時間はあるしさ。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 173,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 174,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "だから、ゆっくり考えていこうかなって。\n幸いにも時間はあるしさ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 52
+    },
+    {
+      "line": 175,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 53,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そうか……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 176,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 177,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "そうか……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 53
+    },
+    {
+      "line": 178,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 54,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（本人はこう言っているが……ハッキング技術も含めて、\n自分に対する評価が根底から揺らいでるエヴィを放ってはおけない）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 179,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 180,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（本人はこう言っているが……ハッキング技術も含めて、\n自分に対する評価が根底から揺らいでるエヴィを放ってはおけない）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 54
+    },
+    {
+      "line": 181,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 55,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なあエヴィ、時間があるっていうのなら、外に出ないか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 182,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 183,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "なあエヴィ、時間があるっていうのなら、外に出ないか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 55
+    },
+    {
+      "line": 184,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 56,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "え、なんで？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Surprised_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042",
+            "SoundEffect": "huh"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 185,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-56"
+    },
+    {
+      "line": 186,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 187,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "え、なんで？",
+      "voice": "c117301/Surprised_2",
+      "layout": "",
+      "sourceFrameOrder": 56
+    },
+    {
+      "line": 188,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 57,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "対処法を思いついたんだ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 189,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 190,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "対処法を思いついたんだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 57
+    },
+    {
+      "line": 191,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 58,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……対処法？　それと外に出ることに、どんな関係があるの？\n先に何するか教えてほしいんだけど。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Confused_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042",
+            "SoundEffect": "hush"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 192,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-58"
+    },
+    {
+      "line": 193,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 194,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……対処法？　それと外に出ることに、どんな関係があるの？\n先に何するか教えてほしいんだけど。",
+      "voice": "c117301/Confused_2",
+      "layout": "",
+      "sourceFrameOrder": 58
+    },
+    {
+      "line": 195,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 59,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いちいち説明してたらタイパが悪い。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 196,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 197,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "いちいち説明してたらタイパが悪い。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 59
+    },
+    {
+      "line": 198,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 60,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "むっ、何それ。からかってる？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Anger_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042",
+            "SoundEffect": "rage"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3,
+            "EmotionType": 3,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042",
+          "SoundEffect": "rage"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3,
+            "EmotionType": 3,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 199,
+      "type": "soundEffect",
+      "cue": "rage",
+      "tag": "frame-60"
+    },
+    {
+      "line": 200,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 201,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "むっ、何それ。からかってる？",
+      "voice": "c117301/Anger_2",
+      "layout": "",
+      "sourceFrameOrder": 60
+    },
+    {
+      "line": 202,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 61,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "本当のことだ。\nあと、こうして押し問答してるのも、タイパ悪いぞ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 203,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 204,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "本当のことだ。\nあと、こうして押し問答してるのも、タイパ悪いぞ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 61
+    },
+    {
+      "line": 205,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 62,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "全部それで言い返す気じゃん……\n分かった分かった。ついて行くよ。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20042",
+            "BgmAssetId": "10042",
+            "SoundEffect": "sigh"
+          },
+          "Character2": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 10
+          }
+        },
+        "background": {
+          "AssetId": "20042",
+          "BgmAssetId": "10042",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 10
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 206,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-62"
+    },
+    {
+      "line": 207,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 208,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "全部それで言い返す気じゃん……\n分かった分かった。ついて行くよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 62
+    },
+    {
+      "line": 209,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 63,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……人が多くて賑わってるねぇ。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "ColorType": 1,
+            "BgmAssetId": "10001",
+            "FadeType": 3,
+            "FadeTiming": 0,
+            "SoundEffect": "jam"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "ColorType": 1,
+          "BgmAssetId": "10001",
+          "FadeType": 3,
+          "FadeTiming": 0,
+          "SoundEffect": "jam"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 210,
+      "type": "bgmStop"
+    },
+    {
+      "line": 211,
+      "type": "bgmPlay",
+      "cue": "10001"
+    },
+    {
+      "line": 212,
+      "type": "soundEffect",
+      "cue": "jam",
+      "tag": "frame-63"
+    },
+    {
+      "line": 213,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 214,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……人が多くて賑わってるねぇ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 63
+    },
+    {
+      "line": 215,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 64,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "復興もだいぶ進んだしな。\n皆の生活も元通りに……いや、戻ったわけじゃないか。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 216,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 217,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "復興もだいぶ進んだしな。\n皆の生活も元通りに……いや、戻ったわけじゃないか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 64
+    },
+    {
+      "line": 218,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 65,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "イザナミの支配を打破したわけだからね。\nそりゃ、元に戻ったら変だよ。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Confused_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "SoundEffect": "depression"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 219,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-65"
+    },
+    {
+      "line": 220,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 221,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "イザナミの支配を打破したわけだからね。\nそりゃ、元に戻ったら変だよ。",
+      "voice": "c117301/Confused_2",
+      "layout": "",
+      "sourceFrameOrder": 65
+    },
+    {
+      "line": 222,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 66,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ。俺達は自由に未来を選ぶ権利を得た。\nだけどそれは、素敵な未来を保証してくれるチケットじゃない。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 223,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 224,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ。俺達は自由に未来を選ぶ権利を得た。\nだけどそれは、素敵な未来を保証してくれるチケットじゃない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 66
+    },
+    {
+      "line": 225,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 67,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……うん。だからこそ、この世界をより良くするんだって、\n皆は情熱を燃やしてるわけだよね。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 226,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-67"
+    },
+    {
+      "line": 227,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 228,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……うん。だからこそ、この世界をより良くするんだって、\n皆は情熱を燃やしてるわけだよね。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 67
+    },
+    {
+      "line": 229,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 68,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（……こりゃいよいよ重症だな）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 230,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 231,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（……こりゃいよいよ重症だな）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 68
+    },
+    {
+      "line": 232,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 69,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ところで、エヴィ。\nまったく別の話をしてもいいか。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 233,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 234,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ところで、エヴィ。\nまったく別の話をしてもいいか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 69
+    },
+    {
+      "line": 235,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 70,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "うん？　何？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Surprised_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 236,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-70"
+    },
+    {
+      "line": 237,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 238,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "うん？　何？",
+      "voice": "c117301/Surprised_2",
+      "layout": "",
+      "sourceFrameOrder": 70
+    },
+    {
+      "line": 239,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 71,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "今度開かれる合同球技大会については知ってるか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 240,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 241,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "今度開かれる合同球技大会については知ってるか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 71
+    },
+    {
+      "line": 242,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 72,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……なんとなく耳に入れてる程度だけど。\nＬＯＣとスカラが、校区をまたいで合同で開くっていうあれ？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 243,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-72"
+    },
+    {
+      "line": 244,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 245,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……なんとなく耳に入れてる程度だけど。\nＬＯＣとスカラが、校区をまたいで合同で開くっていうあれ？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 72
+    },
+    {
+      "line": 246,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 73,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ。最近のザルトゥーム学園は、\n校区間の交流を活発化させる流れにある。その一環だな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 247,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 248,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ。最近のザルトゥーム学園は、\n校区間の交流を活発化させる流れにある。その一環だな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 73
+    },
+    {
+      "line": 249,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 74,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――イザナミの支配が解けた後、\n人々は自分達が自由を勝ち取ったことを喜んだ。"
+          },
+          "Background": {
+            "AssetId": "20082",
+            "ColorType": 1,
+            "ShaderType": 1,
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "20082",
+          "ColorType": 1,
+          "ShaderType": 1,
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 250,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 251,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "――イザナミの支配が解けた後、\n人々は自分達が自由を勝ち取ったことを喜んだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 74
+    },
+    {
+      "line": 252,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 75,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "各校区の生徒が力を合わせ、『八咫烏』を打ち倒す様は、\n人々の心に希望と憧憬を呼び起こさせた。"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "ColorType": 1,
+            "ShaderType": 1,
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "ColorType": 1,
+          "ShaderType": 1,
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 253,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 254,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "各校区の生徒が力を合わせ、『八咫烏』を打ち倒す様は、\n人々の心に希望と憧憬を呼び起こさせた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 75
+    },
+    {
+      "line": 255,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 76,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（しかし、同時に……ひとつの校区では、\nイザナミに抗えなかっただろうという実感もあった）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "ColorType": 1,
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "ColorType": 1,
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 256,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 257,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（しかし、同時に……ひとつの校区では、\nイザナミに抗えなかっただろうという実感もあった）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 76
+    },
+    {
+      "line": 258,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 77,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（各校区は学園全体での連携・協力の重要性を痛感し、\n今まで以上の交流を行い、結びつきを強めようとしている）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 259,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 260,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（各校区は学園全体での連携・協力の重要性を痛感し、\n今まで以上の交流を行い、結びつきを強めようとしている）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 77
+    },
+    {
+      "line": 261,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 78,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（だからこそ、こうして校区をまたいだイベントが提言され……\nＬＯＣとスカラが、自主的にその先陣を切った）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 262,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 263,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（だからこそ、こうして校区をまたいだイベントが提言され……\nＬＯＣとスカラが、自主的にその先陣を切った）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 78
+    },
+    {
+      "line": 264,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 79,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "スカラは、修復が終わったばっかりのコロシアムを貸し出すんでしょ。\nよくやるよね……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 265,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-79"
+    },
+    {
+      "line": 266,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 267,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "スカラは、修復が終わったばっかりのコロシアムを貸し出すんでしょ。\nよくやるよね……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 79
+    },
+    {
+      "line": 268,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 80,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "両校区の生徒が参加するんだ、\nあれぐらいのスケールがないと困るんだろう。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 269,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 270,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "両校区の生徒が参加するんだ、\nあれぐらいのスケールがないと困るんだろう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 80
+    },
+    {
+      "line": 271,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 81,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そうは言ってもねえ……大体の概要を踏まえると、\nこれってリバティとスカラの政治的結託の予兆だよね。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Confused_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "SoundEffect": "depression"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 272,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-81"
+    },
+    {
+      "line": 273,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 274,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "そうは言ってもねえ……大体の概要を踏まえると、\nこれってリバティとスカラの政治的結託の予兆だよね。",
+      "voice": "c117301/Confused_2",
+      "layout": "",
+      "sourceFrameOrder": 81
+    },
+    {
+      "line": 275,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 82,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あるいはお互いに、結託に値するかどうかの値踏みをしてる。\n大体そんなところじゃない？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 10
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 10
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 276,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-82"
+    },
+    {
+      "line": 277,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 278,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "あるいはお互いに、結託に値するかどうかの値踏みをしてる。\n大体そんなところじゃない？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 82
+    },
+    {
+      "line": 279,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 83,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そういう思惑がまったくないわけじゃないだろうな。\nだが、俺達が気にしたって仕方ない。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 280,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 281,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "そういう思惑がまったくないわけじゃないだろうな。\nだが、俺達が気にしたって仕方ない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 83
+    },
+    {
+      "line": 282,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 84,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ま、それはそうだね。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Confused_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "SoundEffect": "depression"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 283,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-84"
+    },
+    {
+      "line": 284,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 285,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ま、それはそうだね。",
+      "voice": "c117301/Confused_2",
+      "layout": "",
+      "sourceFrameOrder": 84
+    },
+    {
+      "line": 286,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 85,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……それで、球技大会の話がどうしたの？\n私の相談事と、何か関係してるわけ？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Surprised_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 287,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-85"
+    },
+    {
+      "line": 288,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 289,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……それで、球技大会の話がどうしたの？\n私の相談事と、何か関係してるわけ？",
+      "voice": "c117301/Surprised_2",
+      "layout": "",
+      "sourceFrameOrder": 85
+    },
+    {
+      "line": 290,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 86,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "実は俺、その球技大会に運営側で協力してるんだ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 291,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 292,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "実は俺、その球技大会に運営側で協力してるんだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 86
+    },
+    {
+      "line": 293,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 87,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "へぇ。本当にどこにでも手を貸してるんだね。\nやっぱり生徒会として？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 294,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 295,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "へぇ。本当にどこにでも手を貸してるんだね。\nやっぱり生徒会として？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 87
+    },
+    {
+      "line": 296,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 88,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "名義はそうなんだが……根本的には、俺個人の意思だ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 297,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 298,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "名義はそうなんだが……根本的には、俺個人の意思だ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 88
+    },
+    {
+      "line": 299,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 89,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "スポーツが大好きだったりするの？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Surprised_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 300,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-89"
+    },
+    {
+      "line": 301,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 302,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "スポーツが大好きだったりするの？",
+      "voice": "c117301/Surprised_2",
+      "layout": "",
+      "sourceFrameOrder": 89
+    },
+    {
+      "line": 303,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 90,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや……スカラコロシアムをぶっ壊すよう指示したのって、\n俺だから……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 304,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 305,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "いや……スカラコロシアムをぶっ壊すよう指示したのって、\n俺だから……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 90
+    },
+    {
+      "line": 306,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 91,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………あれはその、後で事情を聞いたけど、\n仕方のないことだったじゃん。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Confused_3"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "SoundEffect": "panic"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 950,
+            "MovePathXs": [
+              0,
+              500,
+              -500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 950
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "SoundEffect": "panic"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 950,
+            "MovePathXs": [
+              0,
+              500,
+              -500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 950
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 307,
+      "type": "soundEffect",
+      "cue": "panic",
+      "tag": "frame-91"
+    },
+    {
+      "line": 308,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 309,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "…………あれはその、後で事情を聞いたけど、\n仕方のないことだったじゃん。",
+      "voice": "c117301/Confused_3",
+      "layout": "",
+      "sourceFrameOrder": 91
+    },
+    {
+      "line": 310,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 92,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そりゃ、非がないとは言われてるけどな。\nそれでも、さすがに罪悪感とか、責任とかは感じてるんだよ！",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 311,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 312,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "そりゃ、非がないとは言われてるけどな。\nそれでも、さすがに罪悪感とか、責任とかは感じてるんだよ！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 92
+    },
+    {
+      "line": 313,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 93,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なるほどねぇ……それでお手伝いに名乗りを上げたと。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 314,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 315,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "なるほどねぇ……それでお手伝いに名乗りを上げたと。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 93
+    },
+    {
+      "line": 316,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 94,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ。そこでだな……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 317,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 318,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ。そこでだな……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 94
+    },
+    {
+      "line": 319,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 95,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（エヴィは自分が考えているよりもずっと、\n彼女の言う『情熱』との相性がいい）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 320,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 321,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（エヴィは自分が考えているよりもずっと、\n彼女の言う『情熱』との相性がいい）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 95
+    },
+    {
+      "line": 322,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 96,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（何かきっかけがひとつあれば、大きく変われるはずだ）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 323,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 324,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（何かきっかけがひとつあれば、大きく変われるはずだ）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 96
+    },
+    {
+      "line": 325,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 97,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……？　急に黙って、何？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Surprised_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 326,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-97"
+    },
+    {
+      "line": 327,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 328,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ん……？　急に黙って、何？",
+      "voice": "c117301/Surprised_2",
+      "layout": "",
+      "sourceFrameOrder": 97
+    },
+    {
+      "line": 329,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 98,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや、きっかけってやつは、時には誰かが作った方が……\nそう、タイパがいいはずだ、と思ってな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 330,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 331,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "いや、きっかけってやつは、時には誰かが作った方が……\nそう、タイパがいいはずだ、と思ってな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 98
+    },
+    {
+      "line": 332,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 99,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "え？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "SoundEffect": "gasp"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 9
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "SoundEffect": "gasp"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 9
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 333,
+      "type": "soundEffect",
+      "cue": "gasp",
+      "tag": "frame-99"
+    },
+    {
+      "line": 334,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 335,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "え？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 99
+    },
+    {
+      "line": 336,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 100,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "エヴィ、お前、球技大会の運営委員をやってみないか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 337,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 338,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "エヴィ、お前、球技大会の運営委員をやってみないか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 100
+    },
+    {
+      "line": 339,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 101,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "え？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "30332",
+            "BgmAssetId": "10001",
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 200,
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "30332",
+          "BgmAssetId": "10001",
+          "ShakeAxisFlags": 1,
+          "ShakeStrength": 200,
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "117301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 340,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-101"
+    },
+    {
+      "line": 341,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 342,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "え？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 101
+    },
+    {
+      "line": 343,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 102,
+        "sceneId": 20210101,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "え……ええっ……！？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "c117301/Surprised_3"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117301s"
+          },
+          "Background": {
+            "AssetId": "20082",
+            "ColorType": 1,
+            "BgmAssetId": "10001",
+            "SoundEffect": "surprise"
+          },
+          "HiddenCharacter": {
+            "AssetId": "117301s",
+            "FacialType": 5,
+            "EmotionType": 4
+          },
+          "Camera": {
+            "ShakeStrength": 200
+          }
+        },
+        "background": {
+          "AssetId": "20082",
+          "ColorType": 1,
+          "BgmAssetId": "10001",
+          "SoundEffect": "surprise"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 344,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-102"
+    },
+    {
+      "line": 345,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 346,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "え……ええっ……！？",
+      "voice": "c117301/Surprised_3",
+      "layout": "",
+      "sourceFrameOrder": 102
+    },
+    {
+      "line": 347,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "runtime": "Muv-Luv Girls Garden native-frame interpreter with official Spine WebGL 4.2",
+    "availability": "playable",
+    "source": "登录后的 Windows 客户端资源下载",
+    "sourceFrameCount": 102,
+    "branchGraph": {
+      "occurrences": 0,
+      "branchMasterIds": [],
+      "uniqueBranchMasterIds": []
+    }
+  }
+}

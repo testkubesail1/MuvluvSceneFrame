@@ -1,0 +1,5939 @@
+{
+  "id": "50005402",
+  "title": "ふしぎないろ",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "50005402",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-20014.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-20014.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-20014.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-20014.png",
+      "backgrounds": {
+        "20014": "../../assets/muvluv/backgrounds/background-20014.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10009": "../../assets/muvluv/audio/bgm/10009.ogg",
+          "10022": "../../assets/muvluv/audio/bgm/10022.ogg",
+          "10014": "../../assets/muvluv/audio/bgm/10014.ogg"
+        },
+        "voice": {
+          "50005202/1": "../../assets/muvluv/audio/voice/7a8b476287ba79c4eac9f9cd63ee6c09.ogg",
+          "50005202/2": "../../assets/muvluv/audio/voice/7b64943bbc93dee4290b9941d784b472.ogg",
+          "50005202/3": "../../assets/muvluv/audio/voice/0f19461ba4133424fbe02092a5b18e37.ogg",
+          "50005202/4": "../../assets/muvluv/audio/voice/2f714274a37dc1840807f3dbcafb1d98.ogg",
+          "50005202/5": "../../assets/muvluv/audio/voice/c898613d5d0a61c44886c77d0bdcbe8b.ogg",
+          "50005202/6": "../../assets/muvluv/audio/voice/5ac14614af77a494fbddfb1b2c630e3a.ogg",
+          "50005202/7": "../../assets/muvluv/audio/voice/3f21c31fe2e5a3c449ab422c5d4b6aac.ogg",
+          "50005202/8": "../../assets/muvluv/audio/voice/abd68cb1b7df2984089b06ceb36a4e93.ogg",
+          "50005202/9": "../../assets/muvluv/audio/voice/bf792d953686fb9449d67de8f383a89a.ogg",
+          "50005202/10": "../../assets/muvluv/audio/voice/cf1438172c9ca354a82a965baf536bef.ogg",
+          "50005202/11": "../../assets/muvluv/audio/voice/87b5d0145e77fa540bfc304a70d25e8c.ogg",
+          "50005202/12": "../../assets/muvluv/audio/voice/3c774bbff8065a8498be6457c0b9a2e9.ogg",
+          "50005202/13": "../../assets/muvluv/audio/voice/884cb44009a361d478349d4d35894978.ogg",
+          "50005202/14": "../../assets/muvluv/audio/voice/93d4e7597d1904d45b692264007e60ea.ogg",
+          "50005202/15": "../../assets/muvluv/audio/voice/30af95db506fd414eaea452fa91b1395.ogg",
+          "50005202/16": "../../assets/muvluv/audio/voice/caab2032f0b99bd42b99ac1fb72ebf55.ogg",
+          "50005202/17": "../../assets/muvluv/audio/voice/3ddda7ebc17dc4345a99c09358c3ef61.ogg",
+          "50005202/18": "../../assets/muvluv/audio/voice/2a4a8ff565019c0448aeca6466535211.ogg",
+          "50005202/19": "../../assets/muvluv/audio/voice/8659dcaa777c07b43bdf07d196a25d3e.ogg",
+          "50005202/20": "../../assets/muvluv/audio/voice/3602f60bc42d9234bb1b57a603a00f1f.ogg",
+          "50005202/21": "../../assets/muvluv/audio/voice/3252f5e897d6e9947b2bbfd908ca2819.ogg",
+          "50005202/22": "../../assets/muvluv/audio/voice/658d33aea8c91d449a15ade08d7adeba.ogg",
+          "50005202/23": "../../assets/muvluv/audio/voice/e0e4d8681023dc1488182eae5dd6daf3.ogg",
+          "50005202/24": "../../assets/muvluv/audio/voice/247689493f3accf44b8f909f81cf182e.ogg",
+          "50005202/25": "../../assets/muvluv/audio/voice/10627bd8b2c8b614fa1e9a748cc7b670.ogg",
+          "50005202/26": "../../assets/muvluv/audio/voice/d54abcbc7d4db5249b6de5bd735ffbcd.ogg",
+          "50005202/27": "../../assets/muvluv/audio/voice/43cb145b57ab88a46a300f5801af1fd7.ogg",
+          "50005202/28": "../../assets/muvluv/audio/voice/2f9ac4ef5441f5e4bad99ded5ade1942.ogg",
+          "50005202/29": "../../assets/muvluv/audio/voice/59306f56597a19d43b066ebe4fd9edfb.ogg",
+          "50005202/30": "../../assets/muvluv/audio/voice/083c215cd5101c741a0b798834f51935.ogg",
+          "50005202/31": "../../assets/muvluv/audio/voice/bee46a6278055bb46b85f3fe1fb30932.ogg",
+          "50005202/32": "../../assets/muvluv/audio/voice/efc6855cf889e194bad57c13bf96e18f.ogg",
+          "50005202/33": "../../assets/muvluv/audio/voice/976588b48c4cba14592b0ab6ef221fbf.ogg",
+          "50005202/34": "../../assets/muvluv/audio/voice/9ed264cb081500e41b252394f319089e.ogg",
+          "50005202/35": "../../assets/muvluv/audio/voice/9061b1b9eb071c54aab3ab8290526648.ogg",
+          "50005202/36": "../../assets/muvluv/audio/voice/20e7b4eda1be22147a8233fa18bffd3e.ogg",
+          "50005202/37": "../../assets/muvluv/audio/voice/a1b049f589f157b4c802af7d0e8d1da9.ogg",
+          "50005202/38": "../../assets/muvluv/audio/voice/6d41111a02b5f0c4aa87b3ef25b27890.ogg",
+          "50005202/39": "../../assets/muvluv/audio/voice/6a476a5196756634e9cdf8077b688e0e.ogg",
+          "50005202/40": "../../assets/muvluv/audio/voice/391834d35f5866e4f9276944c86efefd.ogg"
+        },
+        "bgvoice": {
+          "50005202/41": "../../assets/muvluv/audio/bgvoice/4c290920a8db1dd4198528d50645bf72.ogg",
+          "50005202/42": "../../assets/muvluv/audio/bgvoice/55ffaef0739ec634fbc131aef550b02f.ogg"
+        },
+        "se": {
+          "huh": "../../assets/muvluv/audio/se/huh.ogg",
+          "takeoff": "../../assets/muvluv/audio/se/takeoff.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "501302s": {
+          "key": "501302s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/501302s/501302s.json",
+          "atlas": "../../assets/muvluv/spine/501302s/501302s.atlas",
+          "textureBase": "../../assets/muvluv/spine/501302s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "s200029": {
+          "key": "s200029",
+          "kind": "adultSpine",
+          "skeleton": "../../assets/muvluv/spine/s200029/s200029.json",
+          "atlas": "../../assets/muvluv/spine/s200029/s200029.atlas",
+          "textureBase": "../../assets/muvluv/spine/s200029/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {
+        "s200029": "s200029"
+      }
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10009"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "部屋の中に入ってドアが閉まった後も、 \nイーニァは一向に手を離そうとしない。"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "部屋の中に入ってドアが閉まった後も、 \nイーニァは一向に手を離そうとしない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "自分でもその理由をうまく理解できていないのか、 \n何度か首を傾げた後――"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 8,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "自分でもその理由をうまく理解できていないのか、 \n何度か首を傾げた後――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 9,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ユウヤ、さわっていい？",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/1"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 10,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-4"
+    },
+    {
+      "line": 11,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 12,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "ユウヤ、さわっていい？",
+      "voice": "50005202/1",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 13,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……え？ \nさ、触るって……？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 14,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 15,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "……え？ \nさ、触るって……？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 16,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "意味が分からず返事に詰まる俺を気にすることもなく、 \nイーニァは身体を寄せてベタベタと触れてくる。"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1400,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -16150
+            ],
+            "MovePathDuration": 800,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1400,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -16150
+            ],
+            "MovePathDuration": 800,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 17,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 18,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "意味が分からず返事に詰まる俺を気にすることもなく、 \nイーニァは身体を寄せてベタベタと触れてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 19,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その手つきは次第に大胆さを増し、俺の服を脱がせようとしたり、 \nそのままぎゅっと抱きついてきたりした。"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009",
+            "SoundEffect": "takeoff"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009",
+          "SoundEffect": "takeoff"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 20,
+      "type": "soundEffect",
+      "cue": "takeoff",
+      "tag": "frame-7"
+    },
+    {
+      "line": 21,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 22,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その手つきは次第に大胆さを増し、俺の服を脱がせようとしたり、 \nそのままぎゅっと抱きついてきたりした。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 23,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "っ……！？　おい、イーニァ、待てって……！",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 24,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 25,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "っ……！？　おい、イーニァ、待てって……！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 26,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "これまでそういう対象として見ていなかったとはいえ、 \n無防備な柔らかさと温もりを押し付けられては話が変わる。"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1400,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 0
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1400,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 27,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 28,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "これまでそういう対象として見ていなかったとはいえ、 \n無防備な柔らかさと温もりを押し付けられては話が変わる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 29,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺の男としての部分が急激に熱を帯びて、\n跳ね上がってしまいそうだ。"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 30,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 31,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺の男としての部分が急激に熱を帯びて、\n跳ね上がってしまいそうだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10
+    },
+    {
+      "line": 32,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お、落ち着け……！\n頼むから、一回離れてくれ！",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 33,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 34,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "お、落ち着け……！\n頼むから、一回離れてくれ！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11
+    },
+    {
+      "line": 35,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんで？",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 36,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 37,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "なんで？",
+      "voice": "50005202/2",
+      "layout": "",
+      "sourceFrameOrder": 12
+    },
+    {
+      "line": 38,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんでって……その、男と女がこういうことをむやみにやるのは、 \nあまり良くないというか……",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 39,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 40,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "なんでって……その、男と女がこういうことをむやみにやるのは、 \nあまり良くないというか……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 13
+    },
+    {
+      "line": 41,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "しどろもどろになりながら遠回しに説明しようとするが、 \nイーニァはさらに首を傾げた。"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 42,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 43,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "しどろもどろになりながら遠回しに説明しようとするが、 \nイーニァはさらに首を傾げた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 14
+    },
+    {
+      "line": 44,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "わたしとユウヤは……しちゃ、だめ？",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/3"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 45,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-15"
+    },
+    {
+      "line": 46,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 47,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "わたしとユウヤは……しちゃ、だめ？",
+      "voice": "50005202/3",
+      "layout": "",
+      "sourceFrameOrder": 15
+    },
+    {
+      "line": 48,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "っ――……！",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 49,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 50,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "っ――……！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16
+    },
+    {
+      "line": 51,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "事態を完全には理解していないからこその、 \nあまりにも無邪気でクリティカルな問いかけ。"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 52,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 53,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "事態を完全には理解していないからこその、 \nあまりにも無邪気でクリティカルな問いかけ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 17
+    },
+    {
+      "line": 54,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "言葉に詰まり黙り込んでしまった俺に、 \nイーニァはさらに言葉を重ねてくる。"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 55,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 56,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "言葉に詰まり黙り込んでしまった俺に、 \nイーニァはさらに言葉を重ねてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 18
+    },
+    {
+      "line": 57,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ユウヤなら……いいよ？",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/4"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 58,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 59,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "ユウヤなら……いいよ？",
+      "voice": "50005202/4",
+      "layout": "",
+      "sourceFrameOrder": 19
+    },
+    {
+      "line": 60,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（っく……！ \nそんな顔で言われたら、もう誤魔化しきれねぇだろ……！）",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": 0,
+            "Y": -16150,
+            "Scale": 1400,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 61,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 62,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "（っく……！ \nそんな顔で言われたら、もう誤魔化しきれねぇだろ……！）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20
+    },
+    {
+      "line": 63,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "まっすぐな瞳と熱い体温に押し切られるようにして、 \n俺は覚悟を決めて彼女の華奢な肩を抱き寄せた。"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 64,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 65,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "まっすぐな瞳と熱い体温に押し切られるようにして、 \n俺は覚悟を決めて彼女の華奢な肩を抱き寄せた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 21
+    },
+    {
+      "line": 66,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ベッドの上で、こちらに跨る姿勢のイーニァに対して、\n俺は自身の剛直を奥深くまで侵入させた。",
+            "NeedsHideText": 1
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "ColorType": 1,
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeType": 2,
+            "FadeInDuration": 750,
+            "FadeWaitDuration": 150,
+            "FadeOutDuration": 1500,
+            "FadeTiming": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "ColorType": 1,
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeType": 2,
+          "FadeInDuration": 750,
+          "FadeWaitDuration": 150,
+          "FadeOutDuration": 1500,
+          "FadeTiming": 0
+        },
+        "characters": [],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 67,
+      "type": "bgmStop"
+    },
+    {
+      "line": 68,
+      "type": "bgmPlay",
+      "cue": "10022"
+    },
+    {
+      "line": 69,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 70,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ベッドの上で、こちらに跨る姿勢のイーニァに対して、\n俺は自身の剛直を奥深くまで侵入させた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 22
+    },
+    {
+      "line": 71,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "服を脱ぎ捨て、互いの体温をダイレクトに感じ合いながら、 \n彼女は俺を見つめて愛おしそうに微笑む。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 72,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 73,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "服を脱ぎ捨て、互いの体温をダイレクトに感じ合いながら、 \n彼女は俺を見つめて愛おしそうに微笑む。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 23
+    },
+    {
+      "line": 74,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ふふ、ユウヤ。",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/5"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 75,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 76,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "……ふふ、ユウヤ。",
+      "voice": "50005202/5",
+      "layout": "",
+      "sourceFrameOrder": 24
+    },
+    {
+      "line": 77,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "きついイーニァの膣内を無理やり押し広げる感覚に、\n思わず苦しくはないかと尋ねる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 78,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 79,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "きついイーニァの膣内を無理やり押し広げる感覚に、\n思わず苦しくはないかと尋ねる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25
+    },
+    {
+      "line": 80,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……へいき。ユウヤの……すごく、あったかいよ。",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/6"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 81,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 82,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "ん……へいき。ユウヤの……すごく、あったかいよ。",
+      "voice": "50005202/6",
+      "layout": "",
+      "sourceFrameOrder": 26
+    },
+    {
+      "line": 83,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "深く埋め込まれた肉棒の感触を噛みしめるように、 \n彼女は細い腕を俺の首へと回し、さらに身体を密着させてきた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 84,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 85,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "深く埋め込まれた肉棒の感触を噛みしめるように、 \n彼女は細い腕を俺の首へと回し、さらに身体を密着させてきた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 27
+    },
+    {
+      "line": 86,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ユウヤの、ずっと、ピクピクしてる……\n……うごきたいなら、いいよ？",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/7"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 87,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 88,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "ユウヤの、ずっと、ピクピクしてる……\n……うごきたいなら、いいよ？",
+      "voice": "50005202/7",
+      "layout": "",
+      "sourceFrameOrder": 28
+    },
+    {
+      "line": 89,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "イーニァの鋭い指摘に苦笑いしつつ、\n彼女の小さく華奢な腰を壊れ物を扱うようにそっと支えた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeOutDuration": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeOutDuration": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 90,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 91,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "イーニァの鋭い指摘に苦笑いしつつ、\n彼女の小さく華奢な腰を壊れ物を扱うようにそっと支えた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 29
+    },
+    {
+      "line": 92,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ベッドの端に腰掛けた体勢のまま、 \n下からゆっくりと肉棒を突き上げていく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "WaitAnimation": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "WaitAnimation": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 93,
+      "type": "bgvPlay",
+      "cue": "50005202/41"
+    },
+    {
+      "line": 94,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 95,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ベッドの端に腰掛けた体勢のまま、 \n下からゆっくりと肉棒を突き上げていく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 30
+    },
+    {
+      "line": 96,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "互いの肌と肌が密着し、 \n逃げ場のない熱量がじんわりと重なり合っていく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 97,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 98,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "互いの肌と肌が密着し、 \n逃げ場のない熱量がじんわりと重なり合っていく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 31
+    },
+    {
+      "line": 99,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あ……ぁっ……んくぅっ…… \nん、ぁ、はぁん……っ。",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/8"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 100,
+      "type": "bgvStop"
+    },
+    {
+      "line": 101,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 102,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "あ……ぁっ……んくぅっ…… \nん、ぁ、はぁん……っ。",
+      "voice": "50005202/8",
+      "layout": "",
+      "sourceFrameOrder": 32
+    },
+    {
+      "line": 103,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "亀頭が熱く狭い膣道を押し開き、じわじわと奥を擦り上げるたび、 \n熱を帯びた吐息が首筋に吹きかかる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 104,
+      "type": "bgvPlay",
+      "cue": "50005202/41"
+    },
+    {
+      "line": 105,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 106,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "亀頭が熱く狭い膣道を押し開き、じわじわと奥を擦り上げるたび、 \n熱を帯びた吐息が首筋に吹きかかる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 33
+    },
+    {
+      "line": 107,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その甘い息遣いを感じるだけで、 \n皮膚がゾクゾクと痺れるような感覚を覚える。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 108,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 109,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その甘い息遣いを感じるだけで、 \n皮膚がゾクゾクと痺れるような感覚を覚える。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 34
+    },
+    {
+      "line": 110,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "痛みや痺れにも似た強い快感を味わいながら、\nイーニァの方は大丈夫か、痛くないかと尋ねる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 111,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 112,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "痛みや痺れにも似た強い快感を味わいながら、\nイーニァの方は大丈夫か、痛くないかと尋ねる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 35
+    },
+    {
+      "line": 113,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 36,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……いたくない……っ。 \nだい、じょぶ……っ、ん、ぁ、はぁ……っ。",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/9"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 114,
+      "type": "bgvStop"
+    },
+    {
+      "line": 115,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 116,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "ん……いたくない……っ。 \nだい、じょぶ……っ、ん、ぁ、はぁ……っ。",
+      "voice": "50005202/9",
+      "layout": "",
+      "sourceFrameOrder": 36
+    },
+    {
+      "line": 117,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 37,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんか……すごく……あつくて……ビリビリ、する……っ。 \nけど、いやじゃ、ない……っ、へいき……っ。",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/10"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 118,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 119,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "なんか……すごく……あつくて……ビリビリ、する……っ。 \nけど、いやじゃ、ない……っ、へいき……っ。",
+      "voice": "50005202/10",
+      "layout": "",
+      "sourceFrameOrder": 37
+    },
+    {
+      "line": 120,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 38,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "問いかけに、彼女は弱々しく首を振りながら、 \n潤んだ瞳でこちらを見つめ返してくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 121,
+      "type": "bgvPlay",
+      "cue": "50005202/41"
+    },
+    {
+      "line": 122,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 123,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "問いかけに、彼女は弱々しく首を振りながら、 \n潤んだ瞳でこちらを見つめ返してくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 38
+    },
+    {
+      "line": 124,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 39,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だが、その可憐で純粋な瞳の奥には、 \nどこかすれ違うような寂しげな色が静かに浮かんでいた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 125,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 126,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "だが、その可憐で純粋な瞳の奥には、 \nどこかすれ違うような寂しげな色が静かに浮かんでいた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 39
+    },
+    {
+      "line": 127,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 40,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（ユウヤのいろ……また、すこしかわっちゃった……）",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/11"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 128,
+      "type": "bgvStop"
+    },
+    {
+      "line": 129,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 130,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "（ユウヤのいろ……また、すこしかわっちゃった……）",
+      "voice": "50005202/11",
+      "layout": "",
+      "sourceFrameOrder": 40
+    },
+    {
+      "line": 131,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 41,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こちらを見るイーニァの瞳には何が映っているのだろうか。 \n自分の言動を振り返っても、彼女を不安にさせる心当たりはない。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 132,
+      "type": "bgvPlay",
+      "cue": "50005202/41"
+    },
+    {
+      "line": 133,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 134,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "こちらを見るイーニァの瞳には何が映っているのだろうか。 \n自分の言動を振り返っても、彼女を不安にさせる心当たりはない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 41
+    },
+    {
+      "line": 135,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 42,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "強いて言うなら、このザルトゥームに来てからというもの、 \nＭＧと出会い夢中になっていることだろうか。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 136,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 137,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "強いて言うなら、このザルトゥームに来てからというもの、 \nＭＧと出会い夢中になっていることだろうか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 42
+    },
+    {
+      "line": 138,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 43,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（まえのユウヤの……きれいないろ……\nどんどん、うすくなっていっちゃう……）",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/12"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 139,
+      "type": "bgvStop"
+    },
+    {
+      "line": 140,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 141,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "（まえのユウヤの……きれいないろ……\nどんどん、うすくなっていっちゃう……）",
+      "voice": "50005202/12",
+      "layout": "",
+      "sourceFrameOrder": 43
+    },
+    {
+      "line": 142,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 44,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "夢中になりすぎて、イーニァとの時間を疎かにしていたか。 \n平和な環境に救われ、ある種の安らぎすら感じていたが……"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 143,
+      "type": "bgvPlay",
+      "cue": "50005202/41"
+    },
+    {
+      "line": 144,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 145,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "夢中になりすぎて、イーニァとの時間を疎かにしていたか。 \n平和な環境に救われ、ある種の安らぎすら感じていたが……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 44
+    },
+    {
+      "line": 146,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 45,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それが彼女を不安にさせているなら、本意ではない。 \nせめて今は、彼女だけを見て安心させてやりたかった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 147,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 148,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "それが彼女を不安にさせているなら、本意ではない。 \nせめて今は、彼女だけを見て安心させてやりたかった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 45
+    },
+    {
+      "line": 149,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 46,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（ユウヤがたのしそうなら……それでいいのに……っ）",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/13"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 150,
+      "type": "bgvStop"
+    },
+    {
+      "line": 151,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 152,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "（ユウヤがたのしそうなら……それでいいのに……っ）",
+      "voice": "50005202/13",
+      "layout": "",
+      "sourceFrameOrder": 46
+    },
+    {
+      "line": 153,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 47,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（でも……なんだか、すごく、さみしい……）",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/14"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 154,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 155,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "（でも……なんだか、すごく、さみしい……）",
+      "voice": "50005202/14",
+      "layout": "",
+      "sourceFrameOrder": 47
+    },
+    {
+      "line": 156,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 48,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "胸の奥で渦巻く感情を、イーニァはきっと、 \nうまく言葉に変換できないのかもしれない。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 157,
+      "type": "bgvPlay",
+      "cue": "50005202/41"
+    },
+    {
+      "line": 158,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 159,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "胸の奥で渦巻く感情を、イーニァはきっと、 \nうまく言葉に変換できないのかもしれない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 48
+    },
+    {
+      "line": 160,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 49,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（もしかしたら……いままでずっとみてきたユウヤが……\nきえちゃうのかな……？）",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/15"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 161,
+      "type": "bgvStop"
+    },
+    {
+      "line": 162,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 163,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "（もしかしたら……いままでずっとみてきたユウヤが……\nきえちゃうのかな……？）",
+      "voice": "50005202/15",
+      "layout": "",
+      "sourceFrameOrder": 49
+    },
+    {
+      "line": 164,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 50,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（それは……さみしい…… \nけどユウヤにとってはしあわせ……なのかな……？）",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/16"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 165,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 166,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "（それは……さみしい…… \nけどユウヤにとってはしあわせ……なのかな……？）",
+      "voice": "50005202/16",
+      "layout": "",
+      "sourceFrameOrder": 50
+    },
+    {
+      "line": 167,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 51,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（どうしよう……どうしたらいい……？ \nわかんない……）",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/17"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 168,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 169,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "（どうしよう……どうしたらいい……？ \nわかんない……）",
+      "voice": "50005202/17",
+      "layout": "",
+      "sourceFrameOrder": 51
+    },
+    {
+      "line": 170,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 52,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（でもいまは、いっぱいくっつきたい……はなれたくない…… \nユウヤもいいよっていってくれてるもんね……？）",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/18"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 171,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 172,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "（でもいまは、いっぱいくっつきたい……はなれたくない…… \nユウヤもいいよっていってくれてるもんね……？）",
+      "voice": "50005202/18",
+      "layout": "",
+      "sourceFrameOrder": 52
+    },
+    {
+      "line": 173,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 53,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こちらが表情を窺っていることに気付いたのか、\n彼女は一瞬だけはっとした顔を見せ、そして自ら腰を深く落とす。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 174,
+      "type": "bgvPlay",
+      "cue": "50005202/41"
+    },
+    {
+      "line": 175,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 176,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "こちらが表情を窺っていることに気付いたのか、\n彼女は一瞬だけはっとした顔を見せ、そして自ら腰を深く落とす。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 53
+    },
+    {
+      "line": 177,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 54,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ……っ、あぁっ……！ \nん、ふぅっ、ユウヤが、いっぱい……っ、ん、あ、はぁっ……！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/19"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 178,
+      "type": "bgvStop"
+    },
+    {
+      "line": 179,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 180,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "はぁ……っ、あぁっ……！ \nん、ふぅっ、ユウヤが、いっぱい……っ、ん、あ、はぁっ……！",
+      "voice": "50005202/19",
+      "layout": "",
+      "sourceFrameOrder": 54
+    },
+    {
+      "line": 181,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 55,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ユウヤ……っ、もっと……つよく、して……っ。 \nぎゅって、ぱんぱんって、つよく……っ！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/20"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 182,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 183,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "ユウヤ……っ、もっと……つよく、して……っ。 \nぎゅって、ぱんぱんって、つよく……っ！",
+      "voice": "50005202/20",
+      "layout": "",
+      "sourceFrameOrder": 55
+    },
+    {
+      "line": 184,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 56,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ギュッとこちらの腕をつかんだ小さな手のひらに、力がこもる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 185,
+      "type": "bgvPlay",
+      "cue": "50005202/41"
+    },
+    {
+      "line": 186,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 187,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ギュッとこちらの腕をつかんだ小さな手のひらに、力がこもる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 56
+    },
+    {
+      "line": 188,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 57,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "すがるように身体をぴったりと押し付けてくる彼女の思いを \n受け止め、腰の抽送速度をさらに引き上げた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 189,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 190,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "すがるように身体をぴったりと押し付けてくる彼女の思いを \n受け止め、腰の抽送速度をさらに引き上げた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 57
+    },
+    {
+      "line": 191,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 58,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "浅い部分から奥深くまで、 \n速いテンポで刻むようにペニスを出し入れする。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 192,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 193,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "浅い部分から奥深くまで、 \n速いテンポで刻むようにペニスを出し入れする。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 58
+    },
+    {
+      "line": 194,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 59,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "温かな膣壁が肉棒を締め付け、 \nその快楽に俺もまた息を弾ませる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 195,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 196,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "温かな膣壁が肉棒を締め付け、 \nその快楽に俺もまた息を弾ませる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 59
+    },
+    {
+      "line": 197,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 60,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、あぁっ……！　おくに……あたってる……っ！ \nユウヤが、こんこんって、わたしのいちばんおくにっ、あっ、ぁ、ぁっ！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/21"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 198,
+      "type": "bgvStop"
+    },
+    {
+      "line": 199,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 200,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "あっ、あぁっ……！　おくに……あたってる……っ！ \nユウヤが、こんこんって、わたしのいちばんおくにっ、あっ、ぁ、ぁっ！",
+      "voice": "50005202/21",
+      "layout": "",
+      "sourceFrameOrder": 60
+    },
+    {
+      "line": 201,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 61,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "これ、なにっ、すごいのっ、ん、あ、はぁんっ！ \nあたるとっ、からだがっ、びくってするぅ……っ！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/22"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 202,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 203,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "これ、なにっ、すごいのっ、ん、あ、はぁんっ！ \nあたるとっ、からだがっ、びくってするぅ……っ！",
+      "voice": "50005202/22",
+      "layout": "",
+      "sourceFrameOrder": 61
+    },
+    {
+      "line": 204,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 62,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "打ち付けられる衝撃に揺れながら、 \n狭く温かい最奥がぎゅうぎゅうと肉棒の先端を締め付けてくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 205,
+      "type": "bgvPlay",
+      "cue": "50005202/41"
+    },
+    {
+      "line": 206,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 207,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "打ち付けられる衝撃に揺れながら、 \n狭く温かい最奥がぎゅうぎゅうと肉棒の先端を締め付けてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 62
+    },
+    {
+      "line": 208,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 63,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "本来は守るべき庇護対象であるはずの彼女を、 \n欲望のままに突き上げているという強い背徳感。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 209,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 210,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "本来は守るべき庇護対象であるはずの彼女を、 \n欲望のままに突き上げているという強い背徳感。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 63
+    },
+    {
+      "line": 211,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 64,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "自らの理性の脆さを恥じ、自分を強く責める思考が、 \n心の色を再び激しく蠢かせていく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 212,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 213,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "自らの理性の脆さを恥じ、自分を強く責める思考が、 \n心の色を再び激しく蠢かせていく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 64
+    },
+    {
+      "line": 214,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 65,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（あ……っ……いまのユウヤのいろ……っ）",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/23"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 215,
+      "type": "bgvStop"
+    },
+    {
+      "line": 216,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 217,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "（あ……っ……いまのユウヤのいろ……っ）",
+      "voice": "50005202/23",
+      "layout": "",
+      "sourceFrameOrder": 65
+    },
+    {
+      "line": 218,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 66,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "背徳感と自己嫌悪でごちゃごちゃになる内心を振り払うように、\nピストンを続け彼女の膣内をかき回す。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 219,
+      "type": "bgvPlay",
+      "cue": "50005202/41"
+    },
+    {
+      "line": 220,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 221,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "背徳感と自己嫌悪でごちゃごちゃになる内心を振り払うように、\nピストンを続け彼女の膣内をかき回す。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 66
+    },
+    {
+      "line": 222,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 67,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（やっぱり……すこし、きれいないろに……なった……！ \nちょっと、かわっちゃったけど……っ）",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/24"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 223,
+      "type": "bgvStop"
+    },
+    {
+      "line": 224,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 225,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "（やっぱり……すこし、きれいないろに……なった……！ \nちょっと、かわっちゃったけど……っ）",
+      "voice": "50005202/24",
+      "layout": "",
+      "sourceFrameOrder": 67
+    },
+    {
+      "line": 226,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 68,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（でも……ユウヤは、やっぱりユウヤだよね……っ！）",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/25"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 227,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 228,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "（でも……ユウヤは、やっぱりユウヤだよね……っ！）",
+      "voice": "50005202/25",
+      "layout": "",
+      "sourceFrameOrder": 68
+    },
+    {
+      "line": 229,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 69,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "何か目に見えない、こちらが把握できないものを感じたのか、\nイーニァの雰囲気がふっと和らいだ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 230,
+      "type": "bgvPlay",
+      "cue": "50005202/41"
+    },
+    {
+      "line": 231,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 232,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "何か目に見えない、こちらが把握できないものを感じたのか、\nイーニァの雰囲気がふっと和らいだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 69
+    },
+    {
+      "line": 233,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 70,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あぁっ……！　ひぁ……っ、ユウヤ……っ、ユウヤぁ……っ！ \nんんぅっ、ん、ぁ、ふぁあぁっ……！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/26"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 234,
+      "type": "bgvStop"
+    },
+    {
+      "line": 235,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 236,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "あぁっ……！　ひぁ……っ、ユウヤ……っ、ユウヤぁ……っ！ \nんんぅっ、ん、ぁ、ふぁあぁっ……！",
+      "voice": "50005202/26",
+      "layout": "",
+      "sourceFrameOrder": 70
+    },
+    {
+      "line": 237,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 71,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "彼女の小さな背中に回した手に改めて力を込めつつ、 \nさらに深く腰を叩きつけ始める。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 238,
+      "type": "bgvPlay",
+      "cue": "50005202/41"
+    },
+    {
+      "line": 239,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 240,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "彼女の小さな背中に回した手に改めて力を込めつつ、 \nさらに深く腰を叩きつけ始める。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 71
+    },
+    {
+      "line": 241,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 72,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "密着した胸元から伝わる彼女の鼓動が、 \nこちらの心拍と重なって速くなっていった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 242,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 243,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "密着した胸元から伝わる彼女の鼓動が、 \nこちらの心拍と重なって速くなっていった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 72
+    },
+    {
+      "line": 244,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 73,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んんっ……あぁっ……！ \nユウヤの……いっぱい、なかにはいってくる……っ！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/27"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 245,
+      "type": "bgvStop"
+    },
+    {
+      "line": 246,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 247,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "んんっ……あぁっ……！ \nユウヤの……いっぱい、なかにはいってくる……っ！",
+      "voice": "50005202/27",
+      "layout": "",
+      "sourceFrameOrder": 73
+    },
+    {
+      "line": 248,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 74,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふぁっ、あ、んぁ、ひぁん……っ！ \nもう、いきが、はぁっ、はぁっ、できなくなりそう……っ。",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/28"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 249,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 250,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "ふぁっ、あ、んぁ、ひぁん……っ！ \nもう、いきが、はぁっ、はぁっ、できなくなりそう……っ。",
+      "voice": "50005202/28",
+      "layout": "",
+      "sourceFrameOrder": 74
+    },
+    {
+      "line": 251,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 75,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "腰を動かすたびに汗が肌を伝い落ち、 \n下腹部が熱を持ち始める。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/41",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/41",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 252,
+      "type": "bgvPlay",
+      "cue": "50005202/41"
+    },
+    {
+      "line": 253,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 254,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "腰を動かすたびに汗が肌を伝い落ち、 \n下腹部が熱を持ち始める。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 75
+    },
+    {
+      "line": 255,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 76,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あ……っ、んぁ……！　ユウヤ、はなさないで……っ！ \nずっと、いっしょっ、ん、あ、あぁっ、はぁっ……！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/29"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 256,
+      "type": "bgvStop"
+    },
+    {
+      "line": 257,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 258,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "あ……っ、んぁ……！　ユウヤ、はなさないで……っ！ \nずっと、いっしょっ、ん、あ、あぁっ、はぁっ……！",
+      "voice": "50005202/29",
+      "layout": "",
+      "sourceFrameOrder": 76
+    },
+    {
+      "line": 259,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 77,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "彼女の言葉に応じるように、更に奥をめがけて突き上げる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/42",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/42",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 260,
+      "type": "bgvPlay",
+      "cue": "50005202/42"
+    },
+    {
+      "line": 261,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 262,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "彼女の言葉に応じるように、更に奥をめがけて突き上げる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 77
+    },
+    {
+      "line": 263,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 78,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その刺激に、イーニァの身体がピクピクと小さく跳ねた。 \nそれでも緩めることなく、ピストンを繰り返す。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/42",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/42",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 264,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 265,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その刺激に、イーニァの身体がピクピクと小さく跳ねた。 \nそれでも緩めることなく、ピストンを繰り返す。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 78
+    },
+    {
+      "line": 266,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 79,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふぁぁっ……！　おくのほう……すっごく、あついよ……っ！ \nんんぅっ、ん、あっ、ぁんっ、ん、ふぅ……っ！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/30"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 267,
+      "type": "bgvStop"
+    },
+    {
+      "line": 268,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 269,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "ふぁぁっ……！　おくのほう……すっごく、あついよ……っ！ \nんんぅっ、ん、あっ、ぁんっ、ん、ふぅ……っ！",
+      "voice": "50005202/30",
+      "layout": "",
+      "sourceFrameOrder": 79
+    },
+    {
+      "line": 270,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 80,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なかがあつくて……とけちゃいそうなの……っ！ \nあ、ぁんっ、ん、ふぅっ、あああっ！？",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/31"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 271,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 272,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "なかがあつくて……とけちゃいそうなの……っ！ \nあ、ぁんっ、ん、ふぅっ、あああっ！？",
+      "voice": "50005202/31",
+      "layout": "",
+      "sourceFrameOrder": 80
+    },
+    {
+      "line": 273,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 81,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "締まりが増していく膣肉の圧迫に、 \nこちらの理性もいよいよ吹き飛びそうになる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/42",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/42",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 274,
+      "type": "bgvPlay",
+      "cue": "50005202/42"
+    },
+    {
+      "line": 275,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 276,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "締まりが増していく膣肉の圧迫に、 \nこちらの理性もいよいよ吹き飛びそうになる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 81
+    },
+    {
+      "line": 277,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 82,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんか、すごいのっ、ん、あっ、だんだん、へんに、 \nなってきてる……っ！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/32"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 278,
+      "type": "bgvStop"
+    },
+    {
+      "line": 279,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 280,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "なんか、すごいのっ、ん、あっ、だんだん、へんに、 \nなってきてる……っ！",
+      "voice": "50005202/32",
+      "layout": "",
+      "sourceFrameOrder": 82
+    },
+    {
+      "line": 281,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 83,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あぁっ！　あ、あんっ、ん、ふっ、ふぁああぁぁっ！？ \nや、あ、おなかの、おくっ、なんか、へんっ……！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/33"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 282,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 283,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "あぁっ！　あ、あんっ、ん、ふっ、ふぁああぁぁっ！？ \nや、あ、おなかの、おくっ、なんか、へんっ……！",
+      "voice": "50005202/33",
+      "layout": "",
+      "sourceFrameOrder": 83
+    },
+    {
+      "line": 284,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 84,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "パンパンと肉体が重なり合う音が狭い室内を満たし、 \n過熱する快楽が二人を包み込む。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/42",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/42",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 285,
+      "type": "bgvPlay",
+      "cue": "50005202/42"
+    },
+    {
+      "line": 286,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 287,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "パンパンと肉体が重なり合う音が狭い室内を満たし、 \n過熱する快楽が二人を包み込む。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 84
+    },
+    {
+      "line": 288,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 85,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ひあぁっ――！　あ、あぁっ……！　ユウヤっ……！ \nなんか、きちゃうっ、う、あ、あぁっ！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/34"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 289,
+      "type": "bgvStop"
+    },
+    {
+      "line": 290,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 291,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "ひあぁっ――！　あ、あぁっ……！　ユウヤっ……！ \nなんか、きちゃうっ、う、あ、あぁっ！",
+      "voice": "50005202/34",
+      "layout": "",
+      "sourceFrameOrder": 85
+    },
+    {
+      "line": 292,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 86,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "イーニァは快感の波に身を委ねて表情を歪ませる。 \nもう、限界だった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/42",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/42",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 293,
+      "type": "bgvPlay",
+      "cue": "50005202/42"
+    },
+    {
+      "line": 294,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 295,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "イーニァは快感の波に身を委ねて表情を歪ませる。 \nもう、限界だった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 86
+    },
+    {
+      "line": 296,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 87,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "うん……っ！　わかんない、けど……っ！ \nあっ、あっ、あぁうっ、ん、はぁっ！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/35"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 297,
+      "type": "bgvStop"
+    },
+    {
+      "line": 298,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 299,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "うん……っ！　わかんない、けど……っ！ \nあっ、あっ、あぁうっ、ん、はぁっ！",
+      "voice": "50005202/35",
+      "layout": "",
+      "sourceFrameOrder": 87
+    },
+    {
+      "line": 300,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 88,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ユウヤが……したいように、して……っ！ \nあ、あ、あああああっ！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/36"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 301,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 302,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "ユウヤが……したいように、して……っ！ \nあ、あ、あああああっ！",
+      "voice": "50005202/36",
+      "layout": "",
+      "sourceFrameOrder": 88
+    },
+    {
+      "line": 303,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 89,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "彼女の身体を強く引き寄せ、最奥へ向けて深く打ちつけた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "50005202/42",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "50005202/42",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 304,
+      "type": "bgvPlay",
+      "cue": "50005202/42"
+    },
+    {
+      "line": 305,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 306,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "彼女の身体を強く引き寄せ、最奥へ向けて深く打ちつけた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 89
+    },
+    {
+      "line": 307,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 90,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ひぁあぁぁあああぁぁぁっ――……！！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/37"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 308,
+      "type": "bgvStop"
+    },
+    {
+      "line": 309,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 310,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "ひぁあぁぁあああぁぁぁっ――……！！",
+      "voice": "50005202/37",
+      "layout": "",
+      "sourceFrameOrder": 90
+    },
+    {
+      "line": 311,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 91,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "FadeType": 1,
+            "FadeFlashCount": 3,
+            "FadeFlashDuration": 50,
+            "FadeInDuration": 2000,
+            "FadeWaitDuration": 1200,
+            "FadeOutDuration": -1,
+            "FadeTiming": 1
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "FadeType": 1,
+          "FadeFlashCount": 3,
+          "FadeFlashDuration": 50,
+          "FadeInDuration": 2000,
+          "FadeWaitDuration": 1200,
+          "FadeOutDuration": -1,
+          "FadeTiming": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 312,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 92,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "同時に絶頂を迎え、\n俺は彼女の最奥へと、とめどなく精液を流し込んだ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5,
+            "FadeType": 1,
+            "FadeOutDuration": 2000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5,
+          "FadeType": 1,
+          "FadeOutDuration": 2000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 313,
+      "type": "bgmStop"
+    },
+    {
+      "line": 314,
+      "type": "bgmPlay",
+      "cue": "10014"
+    },
+    {
+      "line": 315,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 316,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "同時に絶頂を迎え、\n俺は彼女の最奥へと、とめどなく精液を流し込んだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 92
+    },
+    {
+      "line": 317,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 93,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "果てた後の甘い余韻が満ちる部屋に、\nイーニァの乱れた呼吸が響く。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 318,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 319,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "果てた後の甘い余韻が満ちる部屋に、\nイーニァの乱れた呼吸が響く。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 93
+    },
+    {
+      "line": 320,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 94,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "射精を終え、急激に冷静さを取り戻していく頭の中に、 \n強烈な罪悪感が押し寄せてくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 321,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 322,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "射精を終え、急激に冷静さを取り戻していく頭の中に、 \n強烈な罪悪感が押し寄せてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 94
+    },
+    {
+      "line": 323,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 95,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "欲情を叩きつけてしまった後悔。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 324,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 325,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "欲情を叩きつけてしまった後悔。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 95
+    },
+    {
+      "line": 326,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 96,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "不安と自己嫌悪で胸が締め付けられる俺の腕の中で、 \nイーニァは小さく首を横に振った。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 327,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 328,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "不安と自己嫌悪で胸が締め付けられる俺の腕の中で、 \nイーニァは小さく首を横に振った。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 96
+    },
+    {
+      "line": 329,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 97,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ん。だいじょうぶ……だよ。",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/38"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 330,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 331,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "……ん。だいじょうぶ……だよ。",
+      "voice": "50005202/38",
+      "layout": "",
+      "sourceFrameOrder": 97
+    },
+    {
+      "line": 332,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 98,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "全身の力を抜いて俺の胸元に頬を預けたまま、 \n彼女はどこか満足そうに息を吐く。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 333,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 334,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "全身の力を抜いて俺の胸元に頬を預けたまま、 \n彼女はどこか満足そうに息を吐く。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 98
+    },
+    {
+      "line": 335,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 99,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その純粋な表情に、\n再び俺の中で激しい葛藤と罪悪感が渦巻いた、その時――"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 336,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 337,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その純粋な表情に、\n再び俺の中で激しい葛藤と罪悪感が渦巻いた、その時――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 99
+    },
+    {
+      "line": 338,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 100,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いまの……ユウヤのいろ……",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/39"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 339,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 340,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "いまの……ユウヤのいろ……",
+      "voice": "50005202/39",
+      "layout": "",
+      "sourceFrameOrder": 100
+    },
+    {
+      "line": 341,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 101,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "すごく……きれいで、すき。",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "50005202/40"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 342,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 343,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "すごく……きれいで、すき。",
+      "voice": "50005202/40",
+      "layout": "",
+      "sourceFrameOrder": 101
+    },
+    {
+      "line": 344,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 102,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "え、と自分の口から間抜けな声がこぼれた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 345,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 346,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "え、と自分の口から間抜けな声がこぼれた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 102
+    },
+    {
+      "line": 347,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 103,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "唐突に紡がれたその言葉の本当の意味を、 \n俺が理解できるはずもなかった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 348,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 349,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "唐突に紡がれたその言葉の本当の意味を、 \n俺が理解できるはずもなかった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 103
+    },
+    {
+      "line": 350,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 104,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だが、自分を責めて固くなっていた胸の奥が、 \n彼女の呟きによってすっと温かく解けていく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 351,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 352,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "だが、自分を責めて固くなっていた胸の奥が、 \n彼女の呟きによってすっと温かく解けていく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 104
+    },
+    {
+      "line": 353,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 105,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こちらを責めるどころか……気遣って、受け入れてくれたようだ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 354,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 355,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "こちらを責めるどころか……気遣って、受け入れてくれたようだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 105
+    },
+    {
+      "line": 356,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 106,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "言葉の意味を深読みせず、素直な好意と安心感の表れだと \n受け取った俺は、そっと胸を撫で下ろした。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200029",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200029",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 357,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 358,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "言葉の意味を深読みせず、素直な好意と安心感の表れだと \n受け取った俺は、そっと胸を撫で下ろした。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 106
+    },
+    {
+      "line": 359,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 107,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ありがとな、と感謝の言葉を告げるが――返事はない。"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 360,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 361,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ありがとな、と感謝の言葉を告げるが――返事はない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 107
+    },
+    {
+      "line": 362,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 108,
+        "sceneId": 50005402,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "すっかり疲れ果てていたのだろう、 \nイーニァは既に、安らかな寝息を立て始めていたのだった。"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 363,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 364,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "すっかり疲れ果てていたのだろう、 \nイーニァは既に、安らかな寝息を立て始めていたのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 108
+    },
+    {
+      "line": 365,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "availability": "playable",
+    "source": "原始bin",
+    "sourceSha256": "a3f1685e368b3278c81f7fcc62a2a40fc4d267e3749bdba2f98fece35f05a06b",
+    "sourceFrameCount": 108,
+    "masterVersion": "1794900888_1794900887",
+    "branchGraph": {
+      "occurrences": 0,
+      "branchMasterIds": [],
+      "uniqueBranchMasterIds": []
+    }
+  }
+}

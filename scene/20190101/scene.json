@@ -53,6 +53,7 @@
           "c117301/Hesitation": "../../assets/muvluv/audio/voice/8ed7233bf8e9e80419638cc34ea08354.ogg",
           "c120301/Hesitation": "../../assets/muvluv/audio/voice/8f6e238e9d2bc0b4eb986e5a7f22b189.ogg",
           "c119301/Hesitation": "../../assets/muvluv/audio/voice/9f6ca134b370df04b91f806cd04a5f2d.ogg",
+          "c117301/Confused_2": "../../assets/muvluv/audio/voice/6b520946bd430dc4ebb3cb457e676fbf.ogg",
           "c116301/Panic": "../../assets/muvluv/audio/voice/1ec25c3d30084b7468f2cb09027f559b.ogg"
         },
         "bgvoice": {},
@@ -7029,11 +7030,11 @@
     },
     {
       "line": 336,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "私もちょっと糖分ほしかったんだよね。貰って良い？",
-      "voice": "",
+      "voice": "c117301/Confused_2",
       "layout": "",
       "sourceFrameOrder": 96
     },

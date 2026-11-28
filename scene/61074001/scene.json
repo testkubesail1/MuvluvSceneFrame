@@ -1,0 +1,2123 @@
+{
+  "id": "61074001",
+  "title": "得意料理は？",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "61074001",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-20012.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-20012.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-20012.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-20012.png",
+      "backgrounds": {
+        "20012": "../../assets/muvluv/backgrounds/background-20012.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10002": "../../assets/muvluv/audio/bgm/10002.ogg"
+        },
+        "voice": {
+          "c152301/Happiness_2": "../../assets/muvluv/audio/voice/a0e4ef9e73ba85a4bbcab4ca0f6d963b.ogg",
+          "c152301/Surprised_2": "../../assets/muvluv/audio/voice/2ce7d4795f11b784c8cdae4f596303f4.ogg",
+          "c152301/Anger_2": "../../assets/muvluv/audio/voice/1b5fea93aeae6e349836cc51866e1cfe.ogg",
+          "c152301/Surprised_3": "../../assets/muvluv/audio/voice/2f47773cf4d7f624ba4d82851cfbc78d.ogg"
+        },
+        "bgvoice": {},
+        "se": {
+          "spark": "../../assets/muvluv/audio/se/spark.ogg",
+          "joy": "../../assets/muvluv/audio/se/joy.ogg",
+          "huh": "../../assets/muvluv/audio/se/huh.ogg",
+          "rage": "../../assets/muvluv/audio/se/rage.ogg",
+          "surprise": "../../assets/muvluv/audio/se/surprise.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "152301s": {
+          "key": "152301s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/152301s/152301s.json",
+          "atlas": "../../assets/muvluv/spine/152301s/152301s.atlas",
+          "textureBase": "../../assets/muvluv/spine/152301s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {}
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10002"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ユウヤ！　何食べたい？",
+            "SpeakerName": "亦菲",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "ユウヤ！　何食べたい？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "唐突だな。\n何なんだ、いきなり。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 8,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "唐突だな。\n何なんだ、いきなり。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 9,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "たまには手料理でお腹を満たしてあげるのも妻の責務って思ったのよ！\nありがたく思いなさい！",
+            "SpeakerName": "亦菲",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002",
+            "SoundEffect": "spark"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 11
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002",
+          "SoundEffect": "spark"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 11
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 10,
+      "type": "soundEffect",
+      "cue": "spark",
+      "tag": "frame-4"
+    },
+    {
+      "line": 11,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 12,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "たまには手料理でお腹を満たしてあげるのも妻の責務って思ったのよ！\nありがたく思いなさい！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 13,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だから、夫婦じゃねーって。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 14,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 15,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "だから、夫婦じゃねーって。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 16,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "まあ、いいや。\n作ってもらえるっていうなら、作ってもらおうか。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 17,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 18,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "まあ、いいや。\n作ってもらえるっていうなら、作ってもらおうか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 19,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "まっかせなさい！\nしっかり胃袋も掴んであげるわ！",
+            "SpeakerName": "亦菲",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 20,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 21,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "まっかせなさい！\nしっかり胃袋も掴んであげるわ！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 22,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 61074001,
+        "branchId": 6120301,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "じゃ、何かリクエストある？\n今日は特別に聞いてあげるわ！",
+            "SpeakerName": "亦菲",
+            "VoiceAssetIds": [
+              "c152301/Happiness_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002",
+            "SoundEffect": "joy"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 23,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-8"
+    },
+    {
+      "line": 24,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 25,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "じゃ、何かリクエストある？\n今日は特別に聞いてあげるわ！",
+      "voice": "c152301/Happiness_2",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 26,
+      "type": "choice",
+      "branchMasterId": 6120301,
+      "branchType": 3,
+      "requiresSelection": false,
+      "sourceFrameOrder": 8,
+      "options": [
+        {
+          "id": 61203011,
+          "text": "任せる",
+          "isSelectSuccess": true,
+          "sceneBranchSelectAffectionMasterId": 1523012
+        },
+        {
+          "id": 61203012,
+          "text": "肉じゃが",
+          "isSelectSuccess": false,
+          "sceneBranchSelectAffectionMasterId": 1523011
+        }
+      ]
+    },
+    {
+      "line": 27,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203012,
+        "configuration": {
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 28,
+      "type": "bgmPlay",
+      "cue": "10002",
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 29,
+      "type": "bgvStop",
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 30,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203012,
+        "configuration": {
+          "Phrase": {
+            "Text": "それじゃ、肉じゃがで。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 31,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 32,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "それじゃ、肉じゃがで。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 33,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203012,
+        "configuration": {
+          "Phrase": {
+            "Text": "肉じゃが……？",
+            "SpeakerName": "亦菲",
+            "VoiceAssetIds": [
+              "c152301/Surprised_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 34,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-11",
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 35,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 36,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "肉じゃが……？",
+      "voice": "c152301/Surprised_2",
+      "layout": "",
+      "sourceFrameOrder": 11,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 37,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203012,
+        "configuration": {
+          "Phrase": {
+            "Text": "知らないか？\n肉と野菜を煮込んだ日本の料理なんだが。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 38,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 39,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "知らないか？\n肉と野菜を煮込んだ日本の料理なんだが。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 12,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 40,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203012,
+        "configuration": {
+          "Phrase": {
+            "Text": "前にカークランドさんのところで、篁中尉が作ってくれてな。\nあれがめちゃくちゃ美味くて――",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 41,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 42,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "前にカークランドさんのところで、篁中尉が作ってくれてな。\nあれがめちゃくちゃ美味くて――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 13,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 43,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203012,
+        "configuration": {
+          "Phrase": {
+            "Text": "はあっ！？\nちょっとあんた、今このタイミングで別の女の名前出すの！？",
+            "SpeakerName": "亦菲",
+            "VoiceAssetIds": [
+              "c152301/Anger_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002",
+            "SoundEffect": "rage"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 2,
+            "ShakeStrength": 40,
+            "ShakeOnce": 1
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002",
+          "SoundEffect": "rage"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 2,
+            "ShakeStrength": 40,
+            "ShakeOnce": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 44,
+      "type": "soundEffect",
+      "cue": "rage",
+      "tag": "frame-14",
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 45,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 46,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "はあっ！？\nちょっとあんた、今このタイミングで別の女の名前出すの！？",
+      "voice": "c152301/Anger_2",
+      "layout": "",
+      "sourceFrameOrder": 14,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 47,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203012,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、そう！　わかったわ！\nいいわよ、やってやろうじゃない！",
+            "SpeakerName": "亦菲",
+            "VoiceAssetIds": [
+              "c152301/Surprised_3"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 900,
+            "MovePathXs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000,
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 900
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 900,
+            "MovePathXs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000,
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 900
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 48,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-15",
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 49,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 50,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "ああ、そう！　わかったわ！\nいいわよ、やってやろうじゃない！",
+      "voice": "c152301/Surprised_3",
+      "layout": "",
+      "sourceFrameOrder": 15,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 51,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203012,
+        "configuration": {
+          "Phrase": {
+            "Text": "私がその肉じゃがっての、完璧に作ってみせるわ！！",
+            "SpeakerName": "亦菲",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 600,
+            "MovePathXs": [
+              -15000
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 600,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 600,
+            "MovePathXs": [
+              -15000
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 600,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 52,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 53,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "私がその肉じゃがっての、完璧に作ってみせるわ！！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 54,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203012,
+        "configuration": {
+          "Phrase": {
+            "Text": "……なんで急にキレてんだ、あいつ？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": -15000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": -15000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 55,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 56,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "……なんで急にキレてんだ、あいつ？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 17,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203012
+    },
+    {
+      "line": 57,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203011,
+        "configuration": {
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 58,
+      "type": "bgmPlay",
+      "cue": "10002",
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 59,
+      "type": "bgvStop",
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 60,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203011,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや、特に無いな。\n作ってくれるってんならなんでもいい。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 61,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 62,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "いや、特に無いな。\n作ってくれるってんならなんでもいい。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 63,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203011,
+        "configuration": {
+          "Phrase": {
+            "Text": "そう。\nそれなら私の得意料理を作ってあげるわ！",
+            "SpeakerName": "亦菲",
+            "VoiceAssetIds": [
+              "c152301/Happiness_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002",
+            "SoundEffect": "joy"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 64,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-20",
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 65,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 66,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "そう。\nそれなら私の得意料理を作ってあげるわ！",
+      "voice": "c152301/Happiness_2",
+      "layout": "",
+      "sourceFrameOrder": 20,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 67,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203011,
+        "configuration": {
+          "Phrase": {
+            "Text": "へぇ、中尉の得意料理か――",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 68,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 69,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "へぇ、中尉の得意料理か――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 21,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 70,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203011,
+        "configuration": {
+          "Phrase": {
+            "Text": "（……ん？\nなんだ、何か忘れているような……）",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 71,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 72,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "（……ん？\nなんだ、何か忘れているような……）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 22,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 73,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203011,
+        "configuration": {
+          "Phrase": {
+            "Text": "それじゃ、作ってくるから、ちょっと待ってて頂戴。",
+            "SpeakerName": "亦菲",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 74,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 75,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "それじゃ、作ってくるから、ちょっと待ってて頂戴。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 23,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 76,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203011,
+        "configuration": {
+          "Phrase": {
+            "Text": "この世界って香辛料がそこまで貴重じゃないし、\n簡単に手に入るから作り甲斐があるのよねー。",
+            "SpeakerName": "亦菲",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002",
+            "SoundEffect": "spark"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 11
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002",
+          "SoundEffect": "spark"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 11
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 77,
+      "type": "soundEffect",
+      "cue": "spark",
+      "tag": "frame-24",
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 78,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 79,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "この世界って香辛料がそこまで貴重じゃないし、\n簡単に手に入るから作り甲斐があるのよねー。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 24,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 80,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203011,
+        "configuration": {
+          "Phrase": {
+            "Text": "！？\nそ、そうだ中尉の得意料理って確か――",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -15000
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -15000
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 81,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 82,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "！？\nそ、そうだ中尉の得意料理って確か――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 83,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 61074001,
+        "branchId": null,
+        "selectedBranchId": 61203011,
+        "configuration": {
+          "Phrase": {
+            "Text": "……その後、美味しいがとてつもなく辛い麻婆豆腐を出され、\n色々な意味で汗をかきながら食べることになるのだった。"
+          },
+          "Background": {
+            "AssetId": "20012",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": -15000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20012",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": -15000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 84,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 85,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "……その後、美味しいがとてつもなく辛い麻婆豆腐を出され、\n色々な意味で汗をかきながら食べることになるのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 26,
+      "branchMasterId": 6120301,
+      "branchSelectionId": 61203011
+    },
+    {
+      "line": 86,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "runtime": "Muv-Luv Girls Garden native-frame interpreter with official Spine WebGL 4.2",
+    "availability": "playable",
+    "source": "登录后的 Windows 客户端资源下载",
+    "sourceFrameCount": 26,
+    "branchGraph": {
+      "occurrences": 1,
+      "branchMasterIds": [
+        6120301
+      ],
+      "uniqueBranchMasterIds": [
+        6120301
+      ]
+    }
+  }
+}

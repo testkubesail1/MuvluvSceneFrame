@@ -1,0 +1,7271 @@
+{
+  "id": "40011002",
+  "title": "わたしのしたいこと",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "40011002",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-30142.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-30142.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-30142.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-30142.png",
+      "backgrounds": {
+        "30142": "../../assets/muvluv/backgrounds/background-30142.png",
+        "c113303": "../../assets/muvluv/backgrounds/adultIllustration-c113303.png",
+        "20090": "../../assets/muvluv/backgrounds/background-20090.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10009": "../../assets/muvluv/audio/bgm/10009.ogg",
+          "10022": "../../assets/muvluv/audio/bgm/10022.ogg",
+          "10014": "../../assets/muvluv/audio/bgm/10014.ogg"
+        },
+        "voice": {
+          "40010102/1": "../../assets/muvluv/audio/voice/7c90ea155f8a632448c8a5b61cbc4f38.ogg",
+          "40010102/2": "../../assets/muvluv/audio/voice/ea7fd13d5d26a8a4399eb441d90e46c6.ogg",
+          "40010102/3": "../../assets/muvluv/audio/voice/f0f63f77b378c6041a029dfc86cb5d2d.ogg",
+          "40010102/4": "../../assets/muvluv/audio/voice/b0402462aa28a4e49b0db94ec9bddbb9.ogg",
+          "40010102/5": "../../assets/muvluv/audio/voice/a00002d3a8e887b44a0274a314740534.ogg",
+          "40010102/6": "../../assets/muvluv/audio/voice/5313e524adc9e2746a8fc8932bb48430.ogg",
+          "40010102/7": "../../assets/muvluv/audio/voice/9f03cb110c9433442887a2ded272a65b.ogg",
+          "40010102/8": "../../assets/muvluv/audio/voice/246c63853898e0444b51dba35a7f3137.ogg",
+          "40010102/9": "../../assets/muvluv/audio/voice/32a7df69b75a23e4d87630c8ea1d8b62.ogg",
+          "40010102/10": "../../assets/muvluv/audio/voice/2e8648c7467dc1c40996a0256a2ce1ad.ogg",
+          "40010102/11": "../../assets/muvluv/audio/voice/e2ae680a73969bd40a954684e5fcaf49.ogg",
+          "40010102/12": "../../assets/muvluv/audio/voice/73e4494b56695564b8daa05b57854822.ogg",
+          "40010102/13": "../../assets/muvluv/audio/voice/d0f19514218518f4694affde4d995bb1.ogg",
+          "40010102/14": "../../assets/muvluv/audio/voice/d76f30b83a93f2e43b06380f05b18160.ogg",
+          "40010102/15": "../../assets/muvluv/audio/voice/434026931f0bede458dfdbf416f128d5.ogg",
+          "40010102/16": "../../assets/muvluv/audio/voice/79680bc4c8889c144af2aed40e0b35b2.ogg",
+          "40010102/17": "../../assets/muvluv/audio/voice/cf8ed4cdcb900ed4894d33cc9c98b00b.ogg",
+          "40010102/18": "../../assets/muvluv/audio/voice/f0e67e35da1478f4284163e28762b5bf.ogg",
+          "40010102/19": "../../assets/muvluv/audio/voice/71190089971d299408c9e844ea28efd0.ogg",
+          "40010102/20": "../../assets/muvluv/audio/voice/79dca8d62ba214d468c0a1f9dc524476.ogg",
+          "40010102/21": "../../assets/muvluv/audio/voice/d7d4586a98584ca45be2de0b8fde1d5a.ogg",
+          "40010102/22": "../../assets/muvluv/audio/voice/fedafb47a8441454ebee6bb462bfd6fd.ogg",
+          "40010102/23": "../../assets/muvluv/audio/voice/9b0a995b85e9f3b469e01021dc84e32d.ogg",
+          "40010102/24": "../../assets/muvluv/audio/voice/2120588548bd2bc488d103283a206cd4.ogg",
+          "40010102/25": "../../assets/muvluv/audio/voice/f9d0d7cd106629a438a81dc3d725819d.ogg",
+          "40010102/26": "../../assets/muvluv/audio/voice/5ff6f1130288e274e82ee6e3fe0d21a2.ogg",
+          "40010102/27": "../../assets/muvluv/audio/voice/94b13bb2dd1cd6d479014269fffd674d.ogg",
+          "40010102/28": "../../assets/muvluv/audio/voice/80540bb0fd0a002418a0510897e930c9.ogg",
+          "40010102/29": "../../assets/muvluv/audio/voice/2e00ec07f0cdf14429edb1555672605e.ogg",
+          "40010102/30": "../../assets/muvluv/audio/voice/6b4d895586c5d6349ab154e798de632c.ogg",
+          "40010102/31": "../../assets/muvluv/audio/voice/80ff1f924a45a2e4099c14f01e89b5d8.ogg",
+          "40010102/32": "../../assets/muvluv/audio/voice/fcba04f341cabf04c8d4e2fefb72c89e.ogg",
+          "40010102/33": "../../assets/muvluv/audio/voice/a3069fb75c85b604cbd621ff720d37fe.ogg",
+          "40010102/34": "../../assets/muvluv/audio/voice/91cc7849d2348254e8d00dbe648e79a3.ogg",
+          "40010102/35": "../../assets/muvluv/audio/voice/505d791006d0fb14f87b9bb07593d74b.ogg",
+          "40010102/36": "../../assets/muvluv/audio/voice/03fe15e2ad0d4f84385f5ae24e6617a1.ogg",
+          "40010102/37": "../../assets/muvluv/audio/voice/b1f04a438bc1e8b4d92c8ac8c7b9b29b.ogg",
+          "40010102/38": "../../assets/muvluv/audio/voice/136ec164e815b1b4983e14ffdd753812.ogg",
+          "40010102/39": "../../assets/muvluv/audio/voice/e54cfda7ffddffa4eba13a02d8c57f83.ogg",
+          "40010102/40": "../../assets/muvluv/audio/voice/411fc686976bb8c4a8643b56d8c31ef8.ogg",
+          "40010102/41": "../../assets/muvluv/audio/voice/4f820a2a1ec384746a87db1c60cbddd0.ogg",
+          "40010102/42": "../../assets/muvluv/audio/voice/33bc02965d942fe41ba72df353a43a3c.ogg",
+          "40010102/43": "../../assets/muvluv/audio/voice/a9f1c4664c3862d428b647d44fc98a93.ogg",
+          "40010102/44": "../../assets/muvluv/audio/voice/a2f99e95e3cf6174eae519325f678402.ogg",
+          "40010102/45": "../../assets/muvluv/audio/voice/d002f7cf8daf5ae47a412d7d124c8a59.ogg",
+          "40010102/46": "../../assets/muvluv/audio/voice/5cc7b99f5698ad64a870be99b5c09f4e.ogg",
+          "40010102/47": "../../assets/muvluv/audio/voice/3becd210aa434174baaffab1d88f002c.ogg",
+          "40010102/48": "../../assets/muvluv/audio/voice/43cb88ab7c1d6b444b8277d671982e3d.ogg",
+          "40010102/49": "../../assets/muvluv/audio/voice/45be284e4415a2d47bf1db4626fbc8c0.ogg",
+          "40010102/50": "../../assets/muvluv/audio/voice/a1e7b71b6f520894e9547ed5295cbdc2.ogg",
+          "40010102/51": "../../assets/muvluv/audio/voice/4416060942eafe44b944af0a4f0b8274.ogg",
+          "40010102/52": "../../assets/muvluv/audio/voice/c08d6a83b37c5f748b798eee7ff351c3.ogg",
+          "40010102/53": "../../assets/muvluv/audio/voice/ae9108678c9be6045817c10c24af3018.ogg",
+          "40010102/54": "../../assets/muvluv/audio/voice/ef977a9354b431a4d993348c6067c17a.ogg",
+          "40010102/55": "../../assets/muvluv/audio/voice/5a09055ef423d544fb4409b3d301c38d.ogg",
+          "40010102/56": "../../assets/muvluv/audio/voice/1ba7ddb41f1b99f4a8c3a33d40f9f944.ogg",
+          "40010102/57": "../../assets/muvluv/audio/voice/79ad8499cf7a8a54caf53f6236fa3edf.ogg",
+          "40010102/58": "../../assets/muvluv/audio/voice/9d1e8b36ef5ef654197fa7e3c9f513f9.ogg",
+          "40010102/59": "../../assets/muvluv/audio/voice/e6a5af64985aa1a4c8656bcf8ef76340.ogg",
+          "40010102/60": "../../assets/muvluv/audio/voice/48cf047e124e939408b9e5c9712f8233.ogg",
+          "40010102/61": "../../assets/muvluv/audio/voice/098ada3b36936c5468b592387a80a364.ogg",
+          "40010102/62": "../../assets/muvluv/audio/voice/de6d03226f51c804d827794352d0f31a.ogg",
+          "40010102/63": "../../assets/muvluv/audio/voice/5acce7117beca9b499869a4ae9957cfa.ogg"
+        },
+        "bgvoice": {
+          "40010102/64": "../../assets/muvluv/audio/bgvoice/a611a0a576744bf4699c37409018bf13.ogg",
+          "40010102/65": "../../assets/muvluv/audio/bgvoice/1ee9b5b5131df594482de872a8a3619c.ogg"
+        },
+        "se": {
+          "spark": "../../assets/muvluv/audio/se/spark.ogg",
+          "huh": "../../assets/muvluv/audio/se/huh.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "113303s": {
+          "key": "113303s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/113303s/113303s.json",
+          "atlas": "../../assets/muvluv/spine/113303s/113303s.atlas",
+          "textureBase": "../../assets/muvluv/spine/113303s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "c113303": {
+          "key": "c113303",
+          "kind": "adultSpine",
+          "skeleton": "../../assets/muvluv/spine/c113303/c113303.json",
+          "atlas": "../../assets/muvluv/spine/c113303/c113303.atlas",
+          "textureBase": "../../assets/muvluv/spine/c113303/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {
+        "c113303": "c113303"
+      }
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10009"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "少し休憩を挟んだ後、\n俺は引き続きフィーの練習を手伝っていた。"
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "少し休憩を挟んだ後、\n俺は引き続きフィーの練習を手伝っていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その途中、\nフィーは俺が体育倉庫から持ってきた道具が気になったようで……"
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 8,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その途中、\nフィーは俺が体育倉庫から持ってきた道具が気になったようで……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 9,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "とりあえず、目についたものは全部持ってきたんだよなあ。\n明らかに使わないやつも紛れてるし……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 10,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 11,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "とりあえず、目についたものは全部持ってきたんだよなあ。\n明らかに使わないやつも紛れてるし……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 12,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "確かに、たくさん……\nでも、使わないのって、どれ？",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/1"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 13,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 14,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "確かに、たくさん……\nでも、使わないのって、どれ？",
+      "voice": "40010102/1",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 15,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そうだな……この縄跳びなんかは、\nどう考えても球技に使わないよな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 16,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 17,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "そうだな……この縄跳びなんかは、\nどう考えても球技に使わないよな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 18,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "言われてみたらそうかも……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 19,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 20,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "言われてみたらそうかも……",
+      "voice": "40010102/2",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 21,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "これはどっちかっていうとトレーニング用だな。\nスポーツ選手も、そういう用途で使うことがあるんだ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 22,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 23,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "これはどっちかっていうとトレーニング用だな。\nスポーツ選手も、そういう用途で使うことがあるんだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 24,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "トレーニングに？",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/3"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 25,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 26,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "トレーニングに？",
+      "voice": "40010102/3",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 27,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ。心肺機能の強化とか、\n足腰を鍛えるとかが目的だな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 28,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 29,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ。心肺機能の強化とか、\n足腰を鍛えるとかが目的だな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10
+    },
+    {
+      "line": 30,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……やってみたい。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/4"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009",
+            "SoundEffect": "spark"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 11
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009",
+          "SoundEffect": "spark"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 11
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 31,
+      "type": "soundEffect",
+      "cue": "spark",
+      "tag": "frame-11"
+    },
+    {
+      "line": 32,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 33,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "……やってみたい。",
+      "voice": "40010102/4",
+      "layout": "",
+      "sourceFrameOrder": 11
+    },
+    {
+      "line": 34,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いいぞ。使ってみろ。\n体幹を意識して、上半身を伸ばして跳ぶんだ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 35,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 36,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "いいぞ。使ってみろ。\n体幹を意識して、上半身を伸ばして跳ぶんだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 12
+    },
+    {
+      "line": 37,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "分かった。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/5"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 38,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 39,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "分かった。",
+      "voice": "40010102/5",
+      "layout": "",
+      "sourceFrameOrder": 13
+    },
+    {
+      "line": 40,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺は……とりあえず、使わなさそうな道具を戻すか。\nいやでも、案外使うかもか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 41,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 42,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "俺は……とりあえず、使わなさそうな道具を戻すか。\nいやでも、案外使うかもか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 14
+    },
+    {
+      "line": 43,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふっ、ふっ、はっ……あっ、引っかかっちゃった。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/6"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 900,
+            "MovePathXs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000,
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 900
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 900,
+            "MovePathXs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000,
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 900
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 44,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 45,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "ふっ、ふっ、はっ……あっ、引っかかっちゃった。",
+      "voice": "40010102/6",
+      "layout": "",
+      "sourceFrameOrder": 15
+    },
+    {
+      "line": 46,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 47,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 48,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "…………",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16
+    },
+    {
+      "line": 49,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（視界の隅で、なんというか、その……\nものすごくデカくて柔らかくて大きくてビッグなものが揺れ続けてる）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 50,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 51,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（視界の隅で、なんというか、その……\nものすごくデカくて柔らかくて大きくてビッグなものが揺れ続けてる）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 17
+    },
+    {
+      "line": 52,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もう一回、はっ、はっ、ふっ……ちょっと慣れてきたかも。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/7"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500,
+            "MovePathLoopCount": -1,
+            "MoveImmediately": 1
+          },
+          "KeepSpineAnimationType": 1
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500,
+            "MovePathLoopCount": -1,
+            "MoveImmediately": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 53,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 54,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "もう一回、はっ、はっ、ふっ……ちょっと慣れてきたかも。",
+      "voice": "40010102/7",
+      "layout": "",
+      "sourceFrameOrder": 18
+    },
+    {
+      "line": 55,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お、おう。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          },
+          "KeepSpineAnimationType": 3
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 56,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 57,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "お、おう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19
+    },
+    {
+      "line": 58,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……どうしたの？　わたしが縄跳びを始めてから、挙動不審。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/8"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 59,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-20"
+    },
+    {
+      "line": 60,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 61,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "……どうしたの？　わたしが縄跳びを始めてから、挙動不審。",
+      "voice": "40010102/8",
+      "layout": "",
+      "sourceFrameOrder": 20
+    },
+    {
+      "line": 62,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いやいや、いやいや……まさかそんな。\n俺のことは気にするな、とりあえず５０回連続を目指してみよう。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 63,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 64,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "いやいや、いやいや……まさかそんな。\n俺のことは気にするな、とりあえず５０回連続を目指してみよう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 21
+    },
+    {
+      "line": 65,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "じゃあ、続ける。\nはっ、はっ、はっ…………",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/9"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500,
+            "MovePathLoopCount": -1,
+            "MoveImmediately": 1
+          },
+          "KeepSpineAnimationType": 1
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500,
+            "MovePathLoopCount": -1,
+            "MoveImmediately": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 66,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 67,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "じゃあ、続ける。\nはっ、はっ、はっ…………",
+      "voice": "40010102/9",
+      "layout": "",
+      "sourceFrameOrder": 22
+    },
+    {
+      "line": 68,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（フィーはいたって真面目にやってるんだ。\n変に意識するなんて失礼だろ……ふう、片付けするか）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500,
+            "MovePathLoopCount": -1,
+            "MoveImmediately": 1
+          },
+          "KeepSpineAnimationType": 2
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500,
+            "MovePathLoopCount": -1,
+            "MoveImmediately": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 69,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 70,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（フィーはいたって真面目にやってるんだ。\n変に意識するなんて失礼だろ……ふう、片付けするか）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 23
+    },
+    {
+      "line": 71,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺がそう考えた刹那――"
+          },
+          "Background": {
+            "AssetId": "30142",
+            "BgmAssetId": "10009"
+          },
+          "KeepSpineAnimationType": 3
+        },
+        "background": {
+          "AssetId": "30142",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 72,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 73,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺がそう考えた刹那――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 24
+    },
+    {
+      "line": 74,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ばるんっっっ！！！"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c113303",
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c113303",
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 75,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 76,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ばるんっっっ！！！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25
+    },
+    {
+      "line": 77,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "な、ぁ…………ッ！？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c113303",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c113303",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 78,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 79,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "な、ぁ…………ッ！？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 26
+    },
+    {
+      "line": 80,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "フィーはジャンプの勢いで体操服がめくれ上がり、\n反対にデカブラはずり下がって、胸が丸見えの状態になっていた。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c113303",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c113303",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 81,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 82,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "フィーはジャンプの勢いで体操服がめくれ上がり、\n反対にデカブラはずり下がって、胸が丸見えの状態になっていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 27
+    },
+    {
+      "line": 83,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふっ、ふっ、はっ、はっ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/10"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c113303",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c113303",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 84,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 85,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "ふっ、ふっ、はっ、はっ……！",
+      "voice": "40010102/10",
+      "layout": "",
+      "sourceFrameOrder": 28
+    },
+    {
+      "line": 86,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ちょ、ちょっと待て！　待て待て！　止まれ！",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c113303",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c113303",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 87,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 88,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ちょ、ちょっと待て！　待て待て！　止まれ！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 29
+    },
+    {
+      "line": 89,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふっ、ふっ……２２、２３、２４……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/11"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c113303",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c113303",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 90,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 91,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "ふっ、ふっ……２２、２３、２４……！",
+      "voice": "40010102/11",
+      "layout": "",
+      "sourceFrameOrder": 30
+    },
+    {
+      "line": 92,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いいって！　さっきの俺の指示は忘れてくれ！\nもうそれどころじゃないから！",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c113303",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c113303",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 93,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 94,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "いいって！　さっきの俺の指示は忘れてくれ！\nもうそれどころじゃないから！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 31
+    },
+    {
+      "line": 95,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺は慌てて彼女を隠そうとするが、\n縄がビュンビュン飛んできてうまく近づけない。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c113303",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c113303",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 96,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 97,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺は慌てて彼女を隠そうとするが、\n縄がビュンビュン飛んできてうまく近づけない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 32
+    },
+    {
+      "line": 98,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "周囲を見渡すと、幸いにも人影はなかった。\nだがここはグラウンド、誰がいつ来たって不思議じゃない。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c113303",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c113303",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 99,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 100,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "周囲を見渡すと、幸いにも人影はなかった。\nだがここはグラウンド、誰がいつ来たって不思議じゃない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 33
+    },
+    {
+      "line": 101,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はっ、はっ、はっ……！　コツが掴めてきたかも……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/12"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c113303",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c113303",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 102,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 103,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "はっ、はっ、はっ……！　コツが掴めてきたかも……！",
+      "voice": "40010102/12",
+      "layout": "",
+      "sourceFrameOrder": 34
+    },
+    {
+      "line": 104,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "とりあえず縄跳びをいったんやめてくれ……！",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c113303",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c113303",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 105,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 106,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "とりあえず縄跳びをいったんやめてくれ……！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 35
+    },
+    {
+      "line": 107,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 36,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "え、どうして……？",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/13"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c113303",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c113303",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 108,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 109,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "え、どうして……？",
+      "voice": "40010102/13",
+      "layout": "",
+      "sourceFrameOrder": 36
+    },
+    {
+      "line": 110,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 37,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "服がめくれて胸が見えてるんだよ……！",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c113303",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c113303",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 111,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 112,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "服がめくれて胸が見えてるんだよ……！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 37
+    },
+    {
+      "line": 113,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 38,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "仕方ないといった様子で縄跳びをやめるフィー。\nだが大して気にしていないのか、急いで服を直す様子はない。"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 114,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 115,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "仕方ないといった様子で縄跳びをやめるフィー。\nだが大して気にしていないのか、急いで服を直す様子はない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 38
+    },
+    {
+      "line": 116,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 39,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺は彼女を抱きしめるように隠して、\nひとまず体育倉庫へと避難した。"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 117,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 118,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺は彼女を抱きしめるように隠して、\nひとまず体育倉庫へと避難した。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 39
+    },
+    {
+      "line": 119,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 40,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふぅ……ここなら、安心して服を直せるな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20090",
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 120,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 121,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ふぅ……ここなら、安心して服を直せるな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 40
+    },
+    {
+      "line": 122,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 41,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……固いの、当たってる。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/14"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 123,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 124,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "……固いの、当たってる。",
+      "voice": "40010102/14",
+      "layout": "",
+      "sourceFrameOrder": 41
+    },
+    {
+      "line": 125,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 42,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ギクッ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 126,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 127,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ギクッ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 42
+    },
+    {
+      "line": 128,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 43,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "わたしの縄跳びを見てて、興奮したの？",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/15"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 129,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-43"
+    },
+    {
+      "line": 130,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 131,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "わたしの縄跳びを見てて、興奮したの？",
+      "voice": "40010102/15",
+      "layout": "",
+      "sourceFrameOrder": 43
+    },
+    {
+      "line": 132,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 44,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "い、いや、縄跳びに興奮したわけじゃないんだが……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 133,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 134,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "い、いや、縄跳びに興奮したわけじゃないんだが……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 44
+    },
+    {
+      "line": 135,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 45,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……わたしが鎮めてあげる、いい？",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/16"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 136,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 137,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "……わたしが鎮めてあげる、いい？",
+      "voice": "40010102/16",
+      "layout": "",
+      "sourceFrameOrder": 45
+    },
+    {
+      "line": 138,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 46,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "誘惑に抗えず、俺はその魅力的な提案にうなずき――"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 139,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 140,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "誘惑に抗えず、俺はその魅力的な提案にうなずき――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 46
+    },
+    {
+      "line": 141,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 47,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その時、彼女が手に持っている縄跳びが目に入った。"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 142,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 143,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その時、彼女が手に持っている縄跳びが目に入った。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 47
+    },
+    {
+      "line": 144,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 48,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（せっかくなら、これを使ってみるか）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 145,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 146,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（せっかくなら、これを使ってみるか）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 48
+    },
+    {
+      "line": 147,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 49,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んっ、ふうっ、んあっ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/17"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "ColorType": 1,
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "ColorType": 1,
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 148,
+      "type": "bgmStop"
+    },
+    {
+      "line": 149,
+      "type": "bgmPlay",
+      "cue": "10022"
+    },
+    {
+      "line": 150,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 151,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "んっ、ふうっ、んあっ……！",
+      "voice": "40010102/17",
+      "layout": "",
+      "sourceFrameOrder": 49
+    },
+    {
+      "line": 152,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 50,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "亀甲縛りにされたフィーは、俺の身体にまたがった姿勢で、\nその肉壺に深々と剛直を受け入れた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 153,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 154,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "亀甲縛りにされたフィーは、俺の身体にまたがった姿勢で、\nその肉壺に深々と剛直を受け入れた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 50
+    },
+    {
+      "line": 155,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 51,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁっ、ふうっ……%usernameusernameuserna%の、熱くて固いの……\n全部、入ったよ……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/18"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 156,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 157,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "はぁっ、ふうっ……<user>の、熱くて固いの……\n全部、入ったよ……",
+      "voice": "40010102/18",
+      "layout": "",
+      "sourceFrameOrder": 51
+    },
+    {
+      "line": 158,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 52,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "亀甲縛りをして、エッチするなんて……\n%usernameusernameuserna%、やっぱりＳＭ、興味ある？",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/19"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 159,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 160,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "亀甲縛りをして、エッチするなんて……\n<user>、やっぱりＳＭ、興味ある？",
+      "voice": "40010102/19",
+      "layout": "",
+      "sourceFrameOrder": 52
+    },
+    {
+      "line": 161,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 53,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "フィーの問いかけに、自ら彼女を縛ってしまっただけに、\nあいまいな反応しか返すことができない。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 162,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 163,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "フィーの問いかけに、自ら彼女を縛ってしまっただけに、\nあいまいな反応しか返すことができない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 53
+    },
+    {
+      "line": 164,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 54,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――せっかく縄跳びがあるのだから、何かに活用したい。\nそう思った俺は、フィーを亀甲縛りにしていた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 165,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 166,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "――せっかく縄跳びがあるのだから、何かに活用したい。\nそう思った俺は、フィーを亀甲縛りにしていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 54
+    },
+    {
+      "line": 167,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 55,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "スマートデバイスで調べながらの見様見真似だったが、\n改めて見るとサマになっている。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 168,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 169,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "スマートデバイスで調べながらの見様見真似だったが、\n改めて見るとサマになっている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 55
+    },
+    {
+      "line": 170,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 56,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "亀甲縛り……アマツに伝わる、伝説のエッチな秘技。\nアマツってすごい。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/20"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 171,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 172,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "亀甲縛り……アマツに伝わる、伝説のエッチな秘技。\nアマツってすごい。",
+      "voice": "40010102/20",
+      "layout": "",
+      "sourceFrameOrder": 56
+    },
+    {
+      "line": 173,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 57,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "アマツに対する尋常ではない風評被害があった気がするが、\nぬるぬるの膣肉に包まれ我慢ならないので、いったん置いておく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 174,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 175,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "アマツに対する尋常ではない風評被害があった気がするが、\nぬるぬるの膣肉に包まれ我慢ならないので、いったん置いておく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 57
+    },
+    {
+      "line": 176,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 58,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "フィーが度を超えた痛みを感じていないかに注意を払いつつも、\n俺はＳＭらしく、腰を動かせと彼女に命じる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 177,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 178,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "フィーが度を超えた痛みを感じていないかに注意を払いつつも、\n俺はＳＭらしく、腰を動かせと彼女に命じる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 58
+    },
+    {
+      "line": 179,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 59,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "分かった……じゃあ、動くね。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/21"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeOutDuration": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeOutDuration": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 180,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 181,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "分かった……じゃあ、動くね。",
+      "voice": "40010102/21",
+      "layout": "",
+      "sourceFrameOrder": 59
+    },
+    {
+      "line": 182,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 60,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んっ……あ、あっ……はぁっ、あっ……\nうぁ……んっ、んぅ……あっ……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/22"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "WaitAnimation": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "WaitAnimation": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 183,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 184,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "んっ……あ、あっ……はぁっ、あっ……\nうぁ……んっ、んぅ……あっ……",
+      "voice": "40010102/22",
+      "layout": "",
+      "sourceFrameOrder": 60
+    },
+    {
+      "line": 185,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 61,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、ああっ……中っ、擦れてるっ……はぁん……あっ、\nんん……ぅぁ、はぁっ、ううっ……んっ！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/23"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 186,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 187,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "あっ、ああっ……中っ、擦れてるっ……はぁん……あっ、\nんん……ぅぁ、はぁっ、ううっ……んっ！",
+      "voice": "40010102/23",
+      "layout": "",
+      "sourceFrameOrder": 61
+    },
+    {
+      "line": 188,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 62,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "フィーが一生懸命に体を動かすたび、\n肉壁がきゅっと締め付けてきて、うめき声を漏らしてしまう。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/64",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/64",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 189,
+      "type": "bgvPlay",
+      "cue": "40010102/64"
+    },
+    {
+      "line": 190,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 191,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "フィーが一生懸命に体を動かすたび、\n肉壁がきゅっと締め付けてきて、うめき声を漏らしてしまう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 62
+    },
+    {
+      "line": 192,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 63,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んっ、はぁ……あぁ……ぅ、ん……やぁ……うぁ……\n動きづらいけど、んぅ……がんばる……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/24"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 193,
+      "type": "bgvStop"
+    },
+    {
+      "line": 194,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 195,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "んっ、はぁ……あぁ……ぅ、ん……やぁ……うぁ……\n動きづらいけど、んぅ……がんばる……",
+      "voice": "40010102/24",
+      "layout": "",
+      "sourceFrameOrder": 63
+    },
+    {
+      "line": 196,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 64,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ……ん……動くたびに、やぅ……縄が食い込んで……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/25"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 197,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 198,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "はぁ……ん……動くたびに、やぅ……縄が食い込んで……",
+      "voice": "40010102/25",
+      "layout": "",
+      "sourceFrameOrder": 64
+    },
+    {
+      "line": 199,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 65,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "い、ぁ……んん……はぁ……ぁっ、はっ……すご、い……\nんん……はぁ……あっ……はぁ……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/26"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 200,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 201,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "い、ぁ……んん……はぁ……ぁっ、はっ……すご、い……\nんん……はぁ……あっ……はぁ……",
+      "voice": "40010102/26",
+      "layout": "",
+      "sourceFrameOrder": 65
+    },
+    {
+      "line": 202,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 66,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "でも……%usernameusernameuserna%に、言われた通りっ……\nひぁ……ぁ、んぅっ……ちゃんと、動かなきゃっ……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/27"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 203,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 204,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "でも……<user>に、言われた通りっ……\nひぁ……ぁ、んぅっ……ちゃんと、動かなきゃっ……",
+      "voice": "40010102/27",
+      "layout": "",
+      "sourceFrameOrder": 66
+    },
+    {
+      "line": 205,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 67,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "フィーが揺れ動くと、縄跳びの縄がぎゅっぎゅっと軋んだ音を立て、\n彼女の白く滑らかな柔肌を締め付ける。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/64",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/64",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 206,
+      "type": "bgvPlay",
+      "cue": "40010102/64"
+    },
+    {
+      "line": 207,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 208,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "フィーが揺れ動くと、縄跳びの縄がぎゅっぎゅっと軋んだ音を立て、\n彼女の白く滑らかな柔肌を締め付ける。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 67
+    },
+    {
+      "line": 209,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 68,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "縄が肌へと食い込むたびに、連動するようにして、\n陰茎を包む膣壁も激しく収縮を繰り返した。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/64",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/64",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 210,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 211,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "縄が肌へと食い込むたびに、連動するようにして、\n陰茎を包む膣壁も激しく収縮を繰り返した。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 68
+    },
+    {
+      "line": 212,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 69,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんで、体……締めつけられて苦しいはずなのにっ、\nんんぅ……はぁ……奥っ、ぴりぴりするっ……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/28"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 213,
+      "type": "bgvStop"
+    },
+    {
+      "line": 214,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 215,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "なんで、体……締めつけられて苦しいはずなのにっ、\nんんぅ……はぁ……奥っ、ぴりぴりするっ……",
+      "voice": "40010102/28",
+      "layout": "",
+      "sourceFrameOrder": 69
+    },
+    {
+      "line": 216,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 70,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁぁ……んん……はぁ……ぅぁ……はぁ……\nふぅ、んぁ……こ、れっ……んっ……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/29"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 217,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 218,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "はぁぁ……んん……はぁ……ぅぁ……はぁ……\nふぅ、んぁ……こ、れっ……んっ……",
+      "voice": "40010102/29",
+      "layout": "",
+      "sourceFrameOrder": 70
+    },
+    {
+      "line": 219,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 71,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ずっとっ……腰、動かさなきゃって……\n言われて、動かしてるはずなのにっ……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/30"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 220,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 221,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "ずっとっ……腰、動かさなきゃって……\n言われて、動かしてるはずなのにっ……",
+      "voice": "40010102/30",
+      "layout": "",
+      "sourceFrameOrder": 71
+    },
+    {
+      "line": 222,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 72,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "わたしっ……気持ち良く、なってるっ……\n痛いと、気持ちいいがっ……ずっと、一緒にくるっ……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/31"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 223,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 224,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "わたしっ……気持ち良く、なってるっ……\n痛いと、気持ちいいがっ……ずっと、一緒にくるっ……",
+      "voice": "40010102/31",
+      "layout": "",
+      "sourceFrameOrder": 72
+    },
+    {
+      "line": 225,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 73,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そう言いながらも動きを止めないフィーに対して、\n痛いのが気持ちいいんだろう？　と指摘する。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/64",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/64",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 226,
+      "type": "bgvPlay",
+      "cue": "40010102/64"
+    },
+    {
+      "line": 227,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 228,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そう言いながらも動きを止めないフィーに対して、\n痛いのが気持ちいいんだろう？　と指摘する。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 73
+    },
+    {
+      "line": 229,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 74,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああっ、んんっ……そう、なのっ……？\nわたしっ……痛いのを、気持ちいいって……感じてる、のっ……？",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/32"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 230,
+      "type": "bgvStop"
+    },
+    {
+      "line": 231,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 232,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "ああっ、んんっ……そう、なのっ……？\nわたしっ……痛いのを、気持ちいいって……感じてる、のっ……？",
+      "voice": "40010102/32",
+      "layout": "",
+      "sourceFrameOrder": 74
+    },
+    {
+      "line": 233,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 75,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "肌と肌を打ち付け合う音に混じって、\nフィーの秘所からは愛液が散る水音が響いていた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/64",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/64",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 234,
+      "type": "bgvPlay",
+      "cue": "40010102/64"
+    },
+    {
+      "line": 235,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 236,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "肌と肌を打ち付け合う音に混じって、\nフィーの秘所からは愛液が散る水音が響いていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 75
+    },
+    {
+      "line": 237,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 76,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "興奮しているのがまるわかりだと指摘すれば、\n羞恥からか、フィーの密壺がぐっと締め付けてくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/64",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/64",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 238,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 239,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "興奮しているのがまるわかりだと指摘すれば、\n羞恥からか、フィーの密壺がぐっと締め付けてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 76
+    },
+    {
+      "line": 240,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 77,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んんっ……だって、%usernameusernameuserna%に言われてっ……\nわたしはっ、痛いのが、気持ちいいんだって……分かっちゃったっ……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/33"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 241,
+      "type": "bgvStop"
+    },
+    {
+      "line": 242,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 243,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "んんっ……だって、<user>に言われてっ……\nわたしはっ、痛いのが、気持ちいいんだって……分かっちゃったっ……",
+      "voice": "40010102/33",
+      "layout": "",
+      "sourceFrameOrder": 77
+    },
+    {
+      "line": 244,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 78,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああっ……！　あぁ、んぅ……あああっ！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/34"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 245,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 246,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "ああっ……！　あぁ、んぅ……あああっ！",
+      "voice": "40010102/34",
+      "layout": "",
+      "sourceFrameOrder": 78
+    },
+    {
+      "line": 247,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 79,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "甲高い嬌声が上がると同時、\n肉棒への締め付けがいっそう強くなる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/64",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/64",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 248,
+      "type": "bgvPlay",
+      "cue": "40010102/64"
+    },
+    {
+      "line": 249,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 250,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "甲高い嬌声が上がると同時、\n肉棒への締め付けがいっそう強くなる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 79
+    },
+    {
+      "line": 251,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 80,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "フィーのＭ気質を踏まえれば、もう少しいじめてあげるべきだろう。\nそう考えた俺は、腰の動きが遅くなってるぞと太腿を叩いた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/64",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/64",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 252,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 253,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "フィーのＭ気質を踏まえれば、もう少しいじめてあげるべきだろう。\nそう考えた俺は、腰の動きが遅くなってるぞと太腿を叩いた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 80
+    },
+    {
+      "line": 254,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 81,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ひうっ！　んっ、ああっ、はぁっ……！\nご、ごめんなさいっ……！　ちゃんと、腰、振ります……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/35"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 255,
+      "type": "bgvStop"
+    },
+    {
+      "line": 256,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 257,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "ひうっ！　んっ、ああっ、はぁっ……！\nご、ごめんなさいっ……！　ちゃんと、腰、振ります……",
+      "voice": "40010102/35",
+      "layout": "",
+      "sourceFrameOrder": 81
+    },
+    {
+      "line": 258,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 82,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んんっ……あっ、わたし……命令されてっ……\nいじめられて、気持ち良くなってるっ……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/36"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 259,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 260,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "んんっ……あっ、わたし……命令されてっ……\nいじめられて、気持ち良くなってるっ……",
+      "voice": "40010102/36",
+      "layout": "",
+      "sourceFrameOrder": 82
+    },
+    {
+      "line": 261,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 83,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "とめどなく愛液を垂らすフィーの密壺に対して、\n俺は遠慮なく好き放題に突き上げて、熱くうねる柔肉の感触を楽しむ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/64",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/64",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 262,
+      "type": "bgvPlay",
+      "cue": "40010102/64"
+    },
+    {
+      "line": 263,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 264,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "とめどなく愛液を垂らすフィーの密壺に対して、\n俺は遠慮なく好き放題に突き上げて、熱くうねる柔肉の感触を楽しむ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 83
+    },
+    {
+      "line": 265,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 84,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んんっ……はぁぁっ、あああっ……どうしてっ、あっ！\nどんどん、気持ち良くなって……んんんっ！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/37"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 266,
+      "type": "bgvStop"
+    },
+    {
+      "line": 267,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 268,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "んんっ……はぁぁっ、あああっ……どうしてっ、あっ！\nどんどん、気持ち良くなって……んんんっ！",
+      "voice": "40010102/37",
+      "layout": "",
+      "sourceFrameOrder": 84
+    },
+    {
+      "line": 269,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 85,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んううっ！　やっ、あんっ、ぅんんっ……！\nわたしばっかり、気持ちよくなってちゃ……ダメ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/38"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 270,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 271,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "んううっ！　やっ、あんっ、ぅんんっ……！\nわたしばっかり、気持ちよくなってちゃ……ダメ……！",
+      "voice": "40010102/38",
+      "layout": "",
+      "sourceFrameOrder": 85
+    },
+    {
+      "line": 272,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 86,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んぅっ！　やっ、はぁっ、ぁぁ！　はぁ……ふぅ……\nあなたも、っっっ、んぁ、気持ちよくなって……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/39"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 273,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 274,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "んぅっ！　やっ、はぁっ、ぁぁ！　はぁ……ふぅ……\nあなたも、っっっ、んぁ、気持ちよくなって……",
+      "voice": "40010102/39",
+      "layout": "",
+      "sourceFrameOrder": 86
+    },
+    {
+      "line": 275,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 87,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "頑張る、からっ……ぱんぱん、続けるからっ……\nわたしのナカっ……味わってっ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/40"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 276,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 277,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "頑張る、からっ……ぱんぱん、続けるからっ……\nわたしのナカっ……味わってっ……！",
+      "voice": "40010102/40",
+      "layout": "",
+      "sourceFrameOrder": 87
+    },
+    {
+      "line": 278,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 88,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁっ、んんっ……！　あっ、ああっ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/41"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 279,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 280,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "はぁっ、んんっ……！　あっ、ああっ……！",
+      "voice": "40010102/41",
+      "layout": "",
+      "sourceFrameOrder": 88
+    },
+    {
+      "line": 281,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 89,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "縛られて動きにくいだろうに、\nフィーは必死の腰遣いで陰茎に奉仕してくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/64",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/64",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 282,
+      "type": "bgvPlay",
+      "cue": "40010102/64"
+    },
+    {
+      "line": 283,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 284,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "縛られて動きにくいだろうに、\nフィーは必死の腰遣いで陰茎に奉仕してくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 89
+    },
+    {
+      "line": 285,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 90,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ぁぁっ、んぁっ……ど、どうしたの……？",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/42"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 286,
+      "type": "bgvStop"
+    },
+    {
+      "line": 287,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 288,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "ぁぁっ、んぁっ……ど、どうしたの……？",
+      "voice": "40010102/42",
+      "layout": "",
+      "sourceFrameOrder": 90
+    },
+    {
+      "line": 289,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 91,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そんなフィーに対して、こちらも興奮が最高潮に達しており、\nいよいよ手加減ができない。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/64",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/64",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 290,
+      "type": "bgvPlay",
+      "cue": "40010102/64"
+    },
+    {
+      "line": 291,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 292,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そんなフィーに対して、こちらも興奮が最高潮に達しており、\nいよいよ手加減ができない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 91
+    },
+    {
+      "line": 293,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 92,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "フィーの腰が落ちてきたタイミングで肉竿を動かし、\n熱くうねる膣内で一番反応が良い場所へと擦りつけた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/64",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/64",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 294,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 295,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "フィーの腰が落ちてきたタイミングで肉竿を動かし、\n熱くうねる膣内で一番反応が良い場所へと擦りつけた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 92
+    },
+    {
+      "line": 296,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 93,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁぁぁっ！　ああっ、そこ、そこすごいっ……\n一瞬、頭の中真っ白になった……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/43"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 297,
+      "type": "bgvStop"
+    },
+    {
+      "line": 298,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 299,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "はぁぁぁっ！　ああっ、そこ、そこすごいっ……\n一瞬、頭の中真っ白になった……！",
+      "voice": "40010102/43",
+      "layout": "",
+      "sourceFrameOrder": 93
+    },
+    {
+      "line": 300,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 94,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "う、んぁっ……はぁぁ！　んっ！　何度も突かないでっ……\nひぁんっ！　いぁ……ビクビクってしちゃう……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/44"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 301,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 302,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "う、んぁっ……はぁぁ！　んっ！　何度も突かないでっ……\nひぁんっ！　いぁ……ビクビクってしちゃう……",
+      "voice": "40010102/44",
+      "layout": "",
+      "sourceFrameOrder": 94
+    },
+    {
+      "line": 303,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 95,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こんなのっ、ふぁぁ、あっ！　はぁんっ、ぅぅぅ……まだなのに、\nんぁ……はぁっ……はぁぁ……いぁぁっ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/45"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 304,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 305,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "こんなのっ、ふぁぁ、あっ！　はぁんっ、ぅぅぅ……まだなのに、\nんぁ……はぁっ……はぁぁ……いぁぁっ……！",
+      "voice": "40010102/45",
+      "layout": "",
+      "sourceFrameOrder": 95
+    },
+    {
+      "line": 306,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 96,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ゴリゴリって、んっ！　わたしの中っ、削られてるっ……\nはぁぁ！　あぁんっ、やぁ、気持ちいいっ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/46"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 307,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 308,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "ゴリゴリって、んっ！　わたしの中っ、削られてるっ……\nはぁぁ！　あぁんっ、やぁ、気持ちいいっ……！",
+      "voice": "40010102/46",
+      "layout": "",
+      "sourceFrameOrder": 96
+    },
+    {
+      "line": 309,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 97,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "肉襞の収縮がさらに速くなる。\nフィーの快感がそのまま伝わってくるようだった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/64",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/64",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 310,
+      "type": "bgvPlay",
+      "cue": "40010102/64"
+    },
+    {
+      "line": 311,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 312,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "肉襞の収縮がさらに速くなる。\nフィーの快感がそのまま伝わってくるようだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 97
+    },
+    {
+      "line": 313,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 98,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ、はぁっ！　ああっ、んっ……ぁぁっ、くぅっ……\n頭の上まで気持ちいいのが昇ってくる……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/47"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 314,
+      "type": "bgvStop"
+    },
+    {
+      "line": 315,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 316,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "はぁ、はぁっ！　ああっ、んっ……ぁぁっ、くぅっ……\n頭の上まで気持ちいいのが昇ってくる……！",
+      "voice": "40010102/47",
+      "layout": "",
+      "sourceFrameOrder": 98
+    },
+    {
+      "line": 317,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 99,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こちらも、腰の奥から何かが集まってくる感覚がしていた。\nもう長くは耐えられそうにない。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 318,
+      "type": "bgvPlay",
+      "cue": "40010102/65"
+    },
+    {
+      "line": 319,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 320,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "こちらも、腰の奥から何かが集まってくる感覚がしていた。\nもう長くは耐えられそうにない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 99
+    },
+    {
+      "line": 321,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 100,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "フィーにいつでもイっていいぞ、と促す。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 322,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 323,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "フィーにいつでもイっていいぞ、と促す。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 100
+    },
+    {
+      "line": 324,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 101,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁっ、ああっ……！　い、一緒に……！\nひぁっ、ああっ！　んぁっ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/48"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 325,
+      "type": "bgvStop"
+    },
+    {
+      "line": 326,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 327,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "はぁっ、ああっ……！　い、一緒に……！\nひぁっ、ああっ！　んぁっ……！",
+      "voice": "40010102/48",
+      "layout": "",
+      "sourceFrameOrder": 101
+    },
+    {
+      "line": 328,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 102,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "い、一緒に、イこっ……！\nあ、ああっ……！　あああっ、んっ、はぁっ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/49"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 329,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 330,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "い、一緒に、イこっ……！\nあ、ああっ……！　あああっ、んっ、はぁっ……！",
+      "voice": "40010102/49",
+      "layout": "",
+      "sourceFrameOrder": 102
+    },
+    {
+      "line": 331,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 103,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "フィーのお願いに、こちらも頷く。\nお互いもう我慢の限界が近かったのだ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 332,
+      "type": "bgvPlay",
+      "cue": "40010102/65"
+    },
+    {
+      "line": 333,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 334,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "フィーのお願いに、こちらも頷く。\nお互いもう我慢の限界が近かったのだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 103
+    },
+    {
+      "line": 335,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 104,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、あっ……！　ああっ……！　嬉しいっ、はぁぁっ……！\nひぁぁぁっ……！　んっ、はぁんっ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/50"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 336,
+      "type": "bgvStop"
+    },
+    {
+      "line": 337,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 338,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "あっ、あっ……！　ああっ……！　嬉しいっ、はぁぁっ……！\nひぁぁぁっ……！　んっ、はぁんっ……！",
+      "voice": "40010102/50",
+      "layout": "",
+      "sourceFrameOrder": 104
+    },
+    {
+      "line": 339,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 105,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ぅんっ、んんんんっ……！　やぁっ、はっ、はっ……！\nもう何も……ぅぅうっ……！　考えられないっ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/51"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 340,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 341,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "ぅんっ、んんんんっ……！　やぁっ、はっ、はっ……！\nもう何も……ぅぅうっ……！　考えられないっ……！",
+      "voice": "40010102/51",
+      "layout": "",
+      "sourceFrameOrder": 105
+    },
+    {
+      "line": 342,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 106,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ……！　あ、はぁっ……！　んんんっ！\nひぅ、すごいいい、あああああっ、ぁぁんっ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/52"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 343,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 344,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "あっ……！　あ、はぁっ……！　んんんっ！\nひぅ、すごいいい、あああああっ、ぁぁんっ……！",
+      "voice": "40010102/52",
+      "layout": "",
+      "sourceFrameOrder": 106
+    },
+    {
+      "line": 345,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 107,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んん……！　はぁ、やぁっ……くるっ、くるっ……！\nはぁぅっ、んぁっ……！　大きいのっ、がくるっ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/53"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 346,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 347,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "んん……！　はぁ、やぁっ……くるっ、くるっ……！\nはぁぅっ、んぁっ……！　大きいのっ、がくるっ……！",
+      "voice": "40010102/53",
+      "layout": "",
+      "sourceFrameOrder": 107
+    },
+    {
+      "line": 348,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 108,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あ、ああっ……はっ、ああっ……！　んんぅっ……！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/54"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 349,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 350,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "あ、ああっ……はっ、ああっ……！　んんぅっ……！",
+      "voice": "40010102/54",
+      "layout": "",
+      "sourceFrameOrder": 108
+    },
+    {
+      "line": 351,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 109,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "膣壁がきゅううううっ、と収縮してペニスが搾り取られる――"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 352,
+      "type": "bgvPlay",
+      "cue": "40010102/65"
+    },
+    {
+      "line": 353,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 354,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "膣壁がきゅううううっ、と収縮してペニスが搾り取られる――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 109
+    },
+    {
+      "line": 355,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 110,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その刺激が最後の一押しとなって、\n俺はフィーのナカに白濁液をぶちまけようと、腰を突き上げる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010102/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010102/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 356,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 357,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その刺激が最後の一押しとなって、\n俺はフィーのナカに白濁液をぶちまけようと、腰を突き上げる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 110
+    },
+    {
+      "line": 358,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 111,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、あ……あ、ああ、ああああぁぁ――――っ！！",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/55"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 359,
+      "type": "bgvStop"
+    },
+    {
+      "line": 360,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 361,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "あっ、あ……あ、ああ、ああああぁぁ――――っ！！",
+      "voice": "40010102/55",
+      "layout": "",
+      "sourceFrameOrder": 111
+    },
+    {
+      "line": 362,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 112,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "FadeType": 1,
+            "FadeWaitDurationBefore": 2500,
+            "FadeFlashCount": 3,
+            "FadeFlashDuration": 50,
+            "FadeInDuration": 1000,
+            "FadeWaitDuration": 1200,
+            "FadeOutDuration": -1,
+            "FadeTiming": 1
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "FadeType": 1,
+          "FadeWaitDurationBefore": 2500,
+          "FadeFlashCount": 3,
+          "FadeFlashDuration": 50,
+          "FadeInDuration": 1000,
+          "FadeWaitDuration": 1200,
+          "FadeOutDuration": -1,
+          "FadeTiming": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 363,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 113,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ……んっ、あ……はっ、はぁっ、はぁっ……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/56"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5,
+            "FadeType": 1,
+            "FadeOutDuration": 2000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5,
+          "FadeType": 1,
+          "FadeOutDuration": 2000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 364,
+      "type": "bgmStop"
+    },
+    {
+      "line": 365,
+      "type": "bgmPlay",
+      "cue": "10014"
+    },
+    {
+      "line": 366,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 367,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "はぁ……んっ、あ……はっ、はぁっ、はぁっ……",
+      "voice": "40010102/56",
+      "layout": "",
+      "sourceFrameOrder": 113
+    },
+    {
+      "line": 368,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 114,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ナカに……%usernameusernameuserna%の熱いの、\nたくさん注いでもらえた……たぷたぷしてる……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/57"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 369,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 370,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "ナカに……<user>の熱いの、\nたくさん注いでもらえた……たぷたぷしてる……",
+      "voice": "40010102/57",
+      "layout": "",
+      "sourceFrameOrder": 114
+    },
+    {
+      "line": 371,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 115,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "柔らかく微笑むフィーの表情とは対照的に、\nぐちゃぐちゃの結合部から、愛液と精液が入り混じって溢れ出てくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 372,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 373,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "柔らかく微笑むフィーの表情とは対照的に、\nぐちゃぐちゃの結合部から、愛液と精液が入り混じって溢れ出てくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 115
+    },
+    {
+      "line": 374,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 116,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ、はぁ……%usernameusernameuserna%も……\nちゃんと、気持ちよかった？",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/58"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 375,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 376,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "はぁ、はぁ……<user>も……\nちゃんと、気持ちよかった？",
+      "voice": "40010102/58",
+      "layout": "",
+      "sourceFrameOrder": 116
+    },
+    {
+      "line": 377,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 117,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "すごく気持ち良かったと伝えると、\nフィーは安堵するように息を吐く。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 378,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 379,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "すごく気持ち良かったと伝えると、\nフィーは安堵するように息を吐く。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 117
+    },
+    {
+      "line": 380,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 118,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そう……%usernameusernameuserna%のココ、\n鎮められて……よかった。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/59"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 381,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 382,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "そう……<user>のココ、\n鎮められて……よかった。",
+      "voice": "40010102/59",
+      "layout": "",
+      "sourceFrameOrder": 118
+    },
+    {
+      "line": 383,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 119,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それにわたしも……縛られて、背徳感があってゾクゾクした。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/60"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 384,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 385,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "それにわたしも……縛られて、背徳感があってゾクゾクした。",
+      "voice": "40010102/60",
+      "layout": "",
+      "sourceFrameOrder": 119
+    },
+    {
+      "line": 386,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 120,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "フィーは以前より、こういう系統のプレイに適性がありそうだったが、\nどうやら本格的に気に入ってくれたようだ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 387,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 388,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "フィーは以前より、こういう系統のプレイに適性がありそうだったが、\nどうやら本格的に気に入ってくれたようだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 120
+    },
+    {
+      "line": 389,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 121,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "わたしも、%usernameusernameuserna%みたいに……\nＳＭプレイのこと……好きになりそう……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/61"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 390,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 391,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "わたしも、<user>みたいに……\nＳＭプレイのこと……好きになりそう……",
+      "voice": "40010102/61",
+      "layout": "",
+      "sourceFrameOrder": 121
+    },
+    {
+      "line": 392,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 122,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや、別に俺はＳＭプレイが大好きなわけではない。\nそう言い返そうとした時――"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 393,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 394,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "いや、別に俺はＳＭプレイが大好きなわけではない。\nそう言い返そうとした時――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 122
+    },
+    {
+      "line": 395,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 123,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "興味深くて、気持ち良くて、本当に良かった。\n縄って、面白い……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/62"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 396,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 397,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "興味深くて、気持ち良くて、本当に良かった。\n縄って、面白い……",
+      "voice": "40010102/62",
+      "layout": "",
+      "sourceFrameOrder": 123
+    },
+    {
+      "line": 398,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 124,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それで……次は、縛る方も、演ってみたいかも。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "40010102/63"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 399,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 400,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "それで……次は、縛る方も、演ってみたいかも。",
+      "voice": "40010102/63",
+      "layout": "",
+      "sourceFrameOrder": 124
+    },
+    {
+      "line": 401,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 125,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "自分の口から、えっ……と間抜けな声が漏れる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 402,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 403,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "自分の口から、えっ……と間抜けな声が漏れる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 125
+    },
+    {
+      "line": 404,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 126,
+        "sceneId": 40011002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "興味津々と言わんばかりの純粋な瞳で見つめられて、\n俺は静かに戦慄するのだった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c113303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c113303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 405,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 406,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "興味津々と言わんばかりの純粋な瞳で見つめられて、\n俺は静かに戦慄するのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 126
+    },
+    {
+      "line": 407,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "runtime": "Muv-Luv Girls Garden native-frame interpreter with official Spine WebGL 4.2",
+    "availability": "playable",
+    "source": "用户采集的网页版原始档案",
+    "sourceFrameCount": 126,
+    "branchGraph": {
+      "occurrences": 0,
+      "branchMasterIds": [],
+      "uniqueBranchMasterIds": []
+    }
+  }
+}

@@ -3552,6 +3552,134 @@
     "preloaded": false
   },
   {
+    "id": "20200101",
+    "title": "新しい案内役",
+    "rootUrl": "./public/scene/20200101/",
+    "sceneUrl": "./public/scene/20200101/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20200201",
+    "title": "クリスカの憂鬱",
+    "rootUrl": "./public/scene/20200201/",
+    "sceneUrl": "./public/scene/20200201/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20200301",
+    "title": "イーニァＶＳナージャ",
+    "rootUrl": "./public/scene/20200301/",
+    "sceneUrl": "./public/scene/20200301/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20200401",
+    "title": "はじまりの場所へ",
+    "rootUrl": "./public/scene/20200401/",
+    "sceneUrl": "./public/scene/20200401/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20200501",
+    "title": "迷宮のクリスカ",
+    "rootUrl": "./public/scene/20200501/",
+    "sceneUrl": "./public/scene/20200501/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20200601",
+    "title": "激励の宴",
+    "rootUrl": "./public/scene/20200601/",
+    "sceneUrl": "./public/scene/20200601/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20200701",
+    "title": "中尉のアンニュイな１日",
+    "rootUrl": "./public/scene/20200701/",
+    "sceneUrl": "./public/scene/20200701/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20200801",
+    "title": "長き眠りからの目覚め",
+    "rootUrl": "./public/scene/20200801/",
+    "sceneUrl": "./public/scene/20200801/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20200901",
+    "title": "暴風女戦士",
+    "rootUrl": "./public/scene/20200901/",
+    "sceneUrl": "./public/scene/20200901/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20201001",
+    "title": "中佐の本音",
+    "rootUrl": "./public/scene/20201001/",
+    "sceneUrl": "./public/scene/20201001/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20201101",
+    "title": "帰還に賭けて",
+    "rootUrl": "./public/scene/20201101/",
+    "sceneUrl": "./public/scene/20201101/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20201201",
+    "title": "みんな、いるね",
+    "rootUrl": "./public/scene/20201201/",
+    "sceneUrl": "./public/scene/20201201/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20210101",
+    "title": "夢中になれるもの",
+    "rootUrl": "./public/scene/20210101/",
+    "sceneUrl": "./public/scene/20210101/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20210201",
+    "title": "運営委員の仕事",
+    "rootUrl": "./public/scene/20210201/",
+    "sceneUrl": "./public/scene/20210201/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20210301",
+    "title": "カオスメイデンの母",
+    "rootUrl": "./public/scene/20210301/",
+    "sceneUrl": "./public/scene/20210301/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20210401",
+    "title": "手のひらの上",
+    "rootUrl": "./public/scene/20210401/",
+    "sceneUrl": "./public/scene/20210401/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
     "id": "72000001",
     "title": "海の向こうの来訪者",
     "rootUrl": "./public/scene/72000001/",
@@ -4336,6 +4464,38 @@
     "preloaded": false
   },
   {
+    "id": "40009801",
+    "title": "このひと時を、３人で",
+    "rootUrl": "./public/scene/40009801/",
+    "sceneUrl": "./public/scene/40009801/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40009901",
+    "title": "鈍感男への意趣返し",
+    "rootUrl": "./public/scene/40009901/",
+    "sceneUrl": "./public/scene/40009901/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40010001",
+    "title": "静かな夜に、グラスを交わす",
+    "rootUrl": "./public/scene/40010001/",
+    "sceneUrl": "./public/scene/40010001/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40011001",
+    "title": "わたしのしたいこと",
+    "rootUrl": "./public/scene/40011001/",
+    "sceneUrl": "./public/scene/40011001/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
     "id": "50000301",
     "title": "集合写真の思い出",
     "rootUrl": "./public/scene/50000301/",
@@ -4732,6 +4892,14 @@
     "title": "取り返した学園生活",
     "rootUrl": "./public/scene/50005201/",
     "sceneUrl": "./public/scene/50005201/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005501",
+    "title": "私らしく",
+    "rootUrl": "./public/scene/50005501/",
+    "sceneUrl": "./public/scene/50005501/scene.json",
     "storyType": "memory",
     "preloaded": false
   },
@@ -7840,6 +8008,134 @@
     "preloaded": false
   },
   {
+    "id": "61073001",
+    "title": "堕落させる食べ物",
+    "rootUrl": "./public/scene/61073001/",
+    "sceneUrl": "./public/scene/61073001/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61073002",
+    "title": "依頼",
+    "rootUrl": "./public/scene/61073002/",
+    "sceneUrl": "./public/scene/61073002/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61073003",
+    "title": "いっしょにトレーニング",
+    "rootUrl": "./public/scene/61073003/",
+    "sceneUrl": "./public/scene/61073003/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61073004",
+    "title": "楽しそうなふたり？",
+    "rootUrl": "./public/scene/61073004/",
+    "sceneUrl": "./public/scene/61073004/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61074001",
+    "title": "得意料理は？",
+    "rootUrl": "./public/scene/61074001/",
+    "sceneUrl": "./public/scene/61074001/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61074002",
+    "title": "暇つぶしのために",
+    "rootUrl": "./public/scene/61074002/",
+    "sceneUrl": "./public/scene/61074002/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61074003",
+    "title": "カンフー",
+    "rootUrl": "./public/scene/61074003/",
+    "sceneUrl": "./public/scene/61074003/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61074004",
+    "title": "デートの行き先",
+    "rootUrl": "./public/scene/61074004/",
+    "sceneUrl": "./public/scene/61074004/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61075001",
+    "title": "ラトロワの差し入れ",
+    "rootUrl": "./public/scene/61075001/",
+    "sceneUrl": "./public/scene/61075001/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61075002",
+    "title": "大人には色々ある",
+    "rootUrl": "./public/scene/61075002/",
+    "sceneUrl": "./public/scene/61075002/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61075003",
+    "title": "中佐のトレーニング",
+    "rootUrl": "./public/scene/61075003/",
+    "sceneUrl": "./public/scene/61075003/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61075004",
+    "title": "平和な世界で",
+    "rootUrl": "./public/scene/61075004/",
+    "sceneUrl": "./public/scene/61075004/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61076001",
+    "title": "空いた時間の使い方",
+    "rootUrl": "./public/scene/61076001/",
+    "sceneUrl": "./public/scene/61076001/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61076002",
+    "title": "カオスメイデンの評判",
+    "rootUrl": "./public/scene/61076002/",
+    "sceneUrl": "./public/scene/61076002/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61076003",
+    "title": "お茶を点てよう",
+    "rootUrl": "./public/scene/61076003/",
+    "sceneUrl": "./public/scene/61076003/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61076004",
+    "title": "フィーのやる気",
+    "rootUrl": "./public/scene/61076004/",
+    "sceneUrl": "./public/scene/61076004/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
     "id": "30010101",
     "title": "深淵への潜航",
     "rootUrl": "./public/scene/30010101/",
@@ -8816,6 +9112,38 @@
     "preloaded": false
   },
   {
+    "id": "40009802",
+    "title": "このひと時を、３人で",
+    "rootUrl": "./public/scene/40009802/",
+    "sceneUrl": "./public/scene/40009802/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40009902",
+    "title": "鈍感男への意趣返し",
+    "rootUrl": "./public/scene/40009902/",
+    "sceneUrl": "./public/scene/40009902/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40010002",
+    "title": "静かな夜に、グラスを交わす",
+    "rootUrl": "./public/scene/40010002/",
+    "sceneUrl": "./public/scene/40010002/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40011002",
+    "title": "わたしのしたいこと",
+    "rootUrl": "./public/scene/40011002/",
+    "sceneUrl": "./public/scene/40011002/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
     "id": "50000302",
     "title": "集合写真の思い出",
     "rootUrl": "./public/scene/50000302/",
@@ -9213,6 +9541,270 @@
     "rootUrl": "./public/scene/50005202/",
     "sceneUrl": "./public/scene/50005202/scene.json",
     "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005502",
+    "title": "私らしく",
+    "rootUrl": "./public/scene/50005502/",
+    "sceneUrl": "./public/scene/50005502/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "20210501",
+    "title": "球技大会開幕！",
+    "rootUrl": "./public/scene/20210501/",
+    "sceneUrl": "./public/scene/20210501/scene.json",
+    "storyType": "other",
+    "preloaded": false
+  },
+  {
+    "id": "20210601",
+    "title": "アンチの裏工作",
+    "rootUrl": "./public/scene/20210601/",
+    "sceneUrl": "./public/scene/20210601/scene.json",
+    "storyType": "other",
+    "preloaded": false
+  },
+  {
+    "id": "20210701",
+    "title": "それぞれの共闘",
+    "rootUrl": "./public/scene/20210701/",
+    "sceneUrl": "./public/scene/20210701/scene.json",
+    "storyType": "other",
+    "preloaded": false
+  },
+  {
+    "id": "20210801",
+    "title": "楽しんだもん勝ち",
+    "rootUrl": "./public/scene/20210801/",
+    "sceneUrl": "./public/scene/20210801/scene.json",
+    "storyType": "other",
+    "preloaded": false
+  },
+  {
+    "id": "20220101",
+    "title": "視察任務",
+    "rootUrl": "./public/archive_playback/20220101/",
+    "sceneUrl": "./public/archive_playback/20220101/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20220201",
+    "title": "レドフカの洗礼？",
+    "rootUrl": "./public/archive_playback/20220201/",
+    "sceneUrl": "./public/archive_playback/20220201/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20220301",
+    "title": "蒸気の中に秘めた想い",
+    "rootUrl": "./public/archive_playback/20220301/",
+    "sceneUrl": "./public/archive_playback/20220301/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20220401",
+    "title": "復興計画、疾走！",
+    "rootUrl": "./public/archive_playback/20220401/",
+    "sceneUrl": "./public/archive_playback/20220401/scene.json",
+    "storyType": "event",
+    "preloaded": false
+  },
+  {
+    "id": "20220501",
+    "title": "ご褒美は人間椅子",
+    "rootUrl": "./public/archive_playback/20220501/",
+    "sceneUrl": "./public/archive_playback/20220501/scene.json",
+    "storyType": "other",
+    "preloaded": false
+  },
+  {
+    "id": "20220601",
+    "title": "温泉スクランブル！",
+    "rootUrl": "./public/archive_playback/20220601/",
+    "sceneUrl": "./public/archive_playback/20220601/scene.json",
+    "storyType": "other",
+    "preloaded": false
+  },
+  {
+    "id": "20220701",
+    "title": "山中に響くは",
+    "rootUrl": "./public/archive_playback/20220701/",
+    "sceneUrl": "./public/archive_playback/20220701/scene.json",
+    "storyType": "other",
+    "preloaded": false
+  },
+  {
+    "id": "20220801",
+    "title": "ナージャのための盾",
+    "rootUrl": "./public/archive_playback/20220801/",
+    "sceneUrl": "./public/archive_playback/20220801/scene.json",
+    "storyType": "other",
+    "preloaded": false
+  },
+  {
+    "id": "40012001",
+    "title": "ふたりきりになるコスト",
+    "rootUrl": "./public/archive_playback/40012001/",
+    "sceneUrl": "./public/archive_playback/40012001/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40012002",
+    "title": "ふたりきりになるコスト",
+    "rootUrl": "./public/archive_playback/40012002/",
+    "sceneUrl": "./public/archive_playback/40012002/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40013001",
+    "title": "いつもより綺麗ですね",
+    "rootUrl": "./public/archive_playback/40013001/",
+    "sceneUrl": "./public/archive_playback/40013001/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40013002",
+    "title": "いつもより綺麗ですね",
+    "rootUrl": "./public/archive_playback/40013002/",
+    "sceneUrl": "./public/archive_playback/40013002/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "50005401",
+    "title": "ふしぎないろ",
+    "rootUrl": "./public/archive_playback/50005401/",
+    "sceneUrl": "./public/archive_playback/50005401/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005402",
+    "title": "ふしぎないろ",
+    "rootUrl": "./public/archive_playback/50005402/",
+    "sceneUrl": "./public/archive_playback/50005402/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005601",
+    "title": "マジカル・ラブパワー！",
+    "rootUrl": "./public/archive_playback/50005601/",
+    "sceneUrl": "./public/archive_playback/50005601/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005602",
+    "title": "マジカル・ラブパワー！",
+    "rootUrl": "./public/archive_playback/50005602/",
+    "sceneUrl": "./public/archive_playback/50005602/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005701",
+    "title": "紡いだ絆のカタチ",
+    "rootUrl": "./public/archive_playback/50005701/",
+    "sceneUrl": "./public/archive_playback/50005701/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005702",
+    "title": "紡いだ絆のカタチ",
+    "rootUrl": "./public/archive_playback/50005702/",
+    "sceneUrl": "./public/archive_playback/50005702/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005801",
+    "title": "ナージャの椅子",
+    "rootUrl": "./public/archive_playback/50005801/",
+    "sceneUrl": "./public/archive_playback/50005801/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005802",
+    "title": "ナージャの椅子",
+    "rootUrl": "./public/archive_playback/50005802/",
+    "sceneUrl": "./public/archive_playback/50005802/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "61077001",
+    "title": "エヴィに聞きたいこと",
+    "rootUrl": "./public/archive_playback/61077001/",
+    "sceneUrl": "./public/archive_playback/61077001/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61077002",
+    "title": "体操服ＩＮカフェ",
+    "rootUrl": "./public/archive_playback/61077002/",
+    "sceneUrl": "./public/archive_playback/61077002/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61077003",
+    "title": "新たな敵のシミュレーション",
+    "rootUrl": "./public/archive_playback/61077003/",
+    "sceneUrl": "./public/archive_playback/61077003/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61077004",
+    "title": "グラウンドのライン引き",
+    "rootUrl": "./public/archive_playback/61077004/",
+    "sceneUrl": "./public/archive_playback/61077004/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61078001",
+    "title": "浴衣姿の理由",
+    "rootUrl": "./public/archive_playback/61078001/",
+    "sceneUrl": "./public/archive_playback/61078001/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61078002",
+    "title": "街中でのイベント",
+    "rootUrl": "./public/archive_playback/61078002/",
+    "sceneUrl": "./public/archive_playback/61078002/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61078003",
+    "title": "待ち合わせの空き時間",
+    "rootUrl": "./public/archive_playback/61078003/",
+    "sceneUrl": "./public/archive_playback/61078003/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61078004",
+    "title": "校舎でキャンプファイアー",
+    "rootUrl": "./public/archive_playback/61078004/",
+    "sceneUrl": "./public/archive_playback/61078004/scene.json",
+    "storyType": "spot",
     "preloaded": false
   }
 ]

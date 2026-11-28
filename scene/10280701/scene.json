@@ -41,6 +41,8 @@
           "10280701/6": "../../assets/muvluv/audio/voice/a0ec59489a9264245a6fd8853feaf06e.ogg",
           "10280701/7": "../../assets/muvluv/audio/voice/910545a6310029443b06dbdce57c98fc.ogg",
           "c119301/Happiness_2": "../../assets/muvluv/audio/voice/0ff0b467489321a4ba3915867d188553.ogg",
+          "c117301/Pleasure_2": "../../assets/muvluv/audio/voice/159c55c2d5e60884493058c68ceb3a25.ogg",
+          "c117301/Confused_3": "../../assets/muvluv/audio/voice/537a014ae2d127745b45d41de354d865.ogg",
           "10280701/8": "../../assets/muvluv/audio/voice/2d54b36f370fd434fb84fe07bc0612a2.ogg",
           "10280701/9": "../../assets/muvluv/audio/voice/287a303298da38a418afd3b5404c6f25.ogg",
           "10280701/10": "../../assets/muvluv/audio/voice/207b6df577e7cb0438c45ab644c6d9f5.ogg",
@@ -71,6 +73,7 @@
           "10280701/32": "../../assets/muvluv/audio/voice/b3dc93a487729b047bf74cc3d11b0000.ogg",
           "10280701/33": "../../assets/muvluv/audio/voice/e7ba91b549f30864f90b809052acbb5d.ogg",
           "10280701/34": "../../assets/muvluv/audio/voice/0bf925447e274b3449183fc62ecc60fd.ogg",
+          "c117301/Surprised_3": "../../assets/muvluv/audio/voice/4df662e8aa83199488d50035d9170a2b.ogg",
           "10280701/35": "../../assets/muvluv/audio/voice/7c2a2963457ab3049a1ca550a9d842fc.ogg",
           "10280701/2_1": "../../assets/muvluv/audio/voice/c3b9d5fe475d3ca4582a6ddc482f5936.ogg",
           "c119301/Surprised_3": "../../assets/muvluv/audio/voice/2450c51d6360e6c4ea39d356e576331d.ogg",
@@ -2434,11 +2437,11 @@
     },
     {
       "line": 86,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "それに……ファルファッラ――師匠がいてくれたから、\n上手くいったんだよ。",
-      "voice": "",
+      "voice": "c117301/Pleasure_2",
       "layout": "",
       "sourceFrameOrder": 26
     },
@@ -2576,11 +2579,11 @@
     },
     {
       "line": 93,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "ダ、ダメかな……やっぱり、\nまだまだ学びたいことがあるかなぁ……なんて。",
-      "voice": "",
+      "voice": "c117301/Confused_3",
       "layout": "",
       "sourceFrameOrder": 28
     },
@@ -6966,11 +6969,11 @@
     },
     {
       "line": 305,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "……！",
-      "voice": "",
+      "voice": "c117301/Surprised_3",
       "layout": "",
       "sourceFrameOrder": 90
     },

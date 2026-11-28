@@ -36,6 +36,7 @@
           "c117301/Smile": "../../assets/muvluv/audio/voice/02c1fea0f7d90914e9fe6b297694c1be.ogg",
           "c117301/Panic": "../../assets/muvluv/audio/voice/d3743e3e10e55914eb11281abb039ac9.ogg",
           "c120301/Happiness_2": "../../assets/muvluv/audio/voice/22bd86c5caefe1446b6af252a01b5150.ogg",
+          "c117301/Confused_2": "../../assets/muvluv/audio/voice/6b520946bd430dc4ebb3cb457e676fbf.ogg",
           "c116301/Confused": "../../assets/muvluv/audio/voice/d41f29001df8b37429e9742330aaecdc.ogg",
           "50004501/16": "../../assets/muvluv/audio/voice/164f00542f19bd54e8b0a00df66285be.ogg",
           "c116301/Smile": "../../assets/muvluv/audio/voice/42dad8a84d3f8c44092b39c4856f039c.ogg",
@@ -57,6 +58,7 @@
           "c119301/CallOut": "../../assets/muvluv/audio/voice/456cc168eb148bc4f8f0f552149f9280.ogg",
           "c120301/Agreement": "../../assets/muvluv/audio/voice/74e7b575834cd464e8a26cd2075ba2f2.ogg",
           "c119301/Confused": "../../assets/muvluv/audio/voice/48b911cc9d96e7e48a87530cb1c1df4b.ogg",
+          "c117301/Surprised_2": "../../assets/muvluv/audio/voice/16b46638b354d9f479fc9af4c38fd29a.ogg",
           "c120301/Confused_2": "../../assets/muvluv/audio/voice/4d212a1d3a8e68f44967ae782b66b900.ogg",
           "c116301/Hesitation": "../../assets/muvluv/audio/voice/24036c0c868ce0548a7efb1a6aaa6c1d.ogg",
           "c118301/Surprised": "../../assets/muvluv/audio/voice/3ee5e3ed722ed7040b8ec910cf9397d1.ogg",
@@ -1570,11 +1572,11 @@
     },
     {
       "line": 81,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "……はぁ、えっと、まずは最初に絵本を読んであげるね？\nそれが終わったら外遊びでいいかな？",
-      "voice": "",
+      "voice": "c117301/Confused_2",
       "layout": "",
       "sourceFrameOrder": 26
     },
@@ -7386,11 +7388,11 @@
     },
     {
       "line": 388,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "ただいま……じゃなくて！\nなんか、商店街に黒服の集団が向かってきてるんだけど！",
-      "voice": "",
+      "voice": "c117301/Surprised_2",
       "layout": "",
       "sourceFrameOrder": 112
     },

@@ -1,0 +1,6687 @@
+{
+  "id": "50005802",
+  "title": "ナージャの椅子",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "50005802",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-30355.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-30355.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-30355.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-30355.png",
+      "backgrounds": {
+        "30355": "../../assets/muvluv/backgrounds/background-30355.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10009": "../../assets/muvluv/audio/bgm/10009.ogg",
+          "10022": "../../assets/muvluv/audio/bgm/10022.ogg",
+          "10014": "../../assets/muvluv/audio/bgm/10014.ogg"
+        },
+        "voice": {
+          "50005802/1": "../../assets/muvluv/audio/voice/ddbb9445ab8790044aa59ff59af1bf76.ogg",
+          "50005802/2": "../../assets/muvluv/audio/voice/ff802f527e83ddc4a80944758da900c0.ogg",
+          "50005802/3": "../../assets/muvluv/audio/voice/6ef5f56bee0b1e84a83ab6083b3a0d53.ogg",
+          "50005802/4": "../../assets/muvluv/audio/voice/1b11183456794c94a9e3f08436f8fc2f.ogg",
+          "50005802/5": "../../assets/muvluv/audio/voice/5886a45c9a3e3e147a7ce9a948aff4cb.ogg",
+          "50005802/6": "../../assets/muvluv/audio/voice/85ac46afeca70164c9af56342959a14a.ogg",
+          "50005802/7": "../../assets/muvluv/audio/voice/c96bb4ff14118e94192dbf19dc81bfaa.ogg",
+          "50005802/8": "../../assets/muvluv/audio/voice/313fa9afc842e6e448ead19ad9ec121c.ogg",
+          "50005802/9": "../../assets/muvluv/audio/voice/0af31e8500bc0174bbe8f1a33e45304b.ogg",
+          "50005802/10": "../../assets/muvluv/audio/voice/3b32cf8c275942449903245e8acc63f1.ogg",
+          "50005802/11": "../../assets/muvluv/audio/voice/c52efdd2197123344ab8749aadb05251.ogg",
+          "50005802/12": "../../assets/muvluv/audio/voice/6fa97d18eafa4734e830b025416bfe0c.ogg",
+          "50005802/13": "../../assets/muvluv/audio/voice/9364c15b6f688714086648940972de35.ogg",
+          "50005802/14": "../../assets/muvluv/audio/voice/4c4040be1224d4148aebe9774640c7be.ogg",
+          "50005802/15": "../../assets/muvluv/audio/voice/6d35a6a6733c15542a07ab4609fd8b33.ogg",
+          "50005802/16": "../../assets/muvluv/audio/voice/6a48f066e06f54746afb6136ca35f0a4.ogg",
+          "50005802/17": "../../assets/muvluv/audio/voice/e344742597ed91c4ca38813b0d221607.ogg",
+          "50005802/18": "../../assets/muvluv/audio/voice/96eab4ab6d5d1884b9933ed0bd197afc.ogg",
+          "50005802/19": "../../assets/muvluv/audio/voice/5c426b26d0c46564d9cdc43930a947dd.ogg",
+          "50005802/20": "../../assets/muvluv/audio/voice/d2bc233c2100e8542a72365c26b82654.ogg",
+          "50005802/21": "../../assets/muvluv/audio/voice/490aab6188b1c304d8b82666f102bc71.ogg",
+          "50005802/22": "../../assets/muvluv/audio/voice/472136cc20f8b2e42aedded2d745cccc.ogg",
+          "50005802/23": "../../assets/muvluv/audio/voice/77ba7ffdf91fc514fb8d892eb6eec6dd.ogg",
+          "50005802/24": "../../assets/muvluv/audio/voice/4db24c067625a5a49ab80f8977111c62.ogg",
+          "50005802/25": "../../assets/muvluv/audio/voice/717c67a205c2d4649b5fc1743d480d0d.ogg",
+          "50005802/26": "../../assets/muvluv/audio/voice/e828739a04b62d94cbcba1f490c66029.ogg",
+          "50005802/27": "../../assets/muvluv/audio/voice/1af929568dc597a4b9947ddbee69e5a0.ogg",
+          "50005802/28": "../../assets/muvluv/audio/voice/d53548637387a1e4ea074fe5f8ff3e3c.ogg",
+          "50005802/29": "../../assets/muvluv/audio/voice/5d58886c465ec2a4ba67a5782ff8a21c.ogg",
+          "50005802/30": "../../assets/muvluv/audio/voice/89f1b18cb9c8d1748a77972e9261faa1.ogg",
+          "50005802/31": "../../assets/muvluv/audio/voice/6537cf4b8a0ddfc4f907a6001b928849.ogg",
+          "50005802/32": "../../assets/muvluv/audio/voice/fc5e07dff8a68734db701078ea70439c.ogg",
+          "50005802/33": "../../assets/muvluv/audio/voice/24de97c4f2b508f4294435e8b0d3738d.ogg",
+          "50005802/34": "../../assets/muvluv/audio/voice/5d12b07bc233a5b488a73a88f13d316a.ogg",
+          "50005802/35": "../../assets/muvluv/audio/voice/eeff59ca73d10e34f9a037fe38fecc93.ogg",
+          "50005802/36": "../../assets/muvluv/audio/voice/5be6fda01c362e94e82c93005af6ade0.ogg",
+          "50005802/37": "../../assets/muvluv/audio/voice/daedc4893345d534ca8787024097ec9f.ogg",
+          "50005802/38": "../../assets/muvluv/audio/voice/7f5b2e304ee0dbc45949031daa861766.ogg",
+          "50005802/39": "../../assets/muvluv/audio/voice/e39a71f860f1053419805693647d828f.ogg",
+          "50005802/40": "../../assets/muvluv/audio/voice/ffcec97289edc204d93ac2dea6361e98.ogg",
+          "50005802/41": "../../assets/muvluv/audio/voice/5e9d6ae00e1cc614aac7cc76f8352986.ogg",
+          "50005802/42": "../../assets/muvluv/audio/voice/ab8e9aecbac8e144d9abf20416d6518a.ogg",
+          "50005802/43": "../../assets/muvluv/audio/voice/9fcd78e216331e843b63fb4a11fe9384.ogg",
+          "50005802/44": "../../assets/muvluv/audio/voice/c7cd5ce7ac1404042875dd35e8ad60ed.ogg",
+          "50005802/45": "../../assets/muvluv/audio/voice/bff119a1eb02b3546b27d503b96cdbf2.ogg",
+          "50005802/46": "../../assets/muvluv/audio/voice/3f293d97ce593974ebe6527aa6933491.ogg",
+          "50005802/47": "../../assets/muvluv/audio/voice/93d64db22ba502b4486a749a06701055.ogg",
+          "50005802/48": "../../assets/muvluv/audio/voice/e0dc76a35ebe1124fac0cfbfcf850d34.ogg",
+          "50005802/49": "../../assets/muvluv/audio/voice/ab8c41593631132429683499b3f918be.ogg",
+          "50005802/50": "../../assets/muvluv/audio/voice/792bf223a75d8c547bb58568b131c66e.ogg",
+          "50005802/51": "../../assets/muvluv/audio/voice/921583783c34a09448babbab22e60dd6.ogg",
+          "50005802/52": "../../assets/muvluv/audio/voice/fb9c1ce034f1c8143856ab0f317e5f8c.ogg",
+          "50005802/53": "../../assets/muvluv/audio/voice/93110d52114f58548b650646f9f468a2.ogg",
+          "50005802/54": "../../assets/muvluv/audio/voice/f908395a6cceb754aa936e0003aa12ba.ogg",
+          "50005802/55": "../../assets/muvluv/audio/voice/7ea09421d067563459c77cdaaaecab6a.ogg",
+          "50005802/56": "../../assets/muvluv/audio/voice/e12909b35017f6a488db18c8e459365b.ogg"
+        },
+        "bgvoice": {},
+        "se": {
+          "spark": "../../assets/muvluv/audio/se/spark.ogg",
+          "panic": "../../assets/muvluv/audio/se/panic.ogg",
+          "surprise": "../../assets/muvluv/audio/se/surprise.ogg",
+          "sad": "../../assets/muvluv/audio/se/sad.ogg",
+          "depression": "../../assets/muvluv/audio/se/depression.ogg",
+          "love": "../../assets/muvluv/audio/se/love.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "144001c": {
+          "key": "144001c",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/144001c/144001c.json",
+          "atlas": "../../assets/muvluv/spine/144001c/144001c.atlas",
+          "textureBase": "../../assets/muvluv/spine/144001c/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "s200033": {
+          "key": "s200033",
+          "kind": "adultSpine",
+          "skeleton": "../../assets/muvluv/spine/s200033/s200033.json",
+          "atlas": "../../assets/muvluv/spine/s200033/s200033.atlas",
+          "textureBase": "../../assets/muvluv/spine/s200033/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {
+        "s200033": "s200033"
+      }
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10009"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "１日の作業を終えて、コテージの寝室で\n眠りにつき、しばらく経ったころ――"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "１日の作業を終えて、コテージの寝室で\n眠りにつき、しばらく経ったころ――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ううぅ……ふぁぁ……まだ朝じゃないな……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 8,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ううぅ……ふぁぁ……まだ朝じゃないな……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 9,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "何が原因なのか、不意に目が覚めた。\n窓を確認してみると、まだ日は昇ってない。"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 10,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 11,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "何が原因なのか、不意に目が覚めた。\n窓を確認してみると、まだ日は昇ってない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 12,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（なんでこんな時間に……ん？　なんだ？\n布団の中に、何か温かいものがあるような……）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 13,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 14,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（なんでこんな時間に……ん？　なんだ？\n布団の中に、何か温かいものがあるような……）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 15,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "寝るときにはなかった何かが、布団に入ってきている。\n手がまさぐると、小さくも柔らかで、温かい感触がした。"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 16,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 17,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "寝るときにはなかった何かが、布団に入ってきている。\n手がまさぐると、小さくも柔らかで、温かい感触がした。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 18,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（なんだ……？　湯たんぽ……？\nいや、そんなものなかったはず……）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 19,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 20,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（なんだ……？　湯たんぽ……？\nいや、そんなものなかったはず……）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 21,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "気になって、眠い目をこすって布団の中を確認してみる。"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 22,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 23,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "気になって、眠い目をこすって布団の中を確認してみる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 24,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、お父様……お目覚めですか……？",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/1"
+            ],
+            "Speakers": [
+              1
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009",
+            "FadeType": 2,
+            "FadeInDuration": 250,
+            "FadeWaitDuration": 50,
+            "FadeOutDuration": 700,
+            "FadeTiming": 0,
+            "SoundEffect": "spark"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 11,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009",
+          "FadeType": 2,
+          "FadeInDuration": 250,
+          "FadeWaitDuration": 50,
+          "FadeOutDuration": 700,
+          "FadeTiming": 0,
+          "SoundEffect": "spark"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 11,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 25,
+      "type": "soundEffect",
+      "cue": "spark",
+      "tag": "frame-9"
+    },
+    {
+      "line": 26,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 27,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "あっ、お父様……お目覚めですか……？",
+      "voice": "50005802/1",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 28,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "は……？　ナージャ！？\nお前、なんで俺のベッドの中に……！？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 29,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 30,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "は……？　ナージャ！？\nお前、なんで俺のベッドの中に……！？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10
+    },
+    {
+      "line": 31,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ええと……すみません……同室の皆が寝静まるのを待って……\nこっそり抜け出して来たんです……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 32,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 33,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "ええと……すみません……同室の皆が寝静まるのを待って……\nこっそり抜け出して来たんです……",
+      "voice": "50005802/2",
+      "layout": "",
+      "sourceFrameOrder": 11
+    },
+    {
+      "line": 34,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……俺は理由を聞いたはずなんだが……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 35,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 36,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……俺は理由を聞いたはずなんだが……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 12
+    },
+    {
+      "line": 37,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それは、その……お部屋が寒かったので……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/3"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009",
+            "SoundEffect": "panic"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 6
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009",
+          "SoundEffect": "panic"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 38,
+      "type": "soundEffect",
+      "cue": "panic",
+      "tag": "frame-13"
+    },
+    {
+      "line": 39,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 40,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "それは、その……お部屋が寒かったので……",
+      "voice": "50005802/3",
+      "layout": "",
+      "sourceFrameOrder": 13
+    },
+    {
+      "line": 41,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もしかしたらお父様も、\n寒い思いをしているんじゃないかなって……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/4"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 42,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 43,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "もしかしたらお父様も、\n寒い思いをしているんじゃないかなって……",
+      "voice": "50005802/4",
+      "layout": "",
+      "sourceFrameOrder": 14
+    },
+    {
+      "line": 44,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "確かに寒くはあったが……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 45,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 46,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "確かに寒くはあったが……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 15
+    },
+    {
+      "line": 47,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "………………",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/5"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 48,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 49,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "………………",
+      "voice": "50005802/5",
+      "layout": "",
+      "sourceFrameOrder": 16
+    },
+    {
+      "line": 50,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふとナージャの頬が真っ赤に染まる。\nその視線を追って、自分の下腹部に目をやると……"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 51,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 52,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ふとナージャの頬が真っ赤に染まる。\nその視線を追って、自分の下腹部に目をやると……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 17
+    },
+    {
+      "line": 53,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お父様の……おっきくなっています……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/6"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 54,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 55,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "お父様の……おっきくなっています……",
+      "voice": "50005802/6",
+      "layout": "",
+      "sourceFrameOrder": 18
+    },
+    {
+      "line": 56,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "い、いや違うんだ。これは……ただの生理現象であって、\n寝起きって自然とこうなるっていうだけで……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 57,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 58,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "い、いや違うんだ。これは……ただの生理現象であって、\n寝起きって自然とこうなるっていうだけで……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19
+    },
+    {
+      "line": 59,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………それでは、お借りしますね？",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/7"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 60,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-20"
+    },
+    {
+      "line": 61,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 62,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "…………それでは、お借りしますね？",
+      "voice": "50005802/7",
+      "layout": "",
+      "sourceFrameOrder": 20
+    },
+    {
+      "line": 63,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "え？　借りるって……あ、あっ！？\n前言ってた『身体を借りる』って、まさか……！？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 64,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 65,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "え？　借りるって……あ、あっ！？\n前言ってた『身体を借りる』って、まさか……！？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 21
+    },
+    {
+      "line": 66,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "制止する暇もないまま、\nナージャの指先が硬く反り立つ俺の息子へと伸ばされて。"
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 67,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 68,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "制止する暇もないまま、\nナージャの指先が硬く反り立つ俺の息子へと伸ばされて。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 22
+    },
+    {
+      "line": 69,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……あむっ！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/8"
+            ],
+            "Speakers": [
+              0
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "ColorType": 1,
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeType": 2,
+            "FadeInDuration": 750,
+            "FadeWaitDuration": 150,
+            "FadeOutDuration": 1500,
+            "FadeTiming": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "ColorType": 1,
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeType": 2,
+          "FadeInDuration": 750,
+          "FadeWaitDuration": 150,
+          "FadeOutDuration": 1500,
+          "FadeTiming": 0
+        },
+        "characters": [],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 70,
+      "type": "bgmStop"
+    },
+    {
+      "line": 71,
+      "type": "bgmPlay",
+      "cue": "10022"
+    },
+    {
+      "line": 72,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 73,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "……あむっ！",
+      "voice": "50005802/8",
+      "layout": "",
+      "sourceFrameOrder": 23
+    },
+    {
+      "line": 74,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ナージャはベッドに潜り込んだ姿勢のまま、\nいきり立つ肉棒を口にくわえ込んだ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 75,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 76,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ナージャはベッドに潜り込んだ姿勢のまま、\nいきり立つ肉棒を口にくわえ込んだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 24
+    },
+    {
+      "line": 77,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あまりの事態に一気に目が冴え、\n驚愕と混乱に身体が硬直する。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 78,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 79,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "あまりの事態に一気に目が冴え、\n驚愕と混乱に身体が硬直する。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25
+    },
+    {
+      "line": 80,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んんんっ……はむむぅ……おとうしゃまの……\nおっきくて……おくちに……はいりゃない……れす……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/9"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 81,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 82,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んんんっ……はむむぅ……おとうしゃまの……\nおっきくて……おくちに……はいりゃない……れす……",
+      "voice": "50005802/9",
+      "layout": "",
+      "sourceFrameOrder": 26
+    },
+    {
+      "line": 83,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んむぅ……れ、れも……んぶっ、ふ、ふぅ……！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/10"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 84,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 85,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んむぅ……れ、れも……んぶっ、ふ、ふぅ……！",
+      "voice": "50005802/10",
+      "layout": "",
+      "sourceFrameOrder": 27
+    },
+    {
+      "line": 86,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "喉をこくりと小さく鳴らし、ナージャは苦しそうにしながらも、\n必死にこちらのモノを喉奥へと飲み込んでいく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 87,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 88,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "喉をこくりと小さく鳴らし、ナージャは苦しそうにしながらも、\n必死にこちらのモノを喉奥へと飲み込んでいく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 28
+    },
+    {
+      "line": 89,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ちゅる、ちゅぷ……はぁ……おとうしゃまの、なので……\nちゅ……ん、むぅ……がんばりまふ……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/11"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeOutDuration": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeOutDuration": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 90,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 91,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "ちゅる、ちゅぷ……はぁ……おとうしゃまの、なので……\nちゅ……ん、むぅ……がんばりまふ……",
+      "voice": "50005802/11",
+      "layout": "",
+      "sourceFrameOrder": 29
+    },
+    {
+      "line": 92,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……ちゅぱ、ちゅる……んちゅ……れぷっ……はぁ……\n先っぽ……ちゅ、んむぅ……こうやって……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/12"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "WaitAnimation": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "WaitAnimation": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 93,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 94,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "ん……ちゅぱ、ちゅる……んちゅ……れぷっ……はぁ……\n先っぽ……ちゅ、んむぅ……こうやって……",
+      "voice": "50005802/12",
+      "layout": "",
+      "sourceFrameOrder": 30
+    },
+    {
+      "line": 95,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ちゅぱっ……ちゅっ……れる、んむ……歯を当てないようにして……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/13"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 96,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 97,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "ちゅぱっ……ちゅっ……れる、んむ……歯を当てないようにして……",
+      "voice": "50005802/13",
+      "layout": "",
+      "sourceFrameOrder": 31
+    },
+    {
+      "line": 98,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ちゅる、れろ……んむ、はっ……ちゅぱ……んっ！\nお口の中でピクッと、んっ、はぁ……跳ねました……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/14"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 99,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 100,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "ちゅる、れろ……んむ、はっ……ちゅぱ……んっ！\nお口の中でピクッと、んっ、はぁ……跳ねました……",
+      "voice": "50005802/14",
+      "layout": "",
+      "sourceFrameOrder": 32
+    },
+    {
+      "line": 101,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……んぷっ、んむっ……不思議な感じれふ……んちゅ……ふぅ……\nんん……ふ……うぶぶ……ふ……ちゅ……ちゅぶぅ……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/15"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 102,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 103,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "……んぷっ、んむっ……不思議な感じれふ……んちゅ……ふぅ……\nんん……ふ……うぶぶ……ふ……ちゅ……ちゅぶぅ……",
+      "voice": "50005802/15",
+      "layout": "",
+      "sourceFrameOrder": 33
+    },
+    {
+      "line": 104,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んふぅ……おとうひゃま……らいじょおぶ……れひゅか……？",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/16"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 105,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 106,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んふぅ……おとうひゃま……らいじょおぶ……れひゅか……？",
+      "voice": "50005802/16",
+      "layout": "",
+      "sourceFrameOrder": 34
+    },
+    {
+      "line": 107,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……あむっ……ひゃんと……わらし……\nできれ……いまひゅか……んっ……んぷっ……むぅ……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/17"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 108,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 109,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "ん……あむっ……ひゃんと……わらし……\nできれ……いまひゅか……んっ……んぷっ……むぅ……",
+      "voice": "50005802/17",
+      "layout": "",
+      "sourceFrameOrder": 35
+    },
+    {
+      "line": 110,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 36,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "小さな口を大きく開けて、勃起したペニスを咥えながら、\nどこか不安そうにナージャがこちらに問いかける。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 111,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 112,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "小さな口を大きく開けて、勃起したペニスを咥えながら、\nどこか不安そうにナージャがこちらに問いかける。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 36
+    },
+    {
+      "line": 113,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 37,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んぷっ……わらし……おとうしゃまに、んっ……\nきもち、よくっ……んむ、ちゅっ……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/18"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 114,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 115,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んぷっ……わらし……おとうしゃまに、んっ……\nきもち、よくっ……んむ、ちゅっ……",
+      "voice": "50005802/18",
+      "layout": "",
+      "sourceFrameOrder": 37
+    },
+    {
+      "line": 116,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 38,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……といっても、咥えながらでは、その声は不鮮明で、\nいやらしい水音も相まって、ひどく舌足らずに聞こえた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 117,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 118,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "……といっても、咥えながらでは、その声は不鮮明で、\nいやらしい水音も相まって、ひどく舌足らずに聞こえた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 38
+    },
+    {
+      "line": 119,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 39,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それがナージャの無垢な表情と相まって、\nこちらの背徳感を煽る淫靡なものに見えてしまう。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 120,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 121,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "それがナージャの無垢な表情と相まって、\nこちらの背徳感を煽る淫靡なものに見えてしまう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 39
+    },
+    {
+      "line": 122,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 40,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んぶうぅ！？",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/19"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 123,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 124,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んぶうぅ！？",
+      "voice": "50005802/19",
+      "layout": "",
+      "sourceFrameOrder": 40
+    },
+    {
+      "line": 125,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 41,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んむぅぅ……ふっ、ふぅ……おとおしゃまの……んむぅ……\nもっとおおきく……なっれ……！？",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/20"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 126,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 127,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んむぅぅ……ふっ、ふぅ……おとおしゃまの……んむぅ……\nもっとおおきく……なっれ……！？",
+      "voice": "50005802/20",
+      "layout": "",
+      "sourceFrameOrder": 41
+    },
+    {
+      "line": 128,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 42,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はむうぅう……んっ、ちゅぽっ……しゅ、しゅごい……\nんっ、ふ、うぅむ……はっ、ふ、ふぅ……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/21"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 129,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 130,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "はむうぅう……んっ、ちゅぽっ……しゅ、しゅごい……\nんっ、ふ、うぅむ……はっ、ふ、ふぅ……",
+      "voice": "50005802/21",
+      "layout": "",
+      "sourceFrameOrder": 42
+    },
+    {
+      "line": 131,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 43,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "一瞬、驚いたような表情を見せるも、\nすぐに受け入れ、ナージャは拙く口の中で舌を動かす。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 132,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 133,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "一瞬、驚いたような表情を見せるも、\nすぐに受け入れ、ナージャは拙く口の中で舌を動かす。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 43
+    },
+    {
+      "line": 134,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 44,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "先端を啄んだり、苦しそうに鼻で息をしながら、\nできるだけ奥まで飲み込もうとしたり。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 135,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 136,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "先端を啄んだり、苦しそうに鼻で息をしながら、\nできるだけ奥まで飲み込もうとしたり。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 44
+    },
+    {
+      "line": 137,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 45,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んちゅっ……ぷふっ、ちゅぽっ、ちゅっ……\nんっ、んむぅっ……ふうっ、はっ、ふあ……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/22"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 138,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 139,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んちゅっ……ぷふっ、ちゅぽっ、ちゅっ……\nんっ、んむぅっ……ふうっ、はっ、ふあ……",
+      "voice": "50005802/22",
+      "layout": "",
+      "sourceFrameOrder": 45
+    },
+    {
+      "line": 140,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 46,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その様子が、なんだか愛らしく見えて、\n手をもっと使えばいいんだと、ナージャに伝えた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 141,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 142,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その様子が、なんだか愛らしく見えて、\n手をもっと使えばいいんだと、ナージャに伝えた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 46
+    },
+    {
+      "line": 143,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 47,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……ふぁい……手を……こう……れしゅか……？",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/23"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 144,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 145,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "ん……ふぁい……手を……こう……れしゅか……？",
+      "voice": "50005802/23",
+      "layout": "",
+      "sourceFrameOrder": 47
+    },
+    {
+      "line": 146,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 48,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ナージャが、ペニスに添えていた両手をきゅっと締めると、\n先端への刺激がより鮮明になり、性感が高まってくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 147,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 148,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ナージャが、ペニスに添えていた両手をきゅっと締めると、\n先端への刺激がより鮮明になり、性感が高まってくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 48
+    },
+    {
+      "line": 149,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 49,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "小さな唇から、唾液と先走りが混ざったものが\nこぷりと溢れて、その可愛らしい手を汚した。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 150,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 151,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "小さな唇から、唾液と先走りが混ざったものが\nこぷりと溢れて、その可愛らしい手を汚した。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 49
+    },
+    {
+      "line": 152,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 50,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……んん……っんあむっ、ふ……むぅ……ちゅぽっ！\nじゅ……じゅぶっ……ん……がんばり……ましゅね……？",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/24"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 153,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 154,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "ん……んん……っんあむっ、ふ……むぅ……ちゅぽっ！\nじゅ……じゅぶっ……ん……がんばり……ましゅね……？",
+      "voice": "50005802/24",
+      "layout": "",
+      "sourceFrameOrder": 50
+    },
+    {
+      "line": 155,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 51,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "おとおひゃまに……あむぅ……れろ……ふ、むちゅう……！\nきもひ……よく……なっれ……ほひいのれ……ん！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/25"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 156,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 157,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "おとおひゃまに……あむぅ……れろ……ふ、むちゅう……！\nきもひ……よく……なっれ……ほひいのれ……ん！",
+      "voice": "50005802/25",
+      "layout": "",
+      "sourceFrameOrder": 51
+    },
+    {
+      "line": 158,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 52,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んぶぷっ……じゅるる……んぷっ……こうひて、\nあふ、あむぅっ……ちゅぱ……ん、こうやっへ……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/26"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 159,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 160,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んぶぷっ……じゅるる……んぷっ……こうひて、\nあふ、あむぅっ……ちゅぱ……ん、こうやっへ……",
+      "voice": "50005802/26",
+      "layout": "",
+      "sourceFrameOrder": 52
+    },
+    {
+      "line": 161,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 53,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "濡れ始めた目を微かに細めながらも、しっかりと舌を這わせ、\nナージャはペニスを育てることに集中する。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 162,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 163,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "濡れ始めた目を微かに細めながらも、しっかりと舌を這わせ、\nナージャはペニスを育てることに集中する。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 53
+    },
+    {
+      "line": 164,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 54,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "時折、喉が動き、狭い喉奥で亀頭が刺激されるのがたまらなかった。\nしかし――"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 165,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 166,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "時折、喉が動き、狭い喉奥で亀頭が刺激されるのがたまらなかった。\nしかし――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 54
+    },
+    {
+      "line": 167,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 55,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "むぅぅ……んぐっ……ふ、んんううぅぅっ……！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/27"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 168,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 169,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "むぅぅ……んぐっ……ふ、んんううぅぅっ……！",
+      "voice": "50005802/27",
+      "layout": "",
+      "sourceFrameOrder": 55
+    },
+    {
+      "line": 170,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 56,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こちらが少しでも腰を動かしてしまうと、サイズが大きすぎるのか、\nナージャの喉からくぐもった音が漏れる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 171,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 172,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "こちらが少しでも腰を動かしてしまうと、サイズが大きすぎるのか、\nナージャの喉からくぐもった音が漏れる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 56
+    },
+    {
+      "line": 173,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 57,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "やはり無理はさせられない……腰を動かしたくなる気持ちを\n鋼の意志で抑え、ナージャのさせたいようにする。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 174,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 175,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "やはり無理はさせられない……腰を動かしたくなる気持ちを\n鋼の意志で抑え、ナージャのさせたいようにする。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 57
+    },
+    {
+      "line": 176,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 58,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んむ……ふ、ふぅ……んれろ……おとうしゃま……ん、はぁ……\nちゅむ……れる……はあ……ちゅぱ……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/28"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 177,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 178,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んむ……ふ、ふぅ……んれろ……おとうしゃま……ん、はぁ……\nちゅむ……れる……はあ……ちゅぱ……",
+      "voice": "50005802/28",
+      "layout": "",
+      "sourceFrameOrder": 58
+    },
+    {
+      "line": 179,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 59,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "すると、次第に息苦しさに慣れてきたのか、\nナージャの動きが滑らかなものに変わり始めた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 180,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 181,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "すると、次第に息苦しさに慣れてきたのか、\nナージャの動きが滑らかなものに変わり始めた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 59
+    },
+    {
+      "line": 182,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 60,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふぅ……んぶぅ……ふぅ……おとうしゃま……\nんぶぅ……しゅこし……だけ……わかっれきまひた……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/29"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 183,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 184,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "ふぅ……んぶぅ……ふぅ……おとうしゃま……\nんぶぅ……しゅこし……だけ……わかっれきまひた……",
+      "voice": "50005802/29",
+      "layout": "",
+      "sourceFrameOrder": 60
+    },
+    {
+      "line": 185,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 61,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んぶぶぅっ……できるだけ……ひからをいれないれ……\nおくを……ひらいて……こうやって……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/30"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 186,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 187,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んぶぶぅっ……できるだけ……ひからをいれないれ……\nおくを……ひらいて……こうやって……",
+      "voice": "50005802/30",
+      "layout": "",
+      "sourceFrameOrder": 61
+    },
+    {
+      "line": 188,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 62,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "喉奥を使い始めることを憶えたのか、\nこれまでよりずっと深いところで咥えてくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 189,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 190,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "喉奥を使い始めることを憶えたのか、\nこれまでよりずっと深いところで咥えてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 62
+    },
+    {
+      "line": 191,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 63,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なめらかで熱い喉奥の粘膜が、ぴっとりと亀頭に絡み、\nきゅ……っと締め付けられる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 192,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 193,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "なめらかで熱い喉奥の粘膜が、ぴっとりと亀頭に絡み、\nきゅ……っと締め付けられる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 63
+    },
+    {
+      "line": 194,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 64,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んあむぅ……ぷぷぷぅ……ここはどうれふか？\nじゅぼっ、じゅぼぼ……ちゅぷ……ん、じゅぷぅ……！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/31"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 195,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 196,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んあむぅ……ぷぷぷぅ……ここはどうれふか？\nじゅぼっ、じゅぼぼ……ちゅぷ……ん、じゅぷぅ……！",
+      "voice": "50005802/31",
+      "layout": "",
+      "sourceFrameOrder": 64
+    },
+    {
+      "line": 197,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 65,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "やはり、何事も飲み込みが早いのだろう。\nナージャは憶え立ての技でこちらを上手く責め立ててくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 198,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 199,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "やはり、何事も飲み込みが早いのだろう。\nナージャは憶え立ての技でこちらを上手く責め立ててくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 65
+    },
+    {
+      "line": 200,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 66,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "歯を立てないように気を付けながら、でもしっかりとこちらの\n欲を引き出せるよう、舌を艶めかしく丹念に使うのだからたまらない。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 201,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 202,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "歯を立てないように気を付けながら、でもしっかりとこちらの\n欲を引き出せるよう、舌を艶めかしく丹念に使うのだからたまらない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 66
+    },
+    {
+      "line": 203,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 67,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……ちゅっ、ちゅぶ……んむぅ……っぷは……あむ！\nむぅ……ん、ん……こっひの反応が良かっはれすよね……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/32"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 204,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 205,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "ん……ちゅっ、ちゅぶ……んむぅ……っぷは……あむ！\nむぅ……ん、ん……こっひの反応が良かっはれすよね……",
+      "voice": "50005802/32",
+      "layout": "",
+      "sourceFrameOrder": 67
+    },
+    {
+      "line": 206,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 68,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "添えた指先もしっかり使い、時折こちらをうかがうような\n表情を見せつつ、真っ赤な顔をさらに赤くさせるナージャ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 207,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 208,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "添えた指先もしっかり使い、時折こちらをうかがうような\n表情を見せつつ、真っ赤な顔をさらに赤くさせるナージャ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 68
+    },
+    {
+      "line": 209,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 69,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "硬く育つ幹を手で擦り上げながら、先端から漏れ出た汁を\n唇で吸い出し、ちろちろと裏筋を舐め上げる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 210,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 211,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "硬く育つ幹を手で擦り上げながら、先端から漏れ出た汁を\n唇で吸い出し、ちろちろと裏筋を舐め上げる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 69
+    },
+    {
+      "line": 212,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 70,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はあ……はあ……おとうひゃまの……わらしのなかで……\nさっきから……しゅごく……ビクビク……していましゅ……！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/33"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 213,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 214,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "はあ……はあ……おとうひゃまの……わらしのなかで……\nさっきから……しゅごく……ビクビク……していましゅ……！",
+      "voice": "50005802/33",
+      "layout": "",
+      "sourceFrameOrder": 70
+    },
+    {
+      "line": 215,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 71,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んれぉ……ちゅ……っ、きもひいい……れしゅか……？\nナージャの……おくちの……なか……あむっ……ちゅ……！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/34"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 216,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 217,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んれぉ……ちゅ……っ、きもひいい……れしゅか……？\nナージャの……おくちの……なか……あむっ……ちゅ……！",
+      "voice": "50005802/34",
+      "layout": "",
+      "sourceFrameOrder": 71
+    },
+    {
+      "line": 218,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 72,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "どおしたら……もっと……気持ち良く……なれまふか……？\nん、ちゅ、むぶぶ……ちゅぷっ、ちゅぼっ……じゅぷぷ……！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/35"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 219,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 220,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "どおしたら……もっと……気持ち良く……なれまふか……？\nん、ちゅ、むぶぶ……ちゅぷっ、ちゅぼっ……じゅぷぷ……！",
+      "voice": "50005802/35",
+      "layout": "",
+      "sourceFrameOrder": 72
+    },
+    {
+      "line": 221,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 73,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "必死に問い掛けながら、こちらのモノに舌を這わすナージャに、\nこのままでいいと囁くように伝える。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 222,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 223,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "必死に問い掛けながら、こちらのモノに舌を這わすナージャに、\nこのままでいいと囁くように伝える。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 73
+    },
+    {
+      "line": 224,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 74,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んぷっ……ふぁい……わかり……まひゅた……\nそれでは……このまま……んぶぶぶぅ……！！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/36"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 225,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 226,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んぷっ……ふぁい……わかり……まひゅた……\nそれでは……このまま……んぶぶぶぅ……！！",
+      "voice": "50005802/36",
+      "layout": "",
+      "sourceFrameOrder": 74
+    },
+    {
+      "line": 227,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 75,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ナージャは喉を大きく鳴らすと、\nそれまでよりずっと深く、ペニスを喉奥へと飲み込んだ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 228,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 229,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ナージャは喉を大きく鳴らすと、\nそれまでよりずっと深く、ペニスを喉奥へと飲み込んだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 75
+    },
+    {
+      "line": 230,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 76,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "とはいえ、さすがに根元までは咥えられないようだが、\n柔らかで熱い喉奥の締め付けに、軽く眩暈を覚える。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 231,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 232,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "とはいえ、さすがに根元までは咥えられないようだが、\n柔らかで熱い喉奥の締め付けに、軽く眩暈を覚える。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 76
+    },
+    {
+      "line": 233,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 77,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はむうぅう……じゅぼっ、じゅぽっ……お口のなは、いっはい……\nぢゅっ、ちゅぷ……じゅる……ちゅぽっ！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/37"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 234,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 235,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "はむうぅう……じゅぼっ、じゅぽっ……お口のなは、いっはい……\nぢゅっ、ちゅぷ……じゅる……ちゅぽっ！",
+      "voice": "50005802/37",
+      "layout": "",
+      "sourceFrameOrder": 77
+    },
+    {
+      "line": 236,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 78,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "さらにこちらの快楽を高めようと、ペニスを咥え込み、\n咽喉で扱くスピードを速めていくナージャ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 237,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 238,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "さらにこちらの快楽を高めようと、ペニスを咥え込み、\n咽喉で扱くスピードを速めていくナージャ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 78
+    },
+    {
+      "line": 239,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 79,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "さすがに苦しくないのかと心配になり、\nこちらも腰を引こうとする。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 240,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 241,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "さすがに苦しくないのかと心配になり、\nこちらも腰を引こうとする。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 79
+    },
+    {
+      "line": 242,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 80,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んぶぷぷぅ……おとうひゃま……！\nらいじょうぶ……れすから……あむぅ……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/38"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 243,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 244,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んぶぷぷぅ……おとうひゃま……！\nらいじょうぶ……れすから……あむぅ……",
+      "voice": "50005802/38",
+      "layout": "",
+      "sourceFrameOrder": 80
+    },
+    {
+      "line": 245,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 81,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "このまま……させて……くだひゃい……んあぶぷ……！\nじゅぶうぅ……じゅぽっ、ちゅぽっ、ちゅぶっ！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/39"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 246,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 247,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "このまま……させて……くだひゃい……んあぶぷ……！\nじゅぶうぅ……じゅぽっ、ちゅぽっ、ちゅぶっ！",
+      "voice": "50005802/39",
+      "layout": "",
+      "sourceFrameOrder": 81
+    },
+    {
+      "line": 248,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 82,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "引き剥がそうとするも、すがり付くようにしてしゃぶりつき、\nナージャは咥え込んだペニスを射精へと導いていく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 249,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 250,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "引き剥がそうとするも、すがり付くようにしてしゃぶりつき、\nナージャは咥え込んだペニスを射精へと導いていく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 82
+    },
+    {
+      "line": 251,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 83,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その一途なまでの健気さにこちらも腰奥が痺れ、\nせり上がる欲望で、玉袋がきゅっと持ち上がった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 252,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 253,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その一途なまでの健気さにこちらも腰奥が痺れ、\nせり上がる欲望で、玉袋がきゅっと持ち上がった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 83
+    },
+    {
+      "line": 254,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 84,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "身体の奥から熱い感覚が流れ、下半身に集まっていくのを感じる。\nそろそろこちらも限界が近い。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 255,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 256,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "身体の奥から熱い感覚が流れ、下半身に集まっていくのを感じる。\nそろそろこちらも限界が近い。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 84
+    },
+    {
+      "line": 257,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 85,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んぶふっ……おとおひゃま……いつれも……\nナージャの……おくひに……だしてくらひゃいね……！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/40"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 258,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 259,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んぶふっ……おとおひゃま……いつれも……\nナージャの……おくひに……だしてくらひゃいね……！",
+      "voice": "50005802/40",
+      "layout": "",
+      "sourceFrameOrder": 85
+    },
+    {
+      "line": 260,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 86,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ぜんぶ……ぜんぶ……あぶぶっ……うけとめましゅから……！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/41"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 261,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 262,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "ぜんぶ……ぜんぶ……あぶぶっ……うけとめましゅから……！",
+      "voice": "50005802/41",
+      "layout": "",
+      "sourceFrameOrder": 86
+    },
+    {
+      "line": 263,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 87,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そのとき、喉奥へと引き込まれたペニスが強く締め上げられる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 264,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 265,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そのとき、喉奥へと引き込まれたペニスが強く締め上げられる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 87
+    },
+    {
+      "line": 266,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 88,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それが最後のひと押しとなり、\n限界まで高まっていた射精感が一気に爆発した。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 267,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 268,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "それが最後のひと押しとなり、\n限界まで高まっていた射精感が一気に爆発した。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 88
+    },
+    {
+      "line": 269,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 89,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "むぅぅぅぅっ……んむ、むぅ……んんんんんんんんんっっ……！",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/42"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 270,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 271,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "むぅぅぅぅっ……んむ、むぅ……んんんんんんんんんっっ……！",
+      "voice": "50005802/42",
+      "layout": "",
+      "sourceFrameOrder": 89
+    },
+    {
+      "line": 272,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 90,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "FadeType": 1,
+            "FadeWaitDurationBefore": 2500,
+            "FadeFlashCount": 3,
+            "FadeFlashDuration": 50,
+            "FadeInDuration": 1000,
+            "FadeWaitDuration": 1200,
+            "FadeOutDuration": -1,
+            "FadeTiming": 1
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "FadeType": 1,
+          "FadeWaitDurationBefore": 2500,
+          "FadeFlashCount": 3,
+          "FadeFlashDuration": 50,
+          "FadeInDuration": 1000,
+          "FadeWaitDuration": 1200,
+          "FadeOutDuration": -1,
+          "FadeTiming": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 273,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 91,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "大量の精液をびゅくびゅくと喉奥に射精され、ナージャは\n苦しそうに目を瞑りながらもしっかりと奥を開いた後――"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5,
+            "FadeType": 1,
+            "FadeOutDuration": 2000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5,
+          "FadeType": 1,
+          "FadeOutDuration": 2000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 274,
+      "type": "bgmStop"
+    },
+    {
+      "line": 275,
+      "type": "bgmPlay",
+      "cue": "10014"
+    },
+    {
+      "line": 276,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 277,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "大量の精液をびゅくびゅくと喉奥に射精され、ナージャは\n苦しそうに目を瞑りながらもしっかりと奥を開いた後――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 91
+    },
+    {
+      "line": 278,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 92,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んくっ、んくっ、ぷは……はぁ……はぁ……ふぅ……ふううぅぅ……\nは……はぁ……はぁ……おとう……さまぁ……？",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/43"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 279,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 280,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "んくっ、んくっ、ぷは……はぁ……はぁ……ふぅ……ふううぅぅ……\nは……はぁ……はぁ……おとう……さまぁ……？",
+      "voice": "50005802/43",
+      "layout": "",
+      "sourceFrameOrder": 92
+    },
+    {
+      "line": 281,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 93,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "とっさに制止の声をかけたが、それすら間に合わなかった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 282,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 283,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "とっさに制止の声をかけたが、それすら間に合わなかった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 93
+    },
+    {
+      "line": 284,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 94,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ……はぁぁ……あぁ……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/44"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 285,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 286,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "はぁ……はぁぁ……あぁ……",
+      "voice": "50005802/44",
+      "layout": "",
+      "sourceFrameOrder": 94
+    },
+    {
+      "line": 287,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 95,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ナージャは出されたものをしっかりと飲み干すと、\nとろんとした瞳でこちらを見上げた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 288,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 289,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ナージャは出されたものをしっかりと飲み干すと、\nとろんとした瞳でこちらを見上げた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 95
+    },
+    {
+      "line": 290,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 96,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "どうしたん、ですかぁ……？　そんなに、慌てて……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/45"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 291,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 292,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "どうしたん、ですかぁ……？　そんなに、慌てて……",
+      "voice": "50005802/45",
+      "layout": "",
+      "sourceFrameOrder": 96
+    },
+    {
+      "line": 293,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 97,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もしかして……上手に……できませんでしたか……？\n私……何か……やり方を……間違って……？",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/46"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 294,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 295,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "もしかして……上手に……できませんでしたか……？\n私……何か……やり方を……間違って……？",
+      "voice": "50005802/46",
+      "layout": "",
+      "sourceFrameOrder": 97
+    },
+    {
+      "line": 296,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 98,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "美味しくなかっただろう、口から出していいのに……\nそう告げるも、ナージャはうっとりとした表情を浮かべる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 297,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 298,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "美味しくなかっただろう、口から出していいのに……\nそう告げるも、ナージャはうっとりとした表情を浮かべる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 98
+    },
+    {
+      "line": 299,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 99,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……大丈夫……です……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/47"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 300,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 301,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "ん……大丈夫……です……",
+      "voice": "50005802/47",
+      "layout": "",
+      "sourceFrameOrder": 99
+    },
+    {
+      "line": 302,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 100,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "味は……知らなかった……けれど……ふぅ……\nお父様の匂いを……直接……感じてみたかったんです……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/48"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 303,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 304,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "味は……知らなかった……けれど……ふぅ……\nお父様の匂いを……直接……感じてみたかったんです……",
+      "voice": "50005802/48",
+      "layout": "",
+      "sourceFrameOrder": 100
+    },
+    {
+      "line": 305,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 101,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その淫靡な表情が普段の無垢さとかけ離れ過ぎていて、\n思わず頭がくらくらする――が。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 306,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 307,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その淫靡な表情が普段の無垢さとかけ離れ過ぎていて、\n思わず頭がくらくらする――が。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 101
+    },
+    {
+      "line": 308,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 102,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "私、飲み込めましたよ。どうで……ん、んっ……！？",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/49"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 309,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 310,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "私、飲み込めましたよ。どうで……ん、んっ……！？",
+      "voice": "50005802/49",
+      "layout": "",
+      "sourceFrameOrder": 102
+    },
+    {
+      "line": 311,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 103,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その時、ナージャが顔色を変えて……"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200033",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200033",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 312,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 313,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その時、ナージャが顔色を変えて……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 103
+    },
+    {
+      "line": 314,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 104,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "うう、苦いです……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/50"
+            ],
+            "Speakers": [
+              1
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "ColorType": 1,
+            "BgmAssetId": "10014",
+            "FadeType": 2,
+            "FadeInDuration": 250,
+            "FadeWaitDuration": 50,
+            "FadeOutDuration": 700,
+            "FadeTiming": 0,
+            "SoundEffect": "sad"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 7,
+            "EmotionType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1600,
+            "MoveScaleDuration": 3000,
+            "MovePathXs": [
+              0,
+              2000,
+              -2000,
+              0
+            ],
+            "MovePathYs": [
+              -18900,
+              -18900,
+              -18900,
+              -18900
+            ],
+            "MovePathDuration": 3000,
+            "MoveImmediately": 1
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "ColorType": 1,
+          "BgmAssetId": "10014",
+          "FadeType": 2,
+          "FadeInDuration": 250,
+          "FadeWaitDuration": 50,
+          "FadeOutDuration": 700,
+          "FadeTiming": 0,
+          "SoundEffect": "sad"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 7,
+            "EmotionType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1600,
+            "MoveScaleDuration": 3000,
+            "MovePathXs": [
+              0,
+              2000,
+              -2000,
+              0
+            ],
+            "MovePathYs": [
+              -18900,
+              -18900,
+              -18900,
+              -18900
+            ],
+            "MovePathDuration": 3000,
+            "MoveImmediately": 1
+          }
+        ],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 315,
+      "type": "soundEffect",
+      "cue": "sad",
+      "tag": "frame-104"
+    },
+    {
+      "line": 316,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 317,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "うう、苦いです……",
+      "voice": "50005802/50",
+      "layout": "",
+      "sourceFrameOrder": 104
+    },
+    {
+      "line": 318,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 105,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "後味が悪かったのか、すぐにナージャは\n顔をしかめて口元を手で覆う。"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 319,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 320,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "後味が悪かったのか、すぐにナージャは\n顔をしかめて口元を手で覆う。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 105
+    },
+    {
+      "line": 321,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 106,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だから言ったのに……\nほら、早く口の中を濯ごう。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 322,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 323,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "だから言ったのに……\nほら、早く口の中を濯ごう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 106
+    },
+    {
+      "line": 324,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 107,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "は、はい……ううぅ……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/51"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 7,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1600,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 0
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 7,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1600,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 325,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 326,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "は、はい……ううぅ……",
+      "voice": "50005802/51",
+      "layout": "",
+      "sourceFrameOrder": 107
+    },
+    {
+      "line": 327,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 108,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺に促されるまま、ナージャは\n部屋に備え付けられた洗面台へと急ぐのだった。"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014"
+          },
+          "Character1": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 7,
+            "HasMove": 1,
+            "MoveScale": 1600,
+            "MoveScaleDuration": 3000,
+            "MovePathXs": [
+              -20000
+            ],
+            "MovePathYs": [
+              -18900
+            ],
+            "MovePathDuration": 3000,
+            "MoveImmediately": 1
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -18900,
+            "Scale": 1600,
+            "OrderInLayer": 3,
+            "FacialType": 7,
+            "HasMove": 1,
+            "MoveScale": 1600,
+            "MoveScaleDuration": 3000,
+            "MovePathXs": [
+              -20000
+            ],
+            "MovePathYs": [
+              -18900
+            ],
+            "MovePathDuration": 3000,
+            "MoveImmediately": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 328,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 329,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺に促されるまま、ナージャは\n部屋に備え付けられた洗面台へと急ぐのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 108
+    },
+    {
+      "line": 330,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 109,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "大丈夫か？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014",
+            "FadeType": 2,
+            "FadeInDuration": 250,
+            "FadeWaitDuration": 50,
+            "FadeOutDuration": 700,
+            "FadeTiming": 0
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014",
+          "FadeType": 2,
+          "FadeInDuration": 250,
+          "FadeWaitDuration": 50,
+          "FadeOutDuration": 700,
+          "FadeTiming": 0
+        },
+        "characters": [],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 331,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 332,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "大丈夫か？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 109
+    },
+    {
+      "line": 333,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 110,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "洗面所から戻った後、\nナージャに気遣いの声をかける。"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 334,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 335,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "洗面所から戻った後、\nナージャに気遣いの声をかける。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 110
+    },
+    {
+      "line": 336,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 111,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はい……平気だと思ったのに……\n我慢できなくて……ごめんなさい……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/52"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014",
+            "SoundEffect": "depression"
+          },
+          "Character2": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 5,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 5,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 337,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-111"
+    },
+    {
+      "line": 338,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 339,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "はい……平気だと思ったのに……\n我慢できなくて……ごめんなさい……",
+      "voice": "50005802/52",
+      "layout": "",
+      "sourceFrameOrder": 111
+    },
+    {
+      "line": 340,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 112,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや、謝らなくてもいい。\nむしろナージャの気持ちが嬉しいぞ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014"
+          },
+          "Character2": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 341,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 342,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "いや、謝らなくてもいい。\nむしろナージャの気持ちが嬉しいぞ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 112
+    },
+    {
+      "line": 343,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 113,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "えへへ……お父様に喜んでもらえたなら嬉しいです。",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/53"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014",
+            "SoundEffect": "love"
+          },
+          "Character2": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 7
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014",
+          "SoundEffect": "love"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 7
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 344,
+      "type": "soundEffect",
+      "cue": "love",
+      "tag": "frame-113"
+    },
+    {
+      "line": 345,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 346,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "えへへ……お父様に喜んでもらえたなら嬉しいです。",
+      "voice": "50005802/53",
+      "layout": "",
+      "sourceFrameOrder": 113
+    },
+    {
+      "line": 347,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 114,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ところで、部屋を抜け出したままでいいのか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 348,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 349,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ところで、部屋を抜け出したままでいいのか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 114
+    },
+    {
+      "line": 350,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 115,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そうですね……でも、皆さんぐっすり眠っていたので、\n大丈夫だと思います……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/54"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014",
+            "SoundEffect": "panic"
+          },
+          "Character2": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 6,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014",
+          "SoundEffect": "panic"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 6,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 351,
+      "type": "soundEffect",
+      "cue": "panic",
+      "tag": "frame-115"
+    },
+    {
+      "line": 352,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 353,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "そうですね……でも、皆さんぐっすり眠っていたので、\n大丈夫だと思います……",
+      "voice": "50005802/54",
+      "layout": "",
+      "sourceFrameOrder": 115
+    },
+    {
+      "line": 354,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 116,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "朝までには……戻らないといけませんが……\nでも、それまでは……",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/55"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014"
+          },
+          "Character2": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 355,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 356,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "朝までには……戻らないといけませんが……\nでも、それまでは……",
+      "voice": "50005802/55",
+      "layout": "",
+      "sourceFrameOrder": 116
+    },
+    {
+      "line": 357,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 117,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ナージャは躊躇しながらも、そっと俺に抱きついてくる。"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 358,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 359,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ナージャは躊躇しながらも、そっと俺に抱きついてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 117
+    },
+    {
+      "line": 360,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 118,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ああ、そうだな。もう少しだけ一緒にいようか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 361,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 362,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……ああ、そうだな。もう少しだけ一緒にいようか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 118
+    },
+    {
+      "line": 363,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 119,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はいっ、お父様……♪　いっぱい甘えちゃいます♪",
+            "SpeakerName": "ナージャ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "50005802/56"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "144001c"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014"
+          },
+          "Character2": {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014"
+        },
+        "characters": [
+          {
+            "AssetId": "144001c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 364,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 365,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ナージャ",
+      "text": "はいっ、お父様……♪　いっぱい甘えちゃいます♪",
+      "voice": "50005802/56",
+      "layout": "",
+      "sourceFrameOrder": 119
+    },
+    {
+      "line": 366,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 120,
+        "sceneId": 50005802,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "嬉しそうなナージャとふたりでベッドに寝転び、\nしばらくの間、楽しい時間を過ごすのだった。"
+          },
+          "Background": {
+            "AssetId": "30355",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "AssetId": "30355",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 367,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 368,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "嬉しそうなナージャとふたりでベッドに寝転び、\nしばらくの間、楽しい時間を過ごすのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 120
+    },
+    {
+      "line": 369,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "availability": "playable",
+    "source": "原始bin",
+    "sourceSha256": "9f4a92046014efbf68f720c4958007cf4d6e5503337bd2ba9f88d75e45ed76e9",
+    "sourceFrameCount": 120,
+    "masterVersion": "1794900888_1794900887",
+    "branchGraph": {
+      "occurrences": 0,
+      "branchMasterIds": [],
+      "uniqueBranchMasterIds": []
+    }
+  }
+}

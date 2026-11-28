@@ -35,10 +35,12 @@
         },
         "voice": {
           "10310301/1": "../../assets/muvluv/audio/voice/fda99984fa115f5458c3e70719eb1fff.ogg",
+          "c117301/Surprised_2": "../../assets/muvluv/audio/voice/16b46638b354d9f479fc9af4c38fd29a.ogg",
           "10310301/2": "../../assets/muvluv/audio/voice/5b5ea214800008740ad6b013d01c1b25.ogg",
           "c138301/Agreement": "../../assets/muvluv/audio/voice/f3eaa21c5acc7854badad1c84c241695.ogg",
           "c116301/Smile": "../../assets/muvluv/audio/voice/42dad8a84d3f8c44092b39c4856f039c.ogg",
           "c116301/Agreement": "../../assets/muvluv/audio/voice/69a1a3253c41f6242bebf50ef15bea28.ogg",
+          "c117301/Happiness_2": "../../assets/muvluv/audio/voice/73431be175a8e7b41b8308365e647bdc.ogg",
           "c118301/Smile": "../../assets/muvluv/audio/voice/718d1f8ec57508a409b8b053e0dc5a11.ogg",
           "c139301/ResponseGood": "../../assets/muvluv/audio/voice/39b601dc42da1974d9a75b170f7f5a1d.ogg",
           "c140301/Happiness_2": "../../assets/muvluv/audio/voice/cbdab62e04434ac4bbc569b3748cb50d.ogg",
@@ -1175,11 +1177,11 @@
     },
     {
       "line": 22,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "どうしたの？　こっちの校区に用事でもあった？",
-      "voice": "",
+      "voice": "c117301/Surprised_2",
       "layout": "",
       "sourceFrameOrder": 7
     },
@@ -1805,11 +1807,11 @@
     },
     {
       "line": 52,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "さすが。そのとおり。各地区から寄付を集められないかなって\n思ったんだ。復興にはどうしてもお金がかかるしね。",
-      "voice": "",
+      "voice": "c117301/Happiness_2",
       "layout": "",
       "sourceFrameOrder": 16
     },

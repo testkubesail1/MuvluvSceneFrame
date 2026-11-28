@@ -53,6 +53,7 @@
           "c112301/Surprised_3": "../../assets/muvluv/audio/voice/e90a5560cb565454a9569ce8c7d5f77f.ogg",
           "c139301/CallOut": "../../assets/muvluv/audio/voice/6501e447500fa10498c482301cd775fb.ogg",
           "c113301/ResponseGood": "../../assets/muvluv/audio/voice/0235bad04f5669149b8a19cc969c794d.ogg",
+          "c113301/Happiness_2": "../../assets/muvluv/audio/voice/905091ffb8b049e4a9218b7647298834.ogg",
           "30110103/7": "../../assets/muvluv/audio/voice/cdd8627c0dfb1184189eb86fcd3be868.ogg",
           "c140301/Serious1": "../../assets/muvluv/audio/voice/4ce2a67305685b94a94bc52b0fdc33f0.ogg",
           "30110103/8": "../../assets/muvluv/audio/voice/199bdc46e33d5d5448190e6d9639f8cf.ogg",
@@ -65,6 +66,7 @@
           "30110103/10": "../../assets/muvluv/audio/voice/9d71c0d6d3eaf3c469eb68374d9c5c32.ogg",
           "30110103/11": "../../assets/muvluv/audio/voice/f9d366d3e24013e4fa7681ed3f9b489f.ogg",
           "30110103/12": "../../assets/muvluv/audio/voice/e55c67372ef9990408dbafc191948298.ogg",
+          "c113301/Surprised_3": "../../assets/muvluv/audio/voice/9bb4e9293883b834c915029dac0d1c7a.ogg",
           "30110103/13": "../../assets/muvluv/audio/voice/22571966a342e0c41bde3823bb97cfb2.ogg",
           "30110103/14": "../../assets/muvluv/audio/voice/81d6368f4e1d59b47ac32840e109cf0c.ogg",
           "30110103/15": "../../assets/muvluv/audio/voice/8c1b6769a134b7941a905841b6005600.ogg",
@@ -4760,11 +4762,11 @@
     },
     {
       "line": 178,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "フィー",
       "text": "別に、事実だから。むしろ褒め言葉。",
-      "voice": "",
+      "voice": "c113301/Happiness_2",
       "layout": "",
       "sourceFrameOrder": 55
     },
@@ -7689,11 +7691,11 @@
     },
     {
       "line": 304,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "フィー",
       "text": "ユリアの動きが、変わった……",
-      "voice": "",
+      "voice": "c113301/Surprised_3",
       "layout": "",
       "sourceFrameOrder": 96
     },

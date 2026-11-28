@@ -30,7 +30,7 @@ Serve the repository root unchanged over HTTPS. MuvluvUnlockCG requests only:
 MuvluvUnlockCG uses this GitHub raw root by default:
 
 ```text
-https://raw.githubusercontent.com/ImoutoHeaven/MuvluvSceneFrame/main/
+https://raw.githubusercontent.com/testkubesail1/MuvluvSceneFrame/main/
 ```
 
 Another static HTTPS root may be configured.

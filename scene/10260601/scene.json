@@ -45,6 +45,7 @@
           "10260601/3": "../../assets/muvluv/audio/voice/df088cdfe96a7dc4b9f1374a88e35f96.ogg",
           "c103301/Confused_3": "../../assets/muvluv/audio/voice/66c7d0a7395a7554e9e417b33b8e9c75.ogg",
           "c122201/Surprised_2": "../../assets/muvluv/audio/voice/093a826fb6db5d84eb5f1401180bf6b8.ogg",
+          "c117301/Confused_3": "../../assets/muvluv/audio/voice/537a014ae2d127745b45d41de354d865.ogg",
           "10260601/4": "../../assets/muvluv/audio/voice/6d670d868032ea74d8f7bf804cd465b9.ogg",
           "10260601/5": "../../assets/muvluv/audio/voice/a124a7fe8e3b13844b29322ddae8c169.ogg",
           "10260601/6": "../../assets/muvluv/audio/voice/844ceaaba861b5943bb4effd8096199b.ogg",
@@ -3979,11 +3980,11 @@
     },
     {
       "line": 173,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "ＡＩの演算処理だからできる芸当だね……！",
-      "voice": "",
+      "voice": "c117301/Confused_3",
       "layout": "",
       "sourceFrameOrder": 51
     },

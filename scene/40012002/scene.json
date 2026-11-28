@@ -1,0 +1,6787 @@
+{
+  "id": "40012002",
+  "title": "ふたりきりになるコスト",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "40012002",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-20090.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-20090.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-20090.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-20090.png",
+      "backgrounds": {
+        "20090": "../../assets/muvluv/backgrounds/background-20090.png",
+        "c117303": "../../assets/muvluv/backgrounds/adultIllustration-c117303.png",
+        "20082": "../../assets/muvluv/backgrounds/background-20082.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10009": "../../assets/muvluv/audio/bgm/10009.ogg",
+          "10022": "../../assets/muvluv/audio/bgm/10022.ogg",
+          "10014": "../../assets/muvluv/audio/bgm/10014.ogg"
+        },
+        "voice": {
+          "40010202/1": "../../assets/muvluv/audio/voice/dac743c272cfff04cb2c55fa6ff13efc.ogg",
+          "40010202/2": "../../assets/muvluv/audio/voice/6e5f9de7151c5a343bc2135288dcaa7b.ogg",
+          "40010202/3": "../../assets/muvluv/audio/voice/88ccba698341b1c47aee21368b9e601d.ogg",
+          "40010202/4": "../../assets/muvluv/audio/voice/f5f61f9066c99b44fb7efd10fbc4e7b1.ogg",
+          "40010202/5": "../../assets/muvluv/audio/voice/5a8680e53e1b38541a1b3d1eee860e61.ogg",
+          "40010202/6": "../../assets/muvluv/audio/voice/0c859218f85b0f147adc96f06dc1e65b.ogg",
+          "40010202/7": "../../assets/muvluv/audio/voice/1c024a7b6f90f2948ab849d51c9da633.ogg",
+          "40010202/8": "../../assets/muvluv/audio/voice/222ba0b62fab1c7418f58080f0d6ac4f.ogg",
+          "40010202/9": "../../assets/muvluv/audio/voice/723782a4a49cb9b4987f1569fe5b946b.ogg",
+          "40010202/10": "../../assets/muvluv/audio/voice/152c8e3da120bdb49bcf99304b5305b0.ogg",
+          "40010202/11": "../../assets/muvluv/audio/voice/4dc8e478bab8a5442a326a5199f504f7.ogg",
+          "40010202/12": "../../assets/muvluv/audio/voice/8348e81925d48f447a180a0e1e5d5dae.ogg",
+          "40010202/13": "../../assets/muvluv/audio/voice/4fba6381ddf34894aadb77aaffcb2ac4.ogg",
+          "40010202/14": "../../assets/muvluv/audio/voice/a7e86b6b8aa3b0c42bf77f5788c9ba07.ogg",
+          "40010202/15": "../../assets/muvluv/audio/voice/09ca4a2abc685ed46b2432036b308b4c.ogg",
+          "40010202/16": "../../assets/muvluv/audio/voice/5af12c2f6ab95604da426e3b68d23bd1.ogg",
+          "40010202/17": "../../assets/muvluv/audio/voice/9e58607e8cbcffa4d8e915e61cc8b26c.ogg",
+          "40010202/18": "../../assets/muvluv/audio/voice/a1c16eeb6ed0f2a4d905ece6a8a92fb1.ogg",
+          "40010202/19": "../../assets/muvluv/audio/voice/5b194ebb248c6d2439c1ef089d3c2ad5.ogg",
+          "40010202/20": "../../assets/muvluv/audio/voice/41061865a3bec3f419159c74821b69bb.ogg",
+          "40010202/21": "../../assets/muvluv/audio/voice/b3b4fe6c9727b0748b46ed19351cdc4b.ogg",
+          "40010202/22": "../../assets/muvluv/audio/voice/c3539364fa26bcc4a8d27468d8ab5d81.ogg",
+          "40010202/23": "../../assets/muvluv/audio/voice/ddb6dbb73eacf43429a2c8a91ac92cd6.ogg",
+          "40010202/24": "../../assets/muvluv/audio/voice/b971860913b5bb24d9ad64814f3033a3.ogg",
+          "40010202/25": "../../assets/muvluv/audio/voice/594c34294822f454a8e054b1f4388c2e.ogg",
+          "40010202/26": "../../assets/muvluv/audio/voice/3120b312abb1e1f4c9de02b603bd7cfc.ogg",
+          "40010202/27": "../../assets/muvluv/audio/voice/733ca8860697cf54482ddc84dd0b30c2.ogg",
+          "40010202/28": "../../assets/muvluv/audio/voice/a45e42f6c5d9fb945903b157c296c19b.ogg",
+          "40010202/29": "../../assets/muvluv/audio/voice/ddc6a8ea364b8d8459ef176a9a81658e.ogg",
+          "40010202/30": "../../assets/muvluv/audio/voice/bc2ad82f11e97714cba45c456f61d0aa.ogg",
+          "40010202/31": "../../assets/muvluv/audio/voice/9f01f912316807f418a57b950bc5527e.ogg",
+          "40010202/32": "../../assets/muvluv/audio/voice/70aa7138cdb91824b991ff231e3767ae.ogg",
+          "40010202/33": "../../assets/muvluv/audio/voice/d8796646f71a55e4d9c4bd1a8a28beb0.ogg",
+          "40010202/34": "../../assets/muvluv/audio/voice/e617fc9f95dcdc1449ccd0402f1b9302.ogg",
+          "40010202/35": "../../assets/muvluv/audio/voice/746501eb4f774814a958425737313a75.ogg",
+          "40010202/36": "../../assets/muvluv/audio/voice/7fc4579850b74ab4c8cf5c8099d5d89c.ogg",
+          "40010202/37": "../../assets/muvluv/audio/voice/6220c4ce07fb3694686683796a409b02.ogg",
+          "40010202/38": "../../assets/muvluv/audio/voice/439363d2c5ac6ee40b62975b1b1b3f37.ogg",
+          "40010202/39": "../../assets/muvluv/audio/voice/6561d7db4c897454f92275deedd3a243.ogg",
+          "40010202/40": "../../assets/muvluv/audio/voice/6de0d69f3ed78d3489811300ccbccf21.ogg",
+          "40010202/41": "../../assets/muvluv/audio/voice/c02dd47e3024b744fb0a10d5610c9831.ogg",
+          "40010202/42": "../../assets/muvluv/audio/voice/57955cc943b835a4b8d1bd91b75673ea.ogg",
+          "40010202/43": "../../assets/muvluv/audio/voice/c498ddded7a0462469fa557289777692.ogg",
+          "40010202/44": "../../assets/muvluv/audio/voice/7557e38e34d226546bfe6ea8ff5cb4a3.ogg",
+          "40010202/45": "../../assets/muvluv/audio/voice/2c7621eecb835174f921b399dd9a9c4a.ogg",
+          "40010202/46": "../../assets/muvluv/audio/voice/3424c67c118a30e468cf78b34799a626.ogg",
+          "40010202/47": "../../assets/muvluv/audio/voice/e676993ca474c8843995ae2118a7e832.ogg",
+          "40010202/48": "../../assets/muvluv/audio/voice/f7999956426cbdf498572514cfb530dd.ogg",
+          "40010202/49": "../../assets/muvluv/audio/voice/39f39f786170cea4bbbe5671ff36290d.ogg",
+          "40010202/50": "../../assets/muvluv/audio/voice/db25b388f4a8fdb4cab164a6e267d431.ogg",
+          "40010202/51": "../../assets/muvluv/audio/voice/a35b5e67d11c34d40ab8dc2f42cfdc85.ogg",
+          "40010202/52": "../../assets/muvluv/audio/voice/83513edb5c1887c4e9e00abfb6c3729c.ogg",
+          "40010202/53": "../../assets/muvluv/audio/voice/0a1339397d4510541bdf6b8c3286c12a.ogg",
+          "40010202/54": "../../assets/muvluv/audio/voice/8042d886524ad03419ab50635cc25032.ogg",
+          "40010202/55": "../../assets/muvluv/audio/voice/b1e06d31bb9e3d245b53d15cf015a5fb.ogg",
+          "40010202/56": "../../assets/muvluv/audio/voice/22fa0bc1a498cde41afebc57c5532f1d.ogg",
+          "40010202/57": "../../assets/muvluv/audio/voice/8e419d5601c99314c9d9c6df41f6d8b9.ogg",
+          "40010202/58": "../../assets/muvluv/audio/voice/576562ad2c4d44f4da8883851c00ffab.ogg",
+          "40010202/59": "../../assets/muvluv/audio/voice/257ae4c796b9e8d4690f392b82d08508.ogg",
+          "40010202/60": "../../assets/muvluv/audio/voice/be2935a141d0c6640bc5fabdb3f85eea.ogg",
+          "40010202/61": "../../assets/muvluv/audio/voice/ee0a8bf9cb616e1429390def704ea372.ogg",
+          "40010202/62": "../../assets/muvluv/audio/voice/a538c8b4211557c45a1324a562590d75.ogg",
+          "40010202/63": "../../assets/muvluv/audio/voice/2dfcdf1c67ee6634e956c441c86eaf81.ogg",
+          "40010202/64": "../../assets/muvluv/audio/voice/e2bb2f5b081514c40813c0fd05a32a10.ogg"
+        },
+        "bgvoice": {
+          "40010202/65": "../../assets/muvluv/audio/bgvoice/99654df5c8c9c4c41a4b7ff908fd5bfb.ogg",
+          "40010202/66": "../../assets/muvluv/audio/bgvoice/7d47f8dd54a135e4ca394dabcb350695.ogg"
+        },
+        "se": {
+          "panic": "../../assets/muvluv/audio/se/panic.ogg",
+          "huh": "../../assets/muvluv/audio/se/huh.ogg",
+          "surprise": "../../assets/muvluv/audio/se/surprise.ogg",
+          "sigh": "../../assets/muvluv/audio/se/sigh.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "117303s": {
+          "key": "117303s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/117303s/117303s.json",
+          "atlas": "../../assets/muvluv/spine/117303s/117303s.atlas",
+          "textureBase": "../../assets/muvluv/spine/117303s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "c117303": {
+          "key": "c117303",
+          "kind": "adultSpine",
+          "skeleton": "../../assets/muvluv/spine/c117303/c117303.json",
+          "atlas": "../../assets/muvluv/spine/c117303/c117303.atlas",
+          "textureBase": "../../assets/muvluv/spine/c117303/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {
+        "c117303": "c117303"
+      }
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10009"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "倉庫に閉じ込められてから少し経った頃――\nエヴィの尿意は、我慢の限界に達していた。"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "倉庫に閉じ込められてから少し経った頃――\nエヴィの尿意は、我慢の限界に達していた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "%usernameusernameuserna%、絶対にこっち見ないでよ？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/1"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009",
+            "SoundEffect": "panic"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "EmotionType": 6,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009",
+          "SoundEffect": "panic"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "EmotionType": 6,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "soundEffect",
+      "cue": "panic",
+      "tag": "frame-3"
+    },
+    {
+      "line": 8,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 9,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "<user>、絶対にこっち見ないでよ？",
+      "voice": "40010202/1",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 10,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "大丈夫だ、分かってる。\n絶対にそっちに近づかないし、見たりもしない。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 11,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 12,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "大丈夫だ、分かってる。\n絶対にそっちに近づかないし、見たりもしない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 13,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "本当に？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 14,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-5"
+    },
+    {
+      "line": 15,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 16,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "本当に？",
+      "voice": "40010202/2",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 17,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "本当だって！",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 18,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 19,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "本当だって！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 20,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "何度も確認を取った後、エヴィはペットボトル片手に部屋の隅に向かう。\nちょうど俺のいるところから対角線上に位置する場所だ。"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 21,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 22,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "何度も確認を取った後、エヴィはペットボトル片手に部屋の隅に向かう。\nちょうど俺のいるところから対角線上に位置する場所だ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 23,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そして――"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10009"
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10009"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 24,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 25,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そして――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 26,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んっ……ふぅ……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/3"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "ColorType": 1,
+            "BgmAssetId": "10022"
+          },
+          "Cockpit1": {
+            "MoveImmediately": 0
+          },
+          "Cockpit2": {
+            "MoveImmediately": 0
+          },
+          "Cockpit3": {
+            "MoveImmediately": 0
+          },
+          "Cockpit4": {
+            "MoveImmediately": 0
+          },
+          "Cockpit5": {
+            "MoveImmediately": 0
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "ColorType": 1,
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 27,
+      "type": "bgmStop"
+    },
+    {
+      "line": 28,
+      "type": "bgmPlay",
+      "cue": "10022"
+    },
+    {
+      "line": 29,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 30,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "んっ……ふぅ……",
+      "voice": "40010202/3",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 31,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ホッとしたような吐息と共に、\nその、なかなかこの状況でしか聞かないタイプの水音が聞こえてきた。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 32,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 33,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ホッとしたような吐息と共に、\nその、なかなかこの状況でしか聞かないタイプの水音が聞こえてきた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10
+    },
+    {
+      "line": 34,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（……いや、倉庫が静かだからってのもあるだろうが、\n思ってたより水音が大きくて気まずいな……）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 35,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 36,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（……いや、倉庫が静かだからってのもあるだろうが、\n思ってたより水音が大きくて気まずいな……）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11
+    },
+    {
+      "line": 37,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ひゃっ、えっ、ちょっと！\n%usernameusernameuserna%、耳！　耳塞いで！！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/4"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 38,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 39,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ひゃっ、えっ、ちょっと！\n<user>、耳！　耳塞いで！！",
+      "voice": "40010202/4",
+      "layout": "",
+      "sourceFrameOrder": 12
+    },
+    {
+      "line": 40,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "どうやらエヴィ自身も同じように感じたらしく、\nすぐに羞恥にまみれた声が飛んできた。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 41,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 42,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "どうやらエヴィ自身も同じように感じたらしく、\nすぐに羞恥にまみれた声が飛んできた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 13
+    },
+    {
+      "line": 43,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "わかったよ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 44,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 45,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "わかったよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 14
+    },
+    {
+      "line": 46,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "言われた通りに耳を塞いだはいいものの、\nどうしても微かな水音だけは聞こえてしまう。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 47,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 48,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "言われた通りに耳を塞いだはいいものの、\nどうしても微かな水音だけは聞こえてしまう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 15
+    },
+    {
+      "line": 49,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "うぅ……最悪の事態はなんとか避けられたけど……\nこれもこれで、死ぬほど恥ずかしい……！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/5"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 50,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 51,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "うぅ……最悪の事態はなんとか避けられたけど……\nこれもこれで、死ぬほど恥ずかしい……！",
+      "voice": "40010202/5",
+      "layout": "",
+      "sourceFrameOrder": 16
+    },
+    {
+      "line": 52,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（申し訳なくなってくるが……しかし、それはそれとして……\n今、あのエヴィが、向こうでペットボトルにおしっこしてるんだよな）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 53,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 54,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（申し訳なくなってくるが……しかし、それはそれとして……\n今、あのエヴィが、向こうでペットボトルにおしっこしてるんだよな）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 17
+    },
+    {
+      "line": 55,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "理知的で大人っぽいエヴィが、恥辱に身体を震わせながら、\n密室で音を立てて放尿している。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 56,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 57,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "理知的で大人っぽいエヴィが、恥辱に身体を震わせながら、\n密室で音を立てて放尿している。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 18
+    },
+    {
+      "line": 58,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そう考えると、なんだか昂ってくるものがあり……\n俺の愚息はいつの間にか、天を衝かんばかりに屹立していた。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 59,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 60,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そう考えると、なんだか昂ってくるものがあり……\n俺の愚息はいつの間にか、天を衝かんばかりに屹立していた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19
+    },
+    {
+      "line": 61,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（いやいやいくらなんでも……しかし、この機を逃せば……\n俺は……俺は……！）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 62,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 63,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（いやいやいくらなんでも……しかし、この機を逃せば……\n俺は……俺は……！）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20
+    },
+    {
+      "line": 64,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺は苦悩の果て――音もなくそっと振り向き、\nこちらに背を向けしゃがんで放尿中のエヴィに近寄った。"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 65,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 66,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺は苦悩の果て――音もなくそっと振り向き、\nこちらに背を向けしゃがんで放尿中のエヴィに近寄った。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 21
+    },
+    {
+      "line": 67,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……んんっ……ふ、ふぅ……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/6"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 68,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 69,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……んんっ……ふ、ふぅ……",
+      "voice": "40010202/6",
+      "layout": "",
+      "sourceFrameOrder": 22
+    },
+    {
+      "line": 70,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あー……ほんっと……危なかったぁ……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/7"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 5,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "Type": 5,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 71,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 72,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "あー……ほんっと……危なかったぁ……",
+      "voice": "40010202/7",
+      "layout": "",
+      "sourceFrameOrder": 23
+    },
+    {
+      "line": 73,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ふぅ。もう耳塞がなくてもいいよ。\n終わったから……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/8"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "ColorType": 1,
+            "BgmAssetId": "10022",
+            "SoundEffect": "panic"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "EmotionType": 6,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "ColorType": 1,
+          "BgmAssetId": "10022",
+          "SoundEffect": "panic"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "EmotionType": 6,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 74,
+      "type": "soundEffect",
+      "cue": "panic",
+      "tag": "frame-24"
+    },
+    {
+      "line": 75,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 76,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……ふぅ。もう耳塞がなくてもいいよ。\n終わったから……",
+      "voice": "40010202/8",
+      "layout": "",
+      "sourceFrameOrder": 24
+    },
+    {
+      "line": 77,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "って、%usernameusernameuserna%！？　な、な、なんでこっちに！？\nあっち行ってたはずじゃん！　まさか見てたの！？　何してるわけ！？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/9"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10022",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 2,
+            "ShakeStrength": 40,
+            "ShakeOnce": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10022",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 2,
+            "ShakeStrength": 40,
+            "ShakeOnce": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 78,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-25"
+    },
+    {
+      "line": 79,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 80,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "って、<user>！？　な、な、なんでこっちに！？\nあっち行ってたはずじゃん！　まさか見てたの！？　何してるわけ！？",
+      "voice": "40010202/9",
+      "layout": "",
+      "sourceFrameOrder": 25
+    },
+    {
+      "line": 81,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "エヴィがおしっこしてるって考えたら、\n興奮が止まらなくてな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10022"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10022"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 82,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 83,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "エヴィがおしっこしてるって考えたら、\n興奮が止まらなくてな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 26
+    },
+    {
+      "line": 84,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ！？　へっ……ヘンタイ！　ヘンタイすぎ！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/10"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10022"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 900,
+            "MovePathXs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000,
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 900
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10022"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 900,
+            "MovePathXs": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000,
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 900
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 85,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 86,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "はぁ！？　へっ……ヘンタイ！　ヘンタイすぎ！",
+      "voice": "40010202/10",
+      "layout": "",
+      "sourceFrameOrder": 27
+    },
+    {
+      "line": 87,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "羞恥と驚愕に声を荒らげるエヴィだったが、\n俺の下腹部に視線をやった瞬間、ピタリと固まった。"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 88,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 89,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "羞恥と驚愕に声を荒らげるエヴィだったが、\n俺の下腹部に視線をやった瞬間、ピタリと固まった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 28
+    },
+    {
+      "line": 90,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "う……うわぁ……本当に、ガチガチに勃ってるじゃん……\n私のおしっこで興奮したって、嘘じゃないんだ……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/11"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10022",
+            "SoundEffect": "panic"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "EmotionType": 6,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10022",
+          "SoundEffect": "panic"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "EmotionType": 6,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 91,
+      "type": "soundEffect",
+      "cue": "panic",
+      "tag": "frame-29"
+    },
+    {
+      "line": 92,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 93,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "う……うわぁ……本当に、ガチガチに勃ってるじゃん……\n私のおしっこで興奮したって、嘘じゃないんだ……",
+      "voice": "40010202/11",
+      "layout": "",
+      "sourceFrameOrder": 29
+    },
+    {
+      "line": 94,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ズボンの上からでも、形がハッキリ見えちゃってるよ……\n女の子のトイレを盗み見て勃起なんて、本当に最低……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/12"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10022"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10022"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 95,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 96,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ズボンの上からでも、形がハッキリ見えちゃってるよ……\n女の子のトイレを盗み見て勃起なんて、本当に最低……",
+      "voice": "40010202/12",
+      "layout": "",
+      "sourceFrameOrder": 30
+    },
+    {
+      "line": 97,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10022"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10022"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 98,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 99,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "…………",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 31
+    },
+    {
+      "line": 100,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんで今のを聞いてもっと大きくしてるのかなぁ……！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/13"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10022",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 2,
+            "ShakeStrength": 40,
+            "ShakeOnce": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10022",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 2,
+            "ShakeStrength": 40,
+            "ShakeOnce": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 101,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-32"
+    },
+    {
+      "line": 102,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 103,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "なんで今のを聞いてもっと大きくしてるのかなぁ……！",
+      "voice": "40010202/13",
+      "layout": "",
+      "sourceFrameOrder": 32
+    },
+    {
+      "line": 104,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや、もう今、エヴィそのものに興奮してるから。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10022"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10022"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 105,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 106,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "いや、もう今、エヴィそのものに興奮してるから。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 33
+    },
+    {
+      "line": 107,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……はぁ。仕方ないから、こっち来て。\n私の身体で、解消してあげるから。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/14"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10022",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10022",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 108,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-34"
+    },
+    {
+      "line": 109,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 110,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "……はぁ。仕方ないから、こっち来て。\n私の身体で、解消してあげるから。",
+      "voice": "40010202/14",
+      "layout": "",
+      "sourceFrameOrder": 34
+    },
+    {
+      "line": 111,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "い、いいのか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10022"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10022"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 112,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 113,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "い、いいのか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 35
+    },
+    {
+      "line": 114,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 36,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そんな状態のあなたを放置できないよ。\nさっさと楽にしてあげた方がコスパいいし。",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/15"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10022"
+          },
+          "Character1": {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10022"
+        },
+        "characters": [
+          {
+            "AssetId": "117303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 115,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 116,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "そんな状態のあなたを放置できないよ。\nさっさと楽にしてあげた方がコスパいいし。",
+      "voice": "40010202/15",
+      "layout": "",
+      "sourceFrameOrder": 36
+    },
+    {
+      "line": 117,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 37,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ならば遠慮する必要はない――\n俺はガチガチの陰茎に従って、エヴィの身体を抱き寄せた。"
+          },
+          "Background": {
+            "AssetId": "20090",
+            "BgmAssetId": "10022"
+          }
+        },
+        "background": {
+          "AssetId": "20090",
+          "BgmAssetId": "10022"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 118,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 119,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ならば遠慮する必要はない――\n俺はガチガチの陰茎に従って、エヴィの身体を抱き寄せた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 37
+    },
+    {
+      "line": 120,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 38,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んん……っ、くっ……ふ、くぅぅんっ……！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/16"
+            ],
+            "Speakers": [
+              0
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "ColorType": 1,
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeType": 2,
+            "FadeInDuration": 250,
+            "FadeWaitDuration": 50,
+            "FadeOutDuration": 700,
+            "FadeTiming": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "ColorType": 1,
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeType": 2,
+          "FadeInDuration": 250,
+          "FadeWaitDuration": 50,
+          "FadeOutDuration": 700,
+          "FadeTiming": 0
+        },
+        "characters": [],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 121,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 122,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "んん……っ、くっ……ふ、くぅぅんっ……！",
+      "voice": "40010202/16",
+      "layout": "",
+      "sourceFrameOrder": 38
+    },
+    {
+      "line": 123,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 39,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "エヴィは自らの蜜口にペニスの先端をあてがうと、\nゆっくり腰を降ろし始めた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 124,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 125,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "エヴィは自らの蜜口にペニスの先端をあてがうと、\nゆっくり腰を降ろし始めた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 39
+    },
+    {
+      "line": 126,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 40,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふっ……はぁ……あっ、大きいの、入ったぁっ……！\n%usernameusernameuserna%の……は、はぁ……あぁぁ……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/17"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 127,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 128,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ふっ……はぁ……あっ、大きいの、入ったぁっ……！\n<user>の……は、はぁ……あぁぁ……",
+      "voice": "40010202/17",
+      "layout": "",
+      "sourceFrameOrder": 40
+    },
+    {
+      "line": 129,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 41,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ナカへと侵入した陰茎が、ヌルヌルの膣肉に包まれる。\n眩暈がするような締めつけに思わず喉を鳴らしてしまった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 130,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 131,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ナカへと侵入した陰茎が、ヌルヌルの膣肉に包まれる。\n眩暈がするような締めつけに思わず喉を鳴らしてしまった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 41
+    },
+    {
+      "line": 132,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 42,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ……硬い……ね……本当に興奮してたんだって……\nそれだけで……わかるよ……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/18"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 133,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 134,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "はぁ……硬い……ね……本当に興奮してたんだって……\nそれだけで……わかるよ……",
+      "voice": "40010202/18",
+      "layout": "",
+      "sourceFrameOrder": 42
+    },
+    {
+      "line": 135,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 43,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……待って……もう少しで馴染んできそうだから……\nそしたら……動いても……いいから……ふぅ……ふぅ……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/19"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 136,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 137,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ん……待って……もう少しで馴染んできそうだから……\nそしたら……動いても……いいから……ふぅ……ふぅ……",
+      "voice": "40010202/19",
+      "layout": "",
+      "sourceFrameOrder": 43
+    },
+    {
+      "line": 138,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 44,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こちらのペニスを根元まで咥え込んだエヴィの膣は、\n熱い密液を垂らしながら、輪郭を確認するように肉棒を舐め上げてくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 139,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 140,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "こちらのペニスを根元まで咥え込んだエヴィの膣は、\n熱い密液を垂らしながら、輪郭を確認するように肉棒を舐め上げてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 44
+    },
+    {
+      "line": 141,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 45,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ……はぁ……んんっ……もう……平気そう……\nじゃあ、動く……ね……？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/20"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeOutDuration": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeOutDuration": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 142,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 143,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "はぁ……はぁ……んんっ……もう……平気そう……\nじゃあ、動く……ね……？",
+      "voice": "40010202/20",
+      "layout": "",
+      "sourceFrameOrder": 45
+    },
+    {
+      "line": 144,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 46,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "%usernameusernameuserna%も……\n好きにしていいから……あっ、くぅっ……はぁっ！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/21"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "WaitAnimation": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "WaitAnimation": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 145,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 146,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "<user>も……\n好きにしていいから……あっ、くぅっ……はぁっ！",
+      "voice": "40010202/21",
+      "layout": "",
+      "sourceFrameOrder": 46
+    },
+    {
+      "line": 147,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 47,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "エヴィは後ろ手に自らの重みを支え、\nこちらの動きに合わせて、ゆっくりと腰を動かし始めた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 148,
+      "type": "bgvPlay",
+      "cue": "40010202/65"
+    },
+    {
+      "line": 149,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 150,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "エヴィは後ろ手に自らの重みを支え、\nこちらの動きに合わせて、ゆっくりと腰を動かし始めた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 47
+    },
+    {
+      "line": 151,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 48,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、んんっ……はぁ……はぁ……ふぅ……\nなんだか……ふ……変な感じ……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/22"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 152,
+      "type": "bgvStop"
+    },
+    {
+      "line": 153,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 154,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "あっ、んんっ……はぁ……はぁ……ふぅ……\nなんだか……ふ……変な感じ……",
+      "voice": "40010202/22",
+      "layout": "",
+      "sourceFrameOrder": 48
+    },
+    {
+      "line": 155,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 49,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "さっきまで……恥ずかしくて仕方がなくて……\n早く忘れたかったのに……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/23"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 156,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 157,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "さっきまで……恥ずかしくて仕方がなくて……\n早く忘れたかったのに……",
+      "voice": "40010202/23",
+      "layout": "",
+      "sourceFrameOrder": 49
+    },
+    {
+      "line": 158,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 50,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "今は、もっと恥ずかしくて……\nえっちなことを……んっ、しちゃってる……うんっ！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/24"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 159,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 160,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "今は、もっと恥ずかしくて……\nえっちなことを……んっ、しちゃってる……うんっ！",
+      "voice": "40010202/24",
+      "layout": "",
+      "sourceFrameOrder": 50
+    },
+    {
+      "line": 161,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 51,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こちらが下から突き上げるたびに、エヴィの腰が浮き、\n愛液が絡んだペニスが出入りを繰り返す。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 162,
+      "type": "bgvPlay",
+      "cue": "40010202/65"
+    },
+    {
+      "line": 163,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 164,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "こちらが下から突き上げるたびに、エヴィの腰が浮き、\n愛液が絡んだペニスが出入りを繰り返す。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 51
+    },
+    {
+      "line": 165,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 52,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "しかも……くうぅんっ……ん、ふぅ……ふぅ……はぁ……\nこん、な……倉庫の中で……ふっ、んんっ、あ、あぁぁ……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/25"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 166,
+      "type": "bgvStop"
+    },
+    {
+      "line": 167,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 168,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "しかも……くうぅんっ……ん、ふぅ……ふぅ……はぁ……\nこん、な……倉庫の中で……ふっ、んんっ、あ、あぁぁ……",
+      "voice": "40010202/25",
+      "layout": "",
+      "sourceFrameOrder": 52
+    },
+    {
+      "line": 169,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 53,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "外に……声……漏れてないかな……？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/26"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 170,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 171,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "外に……声……漏れてないかな……？",
+      "voice": "40010202/26",
+      "layout": "",
+      "sourceFrameOrder": 53
+    },
+    {
+      "line": 172,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 54,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ペニスを包む膣肉を快感にわななかせながら、\nエヴィがそんな心配を口にする。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 173,
+      "type": "bgvPlay",
+      "cue": "40010202/65"
+    },
+    {
+      "line": 174,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 175,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ペニスを包む膣肉を快感にわななかせながら、\nエヴィがそんな心配を口にする。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 54
+    },
+    {
+      "line": 176,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 55,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "さっきまでは早く誰かに気付いてほしかったのに、今となっては逆だ。\nそれを指摘すると、エヴィもふっと笑った。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 177,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 178,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "さっきまでは早く誰かに気付いてほしかったのに、今となっては逆だ。\nそれを指摘すると、エヴィもふっと笑った。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 55
+    },
+    {
+      "line": 179,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 56,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……ふふ……おかしいって……はぁ……\n%usernameusernameuserna%も……やっぱり思うよね……？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/27"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 180,
+      "type": "bgvStop"
+    },
+    {
+      "line": 181,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 182,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ん……ふふ……おかしいって……はぁ……\n<user>も……やっぱり思うよね……？",
+      "voice": "40010202/27",
+      "layout": "",
+      "sourceFrameOrder": 56
+    },
+    {
+      "line": 183,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 57,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "本当に……はぁ、今さら、だけど……は、あぁ……\nふぅ……ふぅ……んああぁ……あ、あぁっ……！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/28"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 184,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 185,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "本当に……はぁ、今さら、だけど……は、あぁ……\nふぅ……ふぅ……んああぁ……あ、あぁっ……！",
+      "voice": "40010202/28",
+      "layout": "",
+      "sourceFrameOrder": 57
+    },
+    {
+      "line": 186,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 58,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "会話をしながらも、互いの動きを合わせ、\n身体の一番敏感な部分を濃密に絡ませ合う。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 187,
+      "type": "bgvPlay",
+      "cue": "40010202/65"
+    },
+    {
+      "line": 188,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 189,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "会話をしながらも、互いの動きを合わせ、\n身体の一番敏感な部分を濃密に絡ませ合う。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 58
+    },
+    {
+      "line": 190,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 59,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その度に、先ほどのエヴィの表情を思い出してしまい、\n更に下腹部が大きく膨れ上がるのを感じた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 191,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 192,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その度に、先ほどのエヴィの表情を思い出してしまい、\n更に下腹部が大きく膨れ上がるのを感じた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 59
+    },
+    {
+      "line": 193,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 60,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "え……？　また……おっきくしたの……？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/29"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 194,
+      "type": "bgvStop"
+    },
+    {
+      "line": 195,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 196,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "え……？　また……おっきくしたの……？",
+      "voice": "40010202/29",
+      "layout": "",
+      "sourceFrameOrder": 60
+    },
+    {
+      "line": 197,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 61,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "%usernameusernameuserna%……何がよかったの……？\n今……気持ちいいとこ、締めつけたりした……？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/30"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 198,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 199,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "<user>……何がよかったの……？\n今……気持ちいいとこ、締めつけたりした……？",
+      "voice": "40010202/30",
+      "layout": "",
+      "sourceFrameOrder": 61
+    },
+    {
+      "line": 200,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 62,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "エヴィのその言葉に首を振る。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 201,
+      "type": "bgvPlay",
+      "cue": "40010202/65"
+    },
+    {
+      "line": 202,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 203,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "エヴィのその言葉に首を振る。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 62
+    },
+    {
+      "line": 204,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 63,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そして素直に、おしっこを我慢しているエヴィが可愛くて、\nそれを思い出していたと伝えた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 205,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 206,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そして素直に、おしっこを我慢しているエヴィが可愛くて、\nそれを思い出していたと伝えた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 63
+    },
+    {
+      "line": 207,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 64,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "えっ、ええぇ……？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/31"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 208,
+      "type": "bgvStop"
+    },
+    {
+      "line": 209,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 210,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "えっ、ええぇ……？",
+      "voice": "40010202/31",
+      "layout": "",
+      "sourceFrameOrder": 64
+    },
+    {
+      "line": 211,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 65,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その瞬間、きゅっと蜜口に力が入り、\nエヴィにペニスを強く締めつけられた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 212,
+      "type": "bgvPlay",
+      "cue": "40010202/65"
+    },
+    {
+      "line": 213,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 214,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その瞬間、きゅっと蜜口に力が入り、\nエヴィにペニスを強く締めつけられた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 65
+    },
+    {
+      "line": 215,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 66,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ！　やっ、ち、違うの！　違うからね……？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/32"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 216,
+      "type": "bgvStop"
+    },
+    {
+      "line": 217,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 218,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "あっ！　やっ、ち、違うの！　違うからね……？",
+      "voice": "40010202/32",
+      "layout": "",
+      "sourceFrameOrder": 66
+    },
+    {
+      "line": 219,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 67,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んっ……今のは、%usernameusernameuserna%が変なこと言うから……\nビックリして……勝手に締め付けちゃっただけで……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/33"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 220,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 221,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "んっ……今のは、<user>が変なこと言うから……\nビックリして……勝手に締め付けちゃっただけで……",
+      "voice": "40010202/33",
+      "layout": "",
+      "sourceFrameOrder": 67
+    },
+    {
+      "line": 222,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 68,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "更に顔を赤くさせて、慌て出すエヴィ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 223,
+      "type": "bgvPlay",
+      "cue": "40010202/65"
+    },
+    {
+      "line": 224,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 225,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "更に顔を赤くさせて、慌て出すエヴィ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 68
+    },
+    {
+      "line": 226,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 69,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その様子がまた可愛らしくて、その身体を引き寄せ、\n下から強く突き上げ始める。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 227,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 228,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その様子がまた可愛らしくて、その身体を引き寄せ、\n下から強く突き上げ始める。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 69
+    },
+    {
+      "line": 229,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 70,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んああぁっ！　%usernameusernameuserna%、待っ……！？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/34"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 230,
+      "type": "bgvStop"
+    },
+    {
+      "line": 231,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 232,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "んああぁっ！　<user>、待っ……！？",
+      "voice": "40010202/34",
+      "layout": "",
+      "sourceFrameOrder": 70
+    },
+    {
+      "line": 233,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 71,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふあっ、あっ……あああっ……そんなにっ……！\nいきなり強く……ナカ、ごしごしされたら……あ、んあぁっ！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/35"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 234,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 235,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ふあっ、あっ……あああっ……そんなにっ……！\nいきなり強く……ナカ、ごしごしされたら……あ、んあぁっ！",
+      "voice": "40010202/35",
+      "layout": "",
+      "sourceFrameOrder": 71
+    },
+    {
+      "line": 236,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 72,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "途端にエヴィの内腿が震え出し、ペニスを締め付ける膣肉が\n小刻みに痙攣し始めた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 237,
+      "type": "bgvPlay",
+      "cue": "40010202/65"
+    },
+    {
+      "line": 238,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 239,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "途端にエヴィの内腿が震え出し、ペニスを締め付ける膣肉が\n小刻みに痙攣し始めた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 72
+    },
+    {
+      "line": 240,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 73,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その心地よい感覚を受け止めながら、\n下から腰を揺らせば、エヴィの身体が驚くほど跳ね上がる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 241,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 242,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その心地よい感覚を受け止めながら、\n下から腰を揺らせば、エヴィの身体が驚くほど跳ね上がる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 73
+    },
+    {
+      "line": 243,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 74,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んあっ……はっ、ああぁ……そこ、ゴリゴリしないでっ！\nふ、ん、ああ、あぁ……はああぁんっ……！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/36"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 244,
+      "type": "bgvStop"
+    },
+    {
+      "line": 245,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 246,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "んあっ……はっ、ああぁ……そこ、ゴリゴリしないでっ！\nふ、ん、ああ、あぁ……はああぁんっ……！",
+      "voice": "40010202/36",
+      "layout": "",
+      "sourceFrameOrder": 74
+    },
+    {
+      "line": 247,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 75,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "身体の奥が……きゅうってして……ああぁぁ……！\n気持ちよくて……変になるから……ふ、あ、ああぁっ……！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/37"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 248,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 249,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "身体の奥が……きゅうってして……ああぁぁ……！\n気持ちよくて……変になるから……ふ、あ、ああぁっ……！",
+      "voice": "40010202/37",
+      "layout": "",
+      "sourceFrameOrder": 75
+    },
+    {
+      "line": 250,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 76,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "奥を突かれるたび、汗の珠を散らしながら、\nエヴィが濡れた吐息を途切れ途切れの声と共に漏らす。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 251,
+      "type": "bgvPlay",
+      "cue": "40010202/65"
+    },
+    {
+      "line": 252,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 253,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "奥を突かれるたび、汗の珠を散らしながら、\nエヴィが濡れた吐息を途切れ途切れの声と共に漏らす。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 76
+    },
+    {
+      "line": 254,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 77,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "は……あ、あああぁ……そこ……ん……いい……！\nいいよ……%usernameusernameuserna%……！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/38"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 255,
+      "type": "bgvStop"
+    },
+    {
+      "line": 256,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 257,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "は……あ、あああぁ……そこ……ん……いい……！\nいいよ……<user>……！",
+      "voice": "40010202/38",
+      "layout": "",
+      "sourceFrameOrder": 77
+    },
+    {
+      "line": 258,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 78,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "くうううぅん……は、はぁ……んん……よすぎて……\n腰が……あ……止まらなくなる……あ、ああぁ……！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/39"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 259,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 260,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "くうううぅん……は、はぁ……んん……よすぎて……\n腰が……あ……止まらなくなる……あ、ああぁ……！",
+      "voice": "40010202/39",
+      "layout": "",
+      "sourceFrameOrder": 78
+    },
+    {
+      "line": 261,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 79,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああぁ……%usernameusernameuserna%……\n%usernameusernameuserna%……んっ、ふぅ……は、はぁ……！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/40"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 262,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 263,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ああぁ……<user>……\n<user>……んっ、ふぅ……は、はぁ……！",
+      "voice": "40010202/40",
+      "layout": "",
+      "sourceFrameOrder": 79
+    },
+    {
+      "line": 264,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 80,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "たまらなそうに柔らかな肢体をくねらせるエヴィ。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 265,
+      "type": "bgvPlay",
+      "cue": "40010202/65"
+    },
+    {
+      "line": 266,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 267,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "たまらなそうに柔らかな肢体をくねらせるエヴィ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 80
+    },
+    {
+      "line": 268,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 81,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その恥骨を擦り上げるような動きが煽情的で、\n更にこちらも煽られてしまい、ペニスが硬度を増していく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/65",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/65",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 269,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 270,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その恥骨を擦り上げるような動きが煽情的で、\n更にこちらも煽られてしまい、ペニスが硬度を増していく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 81
+    },
+    {
+      "line": 271,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 82,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ……は、はぁ……んんっ、%usernameusernameuserna%……\nもっともっと……そこ、して……くっ……うぅんっ！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/41"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 272,
+      "type": "bgvStop"
+    },
+    {
+      "line": 273,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 274,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ああ……は、はぁ……んんっ、<user>……\nもっともっと……そこ、して……くっ……うぅんっ！",
+      "voice": "40010202/41",
+      "layout": "",
+      "sourceFrameOrder": 82
+    },
+    {
+      "line": 275,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 83,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "奥の方……かき混ぜられると、頭の中が……\n真っ白になって……すごいの……あっ、あぁっ！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/42"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 276,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 277,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "奥の方……かき混ぜられると、頭の中が……\n真っ白になって……すごいの……あっ、あぁっ！",
+      "voice": "40010202/42",
+      "layout": "",
+      "sourceFrameOrder": 83
+    },
+    {
+      "line": 278,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 84,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "も、もう……やぁっ……何も考えられないっ……！\n気持ちいいのが、ずっと止まらなくてっ……！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/43"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 279,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 280,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "も、もう……やぁっ……何も考えられないっ……！\n気持ちいいのが、ずっと止まらなくてっ……！",
+      "voice": "40010202/43",
+      "layout": "",
+      "sourceFrameOrder": 84
+    },
+    {
+      "line": 281,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 85,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、んあああ……はぁ……ああぁあ……お腹の中……\nぐちゃぐちゃにかき混ぜられて……変になるっ……！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/44"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 282,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 283,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "あっ、んあああ……はぁ……ああぁあ……お腹の中……\nぐちゃぐちゃにかき混ぜられて……変になるっ……！",
+      "voice": "40010202/44",
+      "layout": "",
+      "sourceFrameOrder": 85
+    },
+    {
+      "line": 284,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 86,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "次第に重くなる陰嚢に限界が近いことを感じ、\n俺はいよいよエヴィの最奥を執拗に擦り上げ始める。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/66",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/66",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 285,
+      "type": "bgvPlay",
+      "cue": "40010202/66"
+    },
+    {
+      "line": 286,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 287,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "次第に重くなる陰嚢に限界が近いことを感じ、\n俺はいよいよエヴィの最奥を執拗に擦り上げ始める。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 86
+    },
+    {
+      "line": 288,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 87,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んんぅ……うう……あ、あぁっ！　ああぁ……いいっ！\nいいよぉ……%usernameusernameuserna%……あぁあっ！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/45"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 289,
+      "type": "bgvStop"
+    },
+    {
+      "line": 290,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 291,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "んんぅ……うう……あ、あぁっ！　ああぁ……いいっ！\nいいよぉ……<user>……あぁあっ！",
+      "voice": "40010202/45",
+      "layout": "",
+      "sourceFrameOrder": 87
+    },
+    {
+      "line": 292,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 88,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "も……そろそろ……きちゃうかも……っ！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/46"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 293,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 294,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "も……そろそろ……きちゃうかも……っ！",
+      "voice": "40010202/46",
+      "layout": "",
+      "sourceFrameOrder": 88
+    },
+    {
+      "line": 295,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 89,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "さっきからずっと……ゾクゾクする感覚が……！\nお腹の奥で……ずっと止まらなくてぇ……ふ、ふ、あぁ……！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/47"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 296,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 297,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "さっきからずっと……ゾクゾクする感覚が……！\nお腹の奥で……ずっと止まらなくてぇ……ふ、ふ、あぁ……！",
+      "voice": "40010202/47",
+      "layout": "",
+      "sourceFrameOrder": 89
+    },
+    {
+      "line": 298,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 90,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ……本当に……！　もう……きちゃう……っ！\nすごいの……きちゃうよ……！　ふ、んん……ああぁ……っ！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/48"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 299,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 300,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ああ……本当に……！　もう……きちゃう……っ！\nすごいの……きちゃうよ……！　ふ、んん……ああぁ……っ！",
+      "voice": "40010202/48",
+      "layout": "",
+      "sourceFrameOrder": 90
+    },
+    {
+      "line": 301,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 91,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "肌と肌を打ち付け合う音が間断なく暗い倉庫に響き、\n交わりが激しさを増すたびに、エヴィの膣内が蠢動を繰り返す。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/66",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/66",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 302,
+      "type": "bgvPlay",
+      "cue": "40010202/66"
+    },
+    {
+      "line": 303,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 304,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "肌と肌を打ち付け合う音が間断なく暗い倉庫に響き、\n交わりが激しさを増すたびに、エヴィの膣内が蠢動を繰り返す。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 91
+    },
+    {
+      "line": 305,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 92,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "下腹部の奥から、マグマのように滾る欲望がせり上がってくる。\nそれを感じながら、俺は必死に腰を振ってスパートをかけた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/66",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/66",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 306,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 307,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "下腹部の奥から、マグマのように滾る欲望がせり上がってくる。\nそれを感じながら、俺は必死に腰を振ってスパートをかけた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 92
+    },
+    {
+      "line": 308,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 93,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ、んあっ、はふっ、気持ちいっ、くぅん、あっ、ああっ！\nああぁっ、ふっ……くううぅぅん！　あ、んあ、ああぁっ！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/49"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 309,
+      "type": "bgvStop"
+    },
+    {
+      "line": 310,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 311,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "あっ、んあっ、はふっ、気持ちいっ、くぅん、あっ、ああっ！\nああぁっ、ふっ……くううぅぅん！　あ、んあ、ああぁっ！",
+      "voice": "40010202/49",
+      "layout": "",
+      "sourceFrameOrder": 93
+    },
+    {
+      "line": 312,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 94,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "やぁぁ……く、くるっ！　もっ……本当に……くる！\nふかいの……きちゃうよ、%usernameusernameuserna%……っ！！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/50"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 313,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 314,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "やぁぁ……く、くるっ！　もっ……本当に……くる！\nふかいの……きちゃうよ、<user>……っ！！",
+      "voice": "40010202/50",
+      "layout": "",
+      "sourceFrameOrder": 94
+    },
+    {
+      "line": 315,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 95,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "おくっ！　おくが……ぁっ、あ、んああぁん……っ！\nああぁん、ふぁっ、んあっ、あっ、あぁっ、あ、あああぁっ！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/51"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 316,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 317,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "おくっ！　おくが……ぁっ、あ、んああぁん……っ！\nああぁん、ふぁっ、んあっ、あっ、あぁっ、あ、あああぁっ！",
+      "voice": "40010202/51",
+      "layout": "",
+      "sourceFrameOrder": 95
+    },
+    {
+      "line": 318,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 96,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "イク！！　もうイクっ！！　%usernameusernameuserna%っ！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/52"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 319,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 320,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "イク！！　もうイクっ！！　<user>っ！",
+      "voice": "40010202/52",
+      "layout": "",
+      "sourceFrameOrder": 96
+    },
+    {
+      "line": 321,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 97,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "やああぁぁっ！　あ、あっ、ああぁあ、んああぁ、ふぁっ！\nあっ、んああぁぁ、あっ、ふぁっ、あううっっ！！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/53"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 322,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 323,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "やああぁぁっ！　あ、あっ、ああぁあ、んああぁ、ふぁっ！\nあっ、んああぁぁ、あっ、ふぁっ、あううっっ！！",
+      "voice": "40010202/53",
+      "layout": "",
+      "sourceFrameOrder": 97
+    },
+    {
+      "line": 324,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 98,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その時、エヴィの膣奥が激しい痙攣とともに、\nこれまでにないほどこちらのモノを締め付けて――"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "VoiceAssetId": "40010202/66",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "VoiceAssetId": "40010202/66",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 325,
+      "type": "bgvPlay",
+      "cue": "40010202/66"
+    },
+    {
+      "line": 326,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 327,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その時、エヴィの膣奥が激しい痙攣とともに、\nこれまでにないほどこちらのモノを締め付けて――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 98
+    },
+    {
+      "line": 328,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 99,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んあっ……あああああぁぁぁぁ――っ！！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/54"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 329,
+      "type": "bgvStop"
+    },
+    {
+      "line": 330,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 331,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "んあっ……あああああぁぁぁぁ――っ！！",
+      "voice": "40010202/54",
+      "layout": "",
+      "sourceFrameOrder": 99
+    },
+    {
+      "line": 332,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 100,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "FadeType": 1,
+            "FadeWaitDurationBefore": 2500,
+            "FadeFlashCount": 3,
+            "FadeFlashDuration": 50,
+            "FadeInDuration": 1000,
+            "FadeWaitDuration": 1200,
+            "FadeOutDuration": -1,
+            "FadeTiming": 1
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "FadeType": 1,
+          "FadeWaitDurationBefore": 2500,
+          "FadeFlashCount": 3,
+          "FadeFlashDuration": 50,
+          "FadeInDuration": 1000,
+          "FadeWaitDuration": 1200,
+          "FadeOutDuration": -1,
+          "FadeTiming": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 333,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 101,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "絶頂を迎え、強く収縮するエヴィの膣内に、\nこちらもたまらず、大量の精液をびゅるびゅると吐き出した。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5,
+            "FadeType": 1,
+            "FadeOutDuration": 2000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5,
+          "FadeType": 1,
+          "FadeOutDuration": 2000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 334,
+      "type": "bgmStop"
+    },
+    {
+      "line": 335,
+      "type": "bgmPlay",
+      "cue": "10014"
+    },
+    {
+      "line": 336,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 337,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "絶頂を迎え、強く収縮するエヴィの膣内に、\nこちらもたまらず、大量の精液をびゅるびゅると吐き出した。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 101
+    },
+    {
+      "line": 338,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 102,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "は、はぁ……っ、ああぁ……はぁ……\nふ……ふう……んんっ……ふぅ……ふぅ……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/55"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 339,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 340,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "は、はぁ……っ、ああぁ……はぁ……\nふ……ふう……んんっ……ふぅ……ふぅ……",
+      "voice": "40010202/55",
+      "layout": "",
+      "sourceFrameOrder": 102
+    },
+    {
+      "line": 341,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 103,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "最後の一滴まで注ぎ込むと、エヴィは全身を余韻で震わせ、\n脱力して寄りかかってくる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 342,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 343,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "最後の一滴まで注ぎ込むと、エヴィは全身を余韻で震わせ、\n脱力して寄りかかってくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 103
+    },
+    {
+      "line": 344,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 104,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んっ……くううぅぅん……あぁ……たくさん、出たね……\nおなかのナカ……%usernameusernameuserna%のであつい……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/56"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 345,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 346,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "んっ……くううぅぅん……あぁ……たくさん、出たね……\nおなかのナカ……<user>のであつい……",
+      "voice": "40010202/56",
+      "layout": "",
+      "sourceFrameOrder": 104
+    },
+    {
+      "line": 347,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 105,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……%usernameusernameuserna%……全部……出した……？\nもう……大丈夫そう……？　ふ、はぁ……はぁ……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/57"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 348,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 349,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ん……<user>……全部……出した……？\nもう……大丈夫そう……？　ふ、はぁ……はぁ……",
+      "voice": "40010202/57",
+      "layout": "",
+      "sourceFrameOrder": 105
+    },
+    {
+      "line": 350,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 106,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "エヴィは熱い吐息を零しながらうっとりと目を細める。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 351,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 352,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "エヴィは熱い吐息を零しながらうっとりと目を細める。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 106
+    },
+    {
+      "line": 353,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 107,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "付き合ってもらってすまなかったなと口にすると、\nエヴィはこちらに身を預けたまま、ゆったりと首を横に振る。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 354,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 355,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "付き合ってもらってすまなかったなと口にすると、\nエヴィはこちらに身を預けたまま、ゆったりと首を横に振る。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 107
+    },
+    {
+      "line": 356,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 108,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……いいよ……私も気持ちよかったし……\nそれにあのままじゃ、ドアが開いても外に出られなかったでしょ？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/58"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 357,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 358,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ん……いいよ……私も気持ちよかったし……\nそれにあのままじゃ、ドアが開いても外に出られなかったでしょ？",
+      "voice": "40010202/58",
+      "layout": "",
+      "sourceFrameOrder": 108
+    },
+    {
+      "line": 359,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 109,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふふ……%usernameusernameuserna%の、すごく硬かったし。\nだから――",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/59"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 360,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 361,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ふふ……<user>の、すごく硬かったし。\nだから――",
+      "voice": "40010202/59",
+      "layout": "",
+      "sourceFrameOrder": 109
+    },
+    {
+      "line": 362,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 110,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あっ…………",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/60"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 363,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 364,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "あっ…………",
+      "voice": "40010202/60",
+      "layout": "",
+      "sourceFrameOrder": 110
+    },
+    {
+      "line": 365,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 111,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そこでエヴィが、突然言葉を切った。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 366,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 367,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そこでエヴィが、突然言葉を切った。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 111
+    },
+    {
+      "line": 368,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 112,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もじもじするその動作には見覚えがあり――"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 369,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 370,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "もじもじするその動作には見覚えがあり――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 112
+    },
+    {
+      "line": 371,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 113,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ご、ごめん%usernameusernameuserna%……\nちょっと、その、えっと……まだ残ってたみたいで……",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/61"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 372,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 373,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "ご、ごめん<user>……\nちょっと、その、えっと……まだ残ってたみたいで……",
+      "voice": "40010202/61",
+      "layout": "",
+      "sourceFrameOrder": 113
+    },
+    {
+      "line": 374,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 114,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "え？　なんで身体を固定するの？\nちょ、ちょっと！？",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/62"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 375,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 376,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "え？　なんで身体を固定するの？\nちょ、ちょっと！？",
+      "voice": "40010202/62",
+      "layout": "",
+      "sourceFrameOrder": 114
+    },
+    {
+      "line": 377,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 115,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "興奮のまま、俺はエヴィの恥ずかしい姿をもう一度見たいと告げる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 378,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 379,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "興奮のまま、俺はエヴィの恥ずかしい姿をもう一度見たいと告げる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 115
+    },
+    {
+      "line": 380,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 116,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "本気で言ってるの！？　へ、ヘンタイ！　いい加減にして！\n性癖おかしいってば！　ねえ離して！　もう、出ちゃうって――",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/63"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 381,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 382,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "本気で言ってるの！？　へ、ヘンタイ！　いい加減にして！\n性癖おかしいってば！　ねえ離して！　もう、出ちゃうって――",
+      "voice": "40010202/63",
+      "layout": "",
+      "sourceFrameOrder": 116
+    },
+    {
+      "line": 383,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 117,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――あ、あ、あああああああああああっ！！",
+            "SpeakerName": "エヴィ",
+            "TeamName": "<color=#b6e5cc>トレブルクインテット</color>",
+            "VoiceAssetIds": [
+              "40010202/64"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "117303s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "c117303",
+            "BgmAssetId": "10014",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "c117303",
+          "BgmAssetId": "10014",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 384,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 385,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "エヴィ",
+      "text": "――あ、あ、あああああああああああっ！！",
+      "voice": "40010202/64",
+      "layout": "",
+      "sourceFrameOrder": 117
+    },
+    {
+      "line": 386,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 118,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……その後しばらくして外にいた運営委員が気づき、\n扉を開けてくれたものの……"
+          },
+          "Background": {
+            "AssetId": "20082",
+            "ColorType": 1,
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "AssetId": "20082",
+          "ColorType": 1,
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 387,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 388,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "……その後しばらくして外にいた運営委員が気づき、\n扉を開けてくれたものの……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 118
+    },
+    {
+      "line": 389,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 119,
+        "sceneId": 40012002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "エヴィの機嫌を直すためには、大変な労力がかかるのだった――\n後悔は、ない。"
+          },
+          "Background": {
+            "AssetId": "20082",
+            "BgmAssetId": "10014"
+          }
+        },
+        "background": {
+          "AssetId": "20082",
+          "BgmAssetId": "10014"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 390,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 391,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "エヴィの機嫌を直すためには、大変な労力がかかるのだった――\n後悔は、ない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 119
+    },
+    {
+      "line": 392,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "availability": "playable",
+    "source": "原始bin",
+    "sourceSha256": "dc4699c8fca870668f4c091c1df3ef4ff84001ab732e3411aabecb12b87f9792",
+    "sourceFrameCount": 119,
+    "masterVersion": "1794900888_1794900887",
+    "branchGraph": {
+      "occurrences": 0,
+      "branchMasterIds": [],
+      "uniqueBranchMasterIds": []
+    }
+  }
+}

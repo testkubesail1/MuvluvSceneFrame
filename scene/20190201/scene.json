@@ -43,6 +43,7 @@
           "c117301/Confused": "../../assets/muvluv/audio/voice/4ef3ad10487bd3546bd7e24d361c6539.ogg",
           "c117301/CallOut": "../../assets/muvluv/audio/voice/048412f5949e4d54c8b7ee4216cd036a.ogg",
           "c116301/Laugh": "../../assets/muvluv/audio/voice/ac3b73e359ef86f43b722240319d703c.ogg",
+          "c117301/Pleasure_2": "../../assets/muvluv/audio/voice/159c55c2d5e60884493058c68ceb3a25.ogg",
           "c119301/Confused": "../../assets/muvluv/audio/voice/48b911cc9d96e7e48a87530cb1c1df4b.ogg",
           "c116301/Suggesting": "../../assets/muvluv/audio/voice/c08795c535d6d824a87f5b076c750f8f.ogg",
           "c117301/Hesitation": "../../assets/muvluv/audio/voice/8ed7233bf8e9e80419638cc34ea08354.ogg",
@@ -3118,11 +3119,11 @@
     },
     {
       "line": 138,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "まあ、私もお腹空いて買い食いした時に、ＬＯＣの生徒ならって、\nちょっとサービスしてもらったかな。",
-      "voice": "",
+      "voice": "c117301/Pleasure_2",
       "layout": "",
       "sourceFrameOrder": 38
     },

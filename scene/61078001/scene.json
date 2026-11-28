@@ -1,0 +1,1879 @@
+{
+  "id": "61078001",
+  "title": "浴衣姿の理由",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "61078001",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-30322.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-30322.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-30322.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-30322.png",
+      "backgrounds": {
+        "30322": "../../assets/muvluv/backgrounds/background-30322.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10002": "../../assets/muvluv/audio/bgm/10002.ogg"
+        },
+        "voice": {
+          "c143301/Special": "../../assets/muvluv/audio/voice/9ac2d97833e7f00488f2b7ae56e92224.ogg",
+          "c143301/Pleasure_2": "../../assets/muvluv/audio/voice/59341c4ab92accd47af2c1ea9160c5f6.ogg"
+        },
+        "bgvoice": {},
+        "se": {
+          "huh": "../../assets/muvluv/audio/se/huh.ogg",
+          "sigh": "../../assets/muvluv/audio/se/sigh.ogg",
+          "surprise": "../../assets/muvluv/audio/se/surprise.ogg",
+          "laugh": "../../assets/muvluv/audio/se/laugh.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "143302s": {
+          "key": "143302s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/143302s/143302s.json",
+          "atlas": "../../assets/muvluv/spine/143302s/143302s.atlas",
+          "textureBase": "../../assets/muvluv/spine/143302s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {}
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10002"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "教室のドアを開けると、そこには予想外の姿のオルガがいた。"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "教室のドアを開けると、そこには予想外の姿のオルガがいた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "えーと……オルガ、だよな？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 8,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "えーと……オルガ、だよな？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 9,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "%usernameusernameuserna%ですか。はい、そうですが。",
+            "SpeakerName": "オルガ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "143302s"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 400,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11100,
+              -11000
+            ],
+            "MovePathDuration": 400
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 400,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11100,
+              -11000
+            ],
+            "MovePathDuration": 400
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 10,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 11,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "オルガ",
+      "text": "<user>ですか。はい、そうですが。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 12,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その、ここは教室だよな？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 13,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 14,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "その、ここは教室だよな？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 15,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "当たり前でしょう。",
+            "SpeakerName": "オルガ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "143302s"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 16,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-6"
+    },
+    {
+      "line": 17,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 18,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "オルガ",
+      "text": "当たり前でしょう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 19,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "どうやら場所は間違いないらしい。しかしそうなると、\nどうしてオルガは浴衣姿なんだろうか……"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 20,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 21,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "どうやら場所は間違いないらしい。しかしそうなると、\nどうしてオルガは浴衣姿なんだろうか……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 22,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 61078001,
+        "branchId": 6121901,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……なんですか、人をジロジロと見て。不躾ですよ。",
+            "SpeakerName": "オルガ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "143302s"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 600,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 600,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 600,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 600,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 23,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 24,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "オルガ",
+      "text": "……なんですか、人をジロジロと見て。不躾ですよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 25,
+      "type": "choice",
+      "branchMasterId": 6121901,
+      "branchType": 3,
+      "requiresSelection": false,
+      "sourceFrameOrder": 8,
+      "options": [
+        {
+          "id": 61219011,
+          "text": "なぜ浴衣姿なのか聞く",
+          "isSelectSuccess": true,
+          "sceneBranchSelectAffectionMasterId": 1463022
+        },
+        {
+          "id": 61219012,
+          "text": "すまないと謝る",
+          "isSelectSuccess": false,
+          "sceneBranchSelectAffectionMasterId": 1463021
+        }
+      ]
+    },
+    {
+      "line": 26,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219012,
+        "configuration": {
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 600,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 600,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 600,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 600,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 27,
+      "type": "bgmPlay",
+      "cue": "10002",
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 28,
+      "type": "bgvStop",
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 29,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219012,
+        "configuration": {
+          "Phrase": {
+            "Text": "す、すまん……ちょっと教室に似合わない格好だなと思って……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 30,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 31,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "す、すまん……ちょっと教室に似合わない格好だなと思って……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 32,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219012,
+        "configuration": {
+          "Phrase": {
+            "Text": "似合わない、と言いましたか……？",
+            "SpeakerName": "オルガ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "c143301/Special"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "143302s"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 33,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 34,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "オルガ",
+      "text": "似合わない、と言いましたか……？",
+      "voice": "c143301/Special",
+      "layout": "",
+      "sourceFrameOrder": 11,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 35,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219012,
+        "configuration": {
+          "Phrase": {
+            "Text": "オルガの静かな口調から明らかな怒気を感じ、少々怯んでしまう。"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 36,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 37,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "オルガの静かな口調から明らかな怒気を感じ、少々怯んでしまう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 12,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 38,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219012,
+        "configuration": {
+          "Phrase": {
+            "Text": "（何か地雷を踏みぬいたか……？）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 39,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 40,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（何か地雷を踏みぬいたか……？）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 13,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 41,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219012,
+        "configuration": {
+          "Phrase": {
+            "Text": "い、いや！　よく似合ってる！\nただ、その格好で教室にいるのを不思議に思っただけだ！",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 42,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 43,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "い、いや！　よく似合ってる！\nただ、その格好で教室にいるのを不思議に思っただけだ！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 14,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 44,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219012,
+        "configuration": {
+          "Phrase": {
+            "Text": "……そうですか、まあそれならいいでしょう。\nちなみに、教室には少し寄っただけですから。",
+            "SpeakerName": "オルガ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "c143301/Special"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "143302s"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 45,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-15",
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 46,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 47,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "オルガ",
+      "text": "……そうですか、まあそれならいいでしょう。\nちなみに、教室には少し寄っただけですから。",
+      "voice": "c143301/Special",
+      "layout": "",
+      "sourceFrameOrder": 15,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 48,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219012,
+        "configuration": {
+          "Phrase": {
+            "Text": "そ、そうか……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 49,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 50,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "そ、そうか……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 51,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219012,
+        "configuration": {
+          "Phrase": {
+            "Text": "結局どうして浴衣姿なんだろうと疑問には思うも、\n先ほどのオルガの迫力もあって、聞くことのできない俺なのだった。"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 52,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 53,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "結局どうして浴衣姿なんだろうと疑問には思うも、\n先ほどのオルガの迫力もあって、聞くことのできない俺なのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 17,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219012
+    },
+    {
+      "line": 54,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219011,
+        "configuration": {
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 600,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 600,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 600,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 600,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 55,
+      "type": "bgmPlay",
+      "cue": "10002",
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 56,
+      "type": "bgvStop",
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 57,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219011,
+        "configuration": {
+          "Phrase": {
+            "Text": "なぁ、似合ってはいるんだが、どうして浴衣なんて着てるんだ？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 58,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 59,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "なぁ、似合ってはいるんだが、どうして浴衣なんて着てるんだ？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 60,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219011,
+        "configuration": {
+          "Phrase": {
+            "Text": "……そうですか、似合っていますか。",
+            "SpeakerName": "オルガ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "143302s"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 61,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 62,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "オルガ",
+      "text": "……そうですか、似合っていますか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 63,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219011,
+        "configuration": {
+          "Phrase": {
+            "Text": "え？　ああ、うん、そう思うが……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 64,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 65,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "え？　ああ、うん、そう思うが……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 21,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 66,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219011,
+        "configuration": {
+          "Phrase": {
+            "Text": "思うが、なんです？　ナージャが似合うと褒めてくれたこの浴衣に、\n何か文句でもあるのですか？",
+            "SpeakerName": "オルガ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "143302s"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 67,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-22",
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 68,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 69,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "オルガ",
+      "text": "思うが、なんです？　ナージャが似合うと褒めてくれたこの浴衣に、\n何か文句でもあるのですか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 22,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 70,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219011,
+        "configuration": {
+          "Phrase": {
+            "Text": "い、いや文句なんてないぞ！\n本当にすごく似合ってると思っただけだ！",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 71,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 72,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "い、いや文句なんてないぞ！\n本当にすごく似合ってると思っただけだ！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 23,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 73,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219011,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふふ、そうでしょう。",
+            "SpeakerName": "オルガ",
+            "TeamName": "<color=#c1a3a3>クラスナ</color>",
+            "VoiceAssetIds": [
+              "c143301/Pleasure_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "143302s"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002",
+            "SoundEffect": "laugh"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002",
+          "SoundEffect": "laugh"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 74,
+      "type": "soundEffect",
+      "cue": "laugh",
+      "tag": "frame-24",
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 75,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 76,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "オルガ",
+      "text": "ふふ、そうでしょう。",
+      "voice": "c143301/Pleasure_2",
+      "layout": "",
+      "sourceFrameOrder": 24,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 77,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219011,
+        "configuration": {
+          "Phrase": {
+            "Text": "どうやらオルガは、ナージャに浴衣姿を褒めてもらったことが嬉しくて、\n浴衣姿で出歩いていたらしい。"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "143302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 78,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 79,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "どうやらオルガは、ナージャに浴衣姿を褒めてもらったことが嬉しくて、\n浴衣姿で出歩いていたらしい。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 80,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 61078001,
+        "branchId": null,
+        "selectedBranchId": 61219011,
+        "configuration": {
+          "Phrase": {
+            "Text": "どことなく浮かれているように見えるオルガを見て、\nなかなか可愛いところもあるんだな、と思う俺なのだった。"
+          },
+          "Background": {
+            "AssetId": "30322",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "30322",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 81,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 82,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "どことなく浮かれているように見えるオルガを見て、\nなかなか可愛いところもあるんだな、と思う俺なのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 26,
+      "branchMasterId": 6121901,
+      "branchSelectionId": 61219011
+    },
+    {
+      "line": 83,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "availability": "playable",
+    "source": "游戏客户端",
+    "sourceSha256": "141110b5540fd3c271eff420cb186adce43696409737191ce19e7a9d96700989",
+    "sourceFrameCount": 26,
+    "masterVersion": "1794900888_1794900887",
+    "branchGraph": {
+      "occurrences": 1,
+      "branchMasterIds": [
+        6121901
+      ],
+      "uniqueBranchMasterIds": [
+        6121901
+      ]
+    }
+  }
+}

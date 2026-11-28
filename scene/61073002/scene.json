@@ -1,0 +1,2407 @@
+{
+  "id": "61073002",
+  "title": "依頼",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "61073002",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-50022.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-50022.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-50022.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-50022.png",
+      "backgrounds": {
+        "50022": "../../assets/muvluv/backgrounds/background-50022.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10042": "../../assets/muvluv/audio/bgm/10042.ogg"
+        },
+        "voice": {
+          "c501302/Happiness_2": "../../assets/muvluv/audio/voice/478bce4e9879364479122ae0a9759423.ogg",
+          "c501303/Surprised_2": "../../assets/muvluv/audio/voice/1df424c9b2ec6444fbe365f8714ece4e.ogg",
+          "c501302/Pleasure_2": "../../assets/muvluv/audio/voice/19383a6cb7f06164194258d609c9f1d5.ogg"
+        },
+        "bgvoice": {},
+        "se": {
+          "gasp": "../../assets/muvluv/audio/se/gasp.ogg",
+          "hush": "../../assets/muvluv/audio/se/hush.ogg",
+          "joy": "../../assets/muvluv/audio/se/joy.ogg",
+          "huh": "../../assets/muvluv/audio/se/huh.ogg",
+          "sigh": "../../assets/muvluv/audio/se/sigh.ogg",
+          "laugh": "../../assets/muvluv/audio/se/laugh.ogg",
+          "grump": "../../assets/muvluv/audio/se/grump.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "501302s": {
+          "key": "501302s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/501302s/501302s.json",
+          "atlas": "../../assets/muvluv/spine/501302s/501302s.atlas",
+          "textureBase": "../../assets/muvluv/spine/501302s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "501303s": {
+          "key": "501303s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/501303s/501303s.json",
+          "atlas": "../../assets/muvluv/spine/501303s/501303s.atlas",
+          "textureBase": "../../assets/muvluv/spine/501303s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {}
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10042"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "よお、珍しいな。こんなところで会うなんて。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "よお、珍しいな。こんなところで会うなんて。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あ、ユウヤだ。\nなにしてるの？",
+            "SpeakerName": "イーニァ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042",
+            "SoundEffect": "gasp"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 9,
+            "FadeInType": 1
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042",
+          "SoundEffect": "gasp"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 9,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "soundEffect",
+      "cue": "gasp",
+      "tag": "frame-3"
+    },
+    {
+      "line": 8,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 9,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "あ、ユウヤだ。\nなにしてるの？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 10,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺はちょっとＭＧのことで%usernameusernameuserna%に\n用事があってな。そっちは？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 11,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 12,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "俺はちょっとＭＧのことで<user>に\n用事があってな。そっちは？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 13,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "四王天会長に話を聞きに来ただけだ。",
+            "SpeakerName": "クリスカ",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501303s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 14,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-5"
+    },
+    {
+      "line": 15,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 16,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "クリスカ",
+      "text": "四王天会長に話を聞きに来ただけだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 17,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "生徒会長に？　一体何の話だ？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 18,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 19,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "生徒会長に？　一体何の話だ？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 20,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いらいをうけにきたの。",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "c501302/Happiness_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042",
+            "SoundEffect": "joy"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 21,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-7"
+    },
+    {
+      "line": 22,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 23,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "いらいをうけにきたの。",
+      "voice": "c501302/Happiness_2",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 24,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……望んで来たわけではないとはいえ、\nここの連中に世話になったことは確かだからな。",
+            "SpeakerName": "クリスカ",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501303s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 25,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 26,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "クリスカ",
+      "text": "……望んで来たわけではないとはいえ、\nここの連中に世話になったことは確かだからな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 27,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 61073002,
+        "branchId": 6120001,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "何か私達に出来ることはないかと、生徒会に聞いてきたところだ。",
+            "SpeakerName": "クリスカ",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501303s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 28,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 29,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "クリスカ",
+      "text": "何か私達に出来ることはないかと、生徒会に聞いてきたところだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 30,
+      "type": "choice",
+      "branchMasterId": 6120001,
+      "branchType": 3,
+      "requiresSelection": false,
+      "sourceFrameOrder": 9,
+      "options": [
+        {
+          "id": 61200011,
+          "text": "依頼内容を聞く",
+          "isSelectSuccess": true,
+          "sceneBranchSelectAffectionMasterId": 5013012
+        },
+        {
+          "id": 61200012,
+          "text": "褒める",
+          "isSelectSuccess": false,
+          "sceneBranchSelectAffectionMasterId": 5013011
+        }
+      ]
+    },
+    {
+      "line": 31,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200012,
+        "configuration": {
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 32,
+      "type": "bgmPlay",
+      "cue": "10042",
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 33,
+      "type": "bgvStop",
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 34,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200012,
+        "configuration": {
+          "Phrase": {
+            "Text": "おお、偉いな。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 35,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 36,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "おお、偉いな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 37,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200012,
+        "configuration": {
+          "Phrase": {
+            "Text": "馬鹿にしているのか？",
+            "SpeakerName": "クリスカ",
+            "VoiceAssetIds": [
+              "c501303/Surprised_2"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501303s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 38,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-12",
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 39,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 40,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "クリスカ",
+      "text": "馬鹿にしているのか？",
+      "voice": "c501303/Surprised_2",
+      "layout": "",
+      "sourceFrameOrder": 12,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 41,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200012,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや、なんでだよ。普通に褒めただけじゃねーか。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 42,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 43,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "いや、なんでだよ。普通に褒めただけじゃねーか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 13,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 44,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200012,
+        "configuration": {
+          "Phrase": {
+            "Text": "貴様はたまに、私たちへの接し方が動物に対する\nそれと近しいときがあるが、嬉しく思ったことはない。",
+            "SpeakerName": "クリスカ",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501303s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 1500,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -11500,
+              -11000
+            ],
+            "MovePathDuration": 1500
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 1500,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -11500,
+              -11000
+            ],
+            "MovePathDuration": 1500
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 45,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-14",
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 46,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 47,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "クリスカ",
+      "text": "貴様はたまに、私たちへの接し方が動物に対する\nそれと近しいときがあるが、嬉しく思ったことはない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 14,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 48,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200012,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんで？　わたしはうれしいよ？\nクリスカ、うれしくない？",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "c501302/Pleasure_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042",
+            "SoundEffect": "laugh"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042",
+          "SoundEffect": "laugh"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 49,
+      "type": "soundEffect",
+      "cue": "laugh",
+      "tag": "frame-15",
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 50,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 51,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "なんで？　わたしはうれしいよ？\nクリスカ、うれしくない？",
+      "voice": "c501302/Pleasure_2",
+      "layout": "",
+      "sourceFrameOrder": 15,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 52,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200012,
+        "configuration": {
+          "Phrase": {
+            "Text": "……受けた恩を返さないのは、祖国の名を汚す。\nそれだけの話だからよ。",
+            "SpeakerName": "クリスカ",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501303s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 53,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-16",
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 54,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 55,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "クリスカ",
+      "text": "……受けた恩を返さないのは、祖国の名を汚す。\nそれだけの話だからよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 56,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200012,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、なるほどな。\nまあお前らしいな。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 57,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 58,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ああ、なるほどな。\nまあお前らしいな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 17,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200012
+    },
+    {
+      "line": 59,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200011,
+        "configuration": {
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 60,
+      "type": "bgmPlay",
+      "cue": "10042",
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 61,
+      "type": "bgvStop",
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 62,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200011,
+        "configuration": {
+          "Phrase": {
+            "Text": "で、どんな依頼を受けてきたんだ？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 63,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 64,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "で、どんな依頼を受けてきたんだ？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 65,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200011,
+        "configuration": {
+          "Phrase": {
+            "Text": "もぎせんするの。",
+            "SpeakerName": "イーニァ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              -2500,
+              -2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              -2500,
+              -2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 66,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 67,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "もぎせんするの。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 68,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200011,
+        "configuration": {
+          "Phrase": {
+            "Text": "……どうやら以前のイーニァの模擬戦の話が広まっているらしくな。\n生徒会への問い合わせも多く、可能ならば相手をして欲しいと頼まれた。",
+            "SpeakerName": "クリスカ",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501303s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042",
+            "SoundEffect": "grump"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 14
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 14
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 69,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-21",
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 70,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 71,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "クリスカ",
+      "text": "……どうやら以前のイーニァの模擬戦の話が広まっているらしくな。\n生徒会への問い合わせも多く、可能ならば相手をして欲しいと頼まれた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 21,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 72,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200011,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、なるほどな。胸を貸して欲しいってことか。\nよかったじゃねぇか。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 73,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 74,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ああ、なるほどな。胸を貸して欲しいってことか。\nよかったじゃねぇか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 22,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 75,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200011,
+        "configuration": {
+          "Phrase": {
+            "Text": "うん！\nいろんなことあそべるの、たのしみ！",
+            "SpeakerName": "イーニァ",
+            "VoiceAssetIds": [
+              "c501302/Happiness_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501302s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042",
+            "SoundEffect": "joy"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 76,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-23",
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 77,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 78,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イーニァ",
+      "text": "うん！\nいろんなことあそべるの、たのしみ！",
+      "voice": "c501302/Happiness_2",
+      "layout": "",
+      "sourceFrameOrder": 23,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 79,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200011,
+        "configuration": {
+          "Phrase": {
+            "Text": "んじゃ、模擬戦の前に一応機体の点検をするから、\n予定が決まったら教えてくれ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 80,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 81,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "んじゃ、模擬戦の前に一応機体の点検をするから、\n予定が決まったら教えてくれ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 24,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 82,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 61073002,
+        "branchId": null,
+        "selectedBranchId": 61200011,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ああ、わかった。",
+            "SpeakerName": "クリスカ",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "501303s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10042",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "EmotionType": 12,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10042",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "501302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "501303s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "EmotionType": 12,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 83,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-25",
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 84,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 85,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "クリスカ",
+      "text": "……ああ、わかった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25,
+      "branchMasterId": 6120001,
+      "branchSelectionId": 61200011
+    },
+    {
+      "line": 86,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "runtime": "Muv-Luv Girls Garden native-frame interpreter with official Spine WebGL 4.2",
+    "availability": "playable",
+    "source": "登录后的 Windows 客户端资源下载",
+    "sourceFrameCount": 25,
+    "branchGraph": {
+      "occurrences": 1,
+      "branchMasterIds": [
+        6120001
+      ],
+      "uniqueBranchMasterIds": [
+        6120001
+      ]
+    }
+  }
+}

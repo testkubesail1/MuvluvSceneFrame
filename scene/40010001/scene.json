@@ -1,0 +1,7918 @@
+{
+  "id": "40010001",
+  "title": "静かな夜に、グラスを交わす",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "40010001",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-30150.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-30150.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-30150.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-30150.png",
+      "backgrounds": {
+        "30150": "../../assets/muvluv/backgrounds/background-30150.png",
+        "20084": "../../assets/muvluv/backgrounds/background-20084.png",
+        "153301": "../../assets/muvluv/backgrounds/memoryBackground-153301.png",
+        "40044": "../../assets/muvluv/backgrounds/background-40044.png",
+        "20014": "../../assets/muvluv/backgrounds/background-20014.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10002": "../../assets/muvluv/audio/bgm/10002.ogg",
+          "10040": "../../assets/muvluv/audio/bgm/10040.ogg",
+          "10011": "../../assets/muvluv/audio/bgm/10011.ogg",
+          "10007": "../../assets/muvluv/audio/bgm/10007.ogg"
+        },
+        "voice": {
+          "40010001/1": "../../assets/muvluv/audio/voice/49a8c5cead42a6b4c81d924158091dae.ogg",
+          "40010001/2": "../../assets/muvluv/audio/voice/040fdf71083137c4eb78c3f15604845e.ogg",
+          "40010001/3": "../../assets/muvluv/audio/voice/319564d85341c2249bd9e8f21a622a66.ogg",
+          "40010001/4": "../../assets/muvluv/audio/voice/5fe6157f01da41f4e8932eb033cf0f3b.ogg",
+          "40010001/5": "../../assets/muvluv/audio/voice/c6ec473922219f5468b8b6f004e76211.ogg",
+          "40010001/6": "../../assets/muvluv/audio/voice/bb5460537476be44e8221c9a8e8870a4.ogg",
+          "40010001/7": "../../assets/muvluv/audio/voice/38abee9fda37c214dac1aca1d89393d4.ogg",
+          "40010001/8": "../../assets/muvluv/audio/voice/5e97d63529b60df478a2a25736510209.ogg",
+          "40010001/9": "../../assets/muvluv/audio/voice/31e5b9ee4a549c743a167165045a20ff.ogg",
+          "40010001/10": "../../assets/muvluv/audio/voice/a4ca7b39f90c8cc429a07300a0790288.ogg",
+          "40010001/11": "../../assets/muvluv/audio/voice/7ceef8ee54c7c904785f7f0009f8459c.ogg",
+          "40010001/12": "../../assets/muvluv/audio/voice/7953d1db20ac77d42af1a54176a69636.ogg",
+          "40010001/13": "../../assets/muvluv/audio/voice/3a20e466ac4d96e4cb3fff5b4cc1b481.ogg",
+          "40010001/14": "../../assets/muvluv/audio/voice/7d7aa1a610757bd4aa58c721e7803d8a.ogg",
+          "40010001/15": "../../assets/muvluv/audio/voice/3c8c07efe2e05644da9621995f2040d7.ogg",
+          "40010001/16": "../../assets/muvluv/audio/voice/7fdaf7143a4a0154cb2830309132e0da.ogg",
+          "40010001/17": "../../assets/muvluv/audio/voice/62e5262077c1dfd48a7b998bf5bf4738.ogg",
+          "40010001/18": "../../assets/muvluv/audio/voice/74e0ffa2d9a00634aa0b94d4c742502a.ogg",
+          "40010001/19": "../../assets/muvluv/audio/voice/92b30247af51ffe4a932ccb0cb2c2357.ogg",
+          "40010001/20": "../../assets/muvluv/audio/voice/2fca8a86972e0104c86edb1ca587742a.ogg",
+          "40010001/21": "../../assets/muvluv/audio/voice/624119350ca64314ebf240575b9218d9.ogg",
+          "40010001/22": "../../assets/muvluv/audio/voice/736fdca94c9e5c0468dc7383400760cf.ogg",
+          "40010001/23": "../../assets/muvluv/audio/voice/0e4f88a195806cd46a330e90984829b9.ogg",
+          "40010001/24": "../../assets/muvluv/audio/voice/95f2fb027c1016f438cc3b917bba827e.ogg",
+          "40010001/25": "../../assets/muvluv/audio/voice/44c0f72f5177d4d4a9f9e2eb3e5a1957.ogg",
+          "40010001/26": "../../assets/muvluv/audio/voice/5f63ff101c358294a9a5421b24d9a5ef.ogg",
+          "40010001/27": "../../assets/muvluv/audio/voice/6e58b86e5deec074d87ca67a30b4c75e.ogg",
+          "40010001/28": "../../assets/muvluv/audio/voice/5ab7807c65e82324e8323c22e699d6b4.ogg",
+          "40010001/29": "../../assets/muvluv/audio/voice/b57833ae2c8177c4b88d7db2ba1ac50a.ogg",
+          "40010001/30": "../../assets/muvluv/audio/voice/52095237f8315bc4ab8ab0a98db4631f.ogg",
+          "40010001/31": "../../assets/muvluv/audio/voice/b6c60b38314c9de4396e1a573b68e05b.ogg",
+          "40010001/32": "../../assets/muvluv/audio/voice/e8e08ddc812c2214b9a0ce134463c486.ogg",
+          "40010001/33": "../../assets/muvluv/audio/voice/3ab2d85f2a5263b41af3094f38b6579f.ogg",
+          "40010001/34": "../../assets/muvluv/audio/voice/1d096ab2dbd82b1489764ceaf8c8e370.ogg",
+          "40010001/35": "../../assets/muvluv/audio/voice/b5a2d7f337c1b964a9e0bdcb594005ff.ogg",
+          "40010001/36": "../../assets/muvluv/audio/voice/051535f2f92d46b48b3a40be309768ff.ogg",
+          "40010001/37": "../../assets/muvluv/audio/voice/4745fd382924e374991491fef9324103.ogg",
+          "40010001/38": "../../assets/muvluv/audio/voice/f718967b9fe4a6c4394553d47cd0cf50.ogg",
+          "40010001/39": "../../assets/muvluv/audio/voice/3c978dde4f87c79498c2f19aa408826c.ogg",
+          "40010001/40": "../../assets/muvluv/audio/voice/91680b9e48cd31b4abccb2c983346c27.ogg",
+          "40010001/41": "../../assets/muvluv/audio/voice/dd2d0a052c3a82644af9eab3506f709b.ogg",
+          "40010001/42": "../../assets/muvluv/audio/voice/d7348510fa033234dbc151040b998b47.ogg",
+          "40010001/43": "../../assets/muvluv/audio/voice/25e2648ca43351a4e9e844e7ac2cf636.ogg",
+          "40010001/44": "../../assets/muvluv/audio/voice/6a2c7f0677cd7954f9054578e94e70ca.ogg",
+          "40010001/45": "../../assets/muvluv/audio/voice/531962bcfc1d9064cb212a6e4b559dd8.ogg",
+          "40010001/46": "../../assets/muvluv/audio/voice/9145645ec3e1f054d81f6fb157a2aa78.ogg",
+          "40010001/47": "../../assets/muvluv/audio/voice/ae4fb45a0571c614ca781f24203bfa51.ogg",
+          "40010001/48": "../../assets/muvluv/audio/voice/7220a97e286648d4789cce61300e4778.ogg",
+          "40010001/49": "../../assets/muvluv/audio/voice/b752585c554adb64b9773c3e9bffb8d7.ogg",
+          "40010001/50": "../../assets/muvluv/audio/voice/b5fb603d6d0cc9e429751109a2db0393.ogg",
+          "40010001/51": "../../assets/muvluv/audio/voice/476995ab40666de4d9eb707dd1ab2f93.ogg"
+        },
+        "bgvoice": {},
+        "se": {
+          "depression": "../../assets/muvluv/audio/se/depression.ogg",
+          "surprise": "../../assets/muvluv/audio/se/surprise.ogg",
+          "huh": "../../assets/muvluv/audio/se/huh.ogg",
+          "sigh": "../../assets/muvluv/audio/se/sigh.ogg",
+          "gasp": "../../assets/muvluv/audio/se/gasp.ogg",
+          "laugh": "../../assets/muvluv/audio/se/laugh.ogg",
+          "grump": "../../assets/muvluv/audio/se/grump.ogg",
+          "rage": "../../assets/muvluv/audio/se/rage.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "n10061": {
+          "key": "n10061",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/n10061/n10061.json",
+          "atlas": "../../assets/muvluv/spine/n10061/n10061.atlas",
+          "textureBase": "../../assets/muvluv/spine/n10061/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "153301s": {
+          "key": "153301s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/153301s/153301s.json",
+          "atlas": "../../assets/muvluv/spine/153301s/153301s.atlas",
+          "textureBase": "../../assets/muvluv/spine/153301s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "153301": {
+          "key": "153301",
+          "kind": "backgroundSpine",
+          "skeleton": "../../assets/muvluv/spine/153301/153301.json",
+          "atlas": "../../assets/muvluv/spine/153301/153301.atlas",
+          "textureBase": "../../assets/muvluv/spine/153301/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {
+        "153301": "153301"
+      }
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10002"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふぅ、ここはこんなもんか。\nあとはこっちの数値のチェックをして、それから――",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": 15000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": 15000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ふぅ、ここはこんなもんか。\nあとはこっちの数値のチェックをして、それから――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（中佐が意識を取り戻し、戦術機に乗れるようになって、やっと\nジャール大隊のガキどもも、戦術機に乗るようになったのはいいが……）",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 8,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "（中佐が意識を取り戻し、戦術機に乗れるようになって、やっと\nジャール大隊のガキどもも、戦術機に乗るようになったのはいいが……）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 9,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "メイズ再突入前までに全戦術機を万全にってのもなかなか骨が折れるな。\n……ま、やりがいはあるが。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10002",
+            "SoundEffect": "depression"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10002",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 10,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-4"
+    },
+    {
+      "line": 11,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 12,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "メイズ再突入前までに全戦術機を万全にってのもなかなか骨が折れるな。\n……ま、やりがいはあるが。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 13,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "おや、ブリッジスさん。まだ残ってらっしゃったんですね。\nもうだいぶ夜も更けていますが。",
+            "SpeakerName": "整備班",
+            "LogIconType": 1
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 14,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 15,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "整備班",
+      "text": "おや、ブリッジスさん。まだ残ってらっしゃったんですね。\nもうだいぶ夜も更けていますが。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 16,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "げっ、まじかよ。\nどうりで疲れてるはずだ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10002",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 4,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10002",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 4,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 17,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-6"
+    },
+    {
+      "line": 18,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 19,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "げっ、まじかよ。\nどうりで疲れてるはずだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 20,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あはは、気持ちはわかります。私も異なる技術体系に夢中になって、\nつい時間や疲れを忘れてしまうことがありますから。",
+            "SpeakerName": "整備班",
+            "LogIconType": 1
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 21,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 22,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "整備班",
+      "text": "あはは、気持ちはわかります。私も異なる技術体系に夢中になって、\nつい時間や疲れを忘れてしまうことがありますから。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 23,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "整備班も今日はこれであがる予定ですので、\nブリッジスさんもあがられてはどうでしょう？",
+            "SpeakerName": "整備班",
+            "LogIconType": 1
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 24,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 25,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "整備班",
+      "text": "整備班も今日はこれであがる予定ですので、\nブリッジスさんもあがられてはどうでしょう？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 26,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、そうだな。今日のところはそうさせてもらうとするか。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 27,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 28,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ああ、そうだな。今日のところはそうさせてもらうとするか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 29,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お疲れ様です、ブリッジスさん！",
+            "SpeakerName": "整備班",
+            "LogIconType": 1
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 30,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 31,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "整備班",
+      "text": "お疲れ様です、ブリッジスさん！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10
+    },
+    {
+      "line": 32,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "すっかり遅くなっちまったな。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20084",
+            "ColorType": 1,
+            "FadeType": 3,
+            "FadeTiming": 0
+          },
+          "HiddenCharacter": {
+            "AssetId": "n10061",
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20084",
+          "ColorType": 1,
+          "FadeType": 3,
+          "FadeTiming": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 33,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 34,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "すっかり遅くなっちまったな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11
+    },
+    {
+      "line": 35,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（ん？　あそこにいるのは……）",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20084"
+          },
+          "HiddenCharacter": {
+            "AssetId": "n10061",
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20084"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 36,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 37,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "（ん？　あそこにいるのは……）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 12
+    },
+    {
+      "line": 38,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 40010001,
+        "branchId": 4001001,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/1"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "ColorType": 1,
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "ColorType": 1,
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 39,
+      "type": "bgmStop"
+    },
+    {
+      "line": 40,
+      "type": "bgmPlay",
+      "cue": "10040"
+    },
+    {
+      "line": 41,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 42,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "…………",
+      "voice": "40010001/1",
+      "layout": "",
+      "sourceFrameOrder": 13
+    },
+    {
+      "line": 43,
+      "type": "choice",
+      "branchMasterId": 4001001,
+      "branchType": 1,
+      "requiresSelection": false,
+      "sourceFrameOrder": 13,
+      "options": [
+        {
+          "id": 40010011,
+          "text": "普通に声を掛ける",
+          "isSelectSuccess": null,
+          "sceneBranchSelectAffectionMasterId": null
+        },
+        {
+          "id": 40010012,
+          "text": "からかうように声を掛ける",
+          "isSelectSuccess": null,
+          "sceneBranchSelectAffectionMasterId": null
+        }
+      ]
+    },
+    {
+      "line": 44,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": 40010011,
+        "configuration": {
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010011
+    },
+    {
+      "line": 45,
+      "type": "bgmPlay",
+      "cue": "10040",
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010011
+    },
+    {
+      "line": 46,
+      "type": "bgvStop",
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010011
+    },
+    {
+      "line": 47,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": 40010011,
+        "configuration": {
+          "Phrase": {
+            "Text": "どうしたんですか、中佐。\nそんなところで。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          },
+          "HiddenCharacter": {
+            "AssetId": "n10061",
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010011
+    },
+    {
+      "line": 48,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010011
+    },
+    {
+      "line": 49,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "どうしたんですか、中佐。\nそんなところで。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 15,
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010011
+    },
+    {
+      "line": 50,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": 40010011,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ……ブリッジス少尉か。\nどうしたというわけでもないが。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/2"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010011
+    },
+    {
+      "line": 51,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010011
+    },
+    {
+      "line": 52,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "ああ……ブリッジス少尉か。\nどうしたというわけでもないが。",
+      "voice": "40010001/2",
+      "layout": "",
+      "sourceFrameOrder": 16,
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010011
+    },
+    {
+      "line": 53,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": 40010012,
+        "configuration": {
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 54,
+      "type": "bgmPlay",
+      "cue": "10040",
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 55,
+      "type": "bgvStop",
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 56,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": 40010012,
+        "configuration": {
+          "Phrase": {
+            "Text": "ずいぶん辛気臭い顔してますね。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          },
+          "HiddenCharacter": {
+            "AssetId": "n10061",
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 57,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 58,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ずいぶん辛気臭い顔してますね。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 18,
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 59,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": 40010012,
+        "configuration": {
+          "Phrase": {
+            "Text": "……少尉。\nその言い草は褒められたものではないな。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/3"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 60,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 61,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "……少尉。\nその言い草は褒められたものではないな。",
+      "voice": "40010001/3",
+      "layout": "",
+      "sourceFrameOrder": 19,
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 62,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": 40010012,
+        "configuration": {
+          "Phrase": {
+            "Text": "これは失礼しました中佐殿。以後気を付けますのでご容赦を。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          },
+          "HiddenCharacter": {
+            "AssetId": "n10061",
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 63,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 64,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "これは失礼しました中佐殿。以後気を付けますのでご容赦を。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20,
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 65,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": 40010012,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふん、心にもないことを。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/4"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 66,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 67,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "ふん、心にもないことを。",
+      "voice": "40010001/4",
+      "layout": "",
+      "sourceFrameOrder": 21,
+      "branchMasterId": 4001001,
+      "branchSelectionId": 40010012
+    },
+    {
+      "line": 68,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それで？",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/5"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 69,
+      "type": "bgmPlay",
+      "cue": "10040"
+    },
+    {
+      "line": 70,
+      "type": "bgvStop"
+    },
+    {
+      "line": 71,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 72,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "それで？",
+      "voice": "40010001/5",
+      "layout": "",
+      "sourceFrameOrder": 22
+    },
+    {
+      "line": 73,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それでって？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040",
+            "SoundEffect": "huh"
+          },
+          "HiddenCharacter": {
+            "AssetId": "n10061",
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040",
+          "SoundEffect": "huh"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 74,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-23"
+    },
+    {
+      "line": 75,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 76,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "それでって？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 23
+    },
+    {
+      "line": 77,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "何か用があったんじゃないのか？",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/6"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 78,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 79,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "何か用があったんじゃないのか？",
+      "voice": "40010001/6",
+      "layout": "",
+      "sourceFrameOrder": 24
+    },
+    {
+      "line": 80,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや、別に。\n帰りがけに見知った顔があったから声を掛けただけですよ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          },
+          "HiddenCharacter": {
+            "AssetId": "n10061",
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 81,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 82,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "いや、別に。\n帰りがけに見知った顔があったから声を掛けただけですよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25
+    },
+    {
+      "line": 83,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そうか。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/7"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 84,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 85,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "そうか。",
+      "voice": "40010001/7",
+      "layout": "",
+      "sourceFrameOrder": 26
+    },
+    {
+      "line": 86,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "中佐のほうこそ、俺に用があってここで待っていたんじゃないですか？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          },
+          "HiddenCharacter": {
+            "AssetId": "n10061",
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 87,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 88,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "中佐のほうこそ、俺に用があってここで待っていたんじゃないですか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 27
+    },
+    {
+      "line": 89,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "随分な思い上がりだ。\nここで夜風に当たっていただけだ。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/8"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 90,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 91,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "随分な思い上がりだ。\nここで夜風に当たっていただけだ。",
+      "voice": "40010001/8",
+      "layout": "",
+      "sourceFrameOrder": 28
+    },
+    {
+      "line": 92,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ま、そうですよね。\n言ってみただけですよ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          },
+          "HiddenCharacter": {
+            "AssetId": "n10061",
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 93,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 94,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ま、そうですよね。\n言ってみただけですよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 29
+    },
+    {
+      "line": 95,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/9"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 96,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 97,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "…………",
+      "voice": "40010001/9",
+      "layout": "",
+      "sourceFrameOrder": 30
+    },
+    {
+      "line": 98,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（……いくら体調が戻ってきても、記憶は失ったままなわけだからな。\nま、いろいろと考えることはあるだろうな）",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "153301",
+            "BgmAssetId": "10040"
+          },
+          "HiddenCharacter": {
+            "AssetId": "n10061",
+            "FacialType": 4
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "153301",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 99,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 100,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "（……いくら体調が戻ってきても、記憶は失ったままなわけだからな。\nま、いろいろと考えることはあるだろうな）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 31
+    },
+    {
+      "line": 101,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それじゃ、病み上がりなんだから、あんま身体冷やさないでくださいよ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40044",
+            "ColorType": 1,
+            "BgmAssetId": "10040",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "40044",
+          "ColorType": 1,
+          "BgmAssetId": "10040",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 102,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-32"
+    },
+    {
+      "line": 103,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 104,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "それじゃ、病み上がりなんだから、あんま身体冷やさないでくださいよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 32
+    },
+    {
+      "line": 105,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……おい。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/10"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "40044",
+            "BgmAssetId": "10040",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3,
+            "EmotionType": 4
+          }
+        },
+        "background": {
+          "AssetId": "40044",
+          "BgmAssetId": "10040",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3,
+            "EmotionType": 4
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 106,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-33"
+    },
+    {
+      "line": 107,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 108,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "……おい。",
+      "voice": "40010001/10",
+      "layout": "",
+      "sourceFrameOrder": 33
+    },
+    {
+      "line": 109,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん？　なにか？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40044",
+            "BgmAssetId": "10040"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "40044",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 110,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 111,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ん？　なにか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 34
+    },
+    {
+      "line": 112,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お前でいい。少し付き合え。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/11"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "40044",
+            "BgmAssetId": "10040"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "40044",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 113,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 114,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "お前でいい。少し付き合え。",
+      "voice": "40010001/11",
+      "layout": "",
+      "sourceFrameOrder": 35
+    },
+    {
+      "line": 115,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 36,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "は？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40044",
+            "BgmAssetId": "10040",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 8
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "40044",
+          "BgmAssetId": "10040",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 8
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 116,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-36"
+    },
+    {
+      "line": 117,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 118,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "は？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 36
+    },
+    {
+      "line": 119,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 37,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんですか、いきなり部屋に連れてきて……",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "ColorType": 1,
+            "BgmAssetId": "10040",
+            "FadeType": 3,
+            "FadeTiming": 0,
+            "SoundEffect": "depression"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 5,
+            "FadeInType": 1
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "ColorType": 1,
+          "BgmAssetId": "10040",
+          "FadeType": 3,
+          "FadeTiming": 0,
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 5,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 120,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-37"
+    },
+    {
+      "line": 121,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 122,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "なんですか、いきなり部屋に連れてきて……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 37
+    },
+    {
+      "line": 123,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 38,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "少尉、酒はいける口か？",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/12"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 124,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 125,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "少尉、酒はいける口か？",
+      "voice": "40010001/12",
+      "layout": "",
+      "sourceFrameOrder": 38
+    },
+    {
+      "line": 126,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 39,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "え、まあ人並みには……",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 127,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 128,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "え、まあ人並みには……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 39
+    },
+    {
+      "line": 129,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 40,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なら、これとこれ……あとはついでにこっちも開けてしまおう。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/13"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MovePathXs": [
+              2500,
+              3000,
+              2000,
+              2500
+            ],
+            "MovePathYs": [
+              -12000,
+              -12000,
+              -12000,
+              -12000
+            ],
+            "MovePathDuration": 950
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MovePathXs": [
+              2500,
+              3000,
+              2000,
+              2500
+            ],
+            "MovePathYs": [
+              -12000,
+              -12000,
+              -12000,
+              -12000
+            ],
+            "MovePathDuration": 950
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 130,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 131,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "なら、これとこれ……あとはついでにこっちも開けてしまおう。",
+      "voice": "40010001/13",
+      "layout": "",
+      "sourceFrameOrder": 40
+    },
+    {
+      "line": 132,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 41,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お、おいおい、なんだこの大量の酒は。\n一体どこで手に入れたんですか？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040",
+            "SoundEffect": "gasp"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5,
+            "EmotionType": 9
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040",
+          "SoundEffect": "gasp"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5,
+            "EmotionType": 9
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 133,
+      "type": "soundEffect",
+      "cue": "gasp",
+      "tag": "frame-41"
+    },
+    {
+      "line": 134,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 135,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "お、おいおい、なんだこの大量の酒は。\n一体どこで手に入れたんですか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 41
+    },
+    {
+      "line": 136,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 42,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "大人には大人の伝手ややり方があるということだ。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/14"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040",
+            "SoundEffect": "laugh"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040",
+          "SoundEffect": "laugh"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 137,
+      "type": "soundEffect",
+      "cue": "laugh",
+      "tag": "frame-42"
+    },
+    {
+      "line": 138,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 139,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "大人には大人の伝手ややり方があるということだ。",
+      "voice": "40010001/14",
+      "layout": "",
+      "sourceFrameOrder": 42
+    },
+    {
+      "line": 140,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 43,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "中佐らしいっちゃ、らしいけどよ……\nってか、体調も万全じゃないのに、酒なんていいんですか？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040",
+            "SoundEffect": "grump"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 14
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 14
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 141,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-43"
+    },
+    {
+      "line": 142,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 143,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "中佐らしいっちゃ、らしいけどよ……\nってか、体調も万全じゃないのに、酒なんていいんですか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 43
+    },
+    {
+      "line": 144,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 44,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "若造に心配されなければいけないほど、落ちぶれていない。\nほら、そんなことよりつまみもあるぞ。受け取れ。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/15"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040",
+            "SoundEffect": "rage"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 3,
+            "EmotionType": 3
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040",
+          "SoundEffect": "rage"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 3,
+            "EmotionType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 145,
+      "type": "soundEffect",
+      "cue": "rage",
+      "tag": "frame-44"
+    },
+    {
+      "line": 146,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 147,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "若造に心配されなければいけないほど、落ちぶれていない。\nほら、そんなことよりつまみもあるぞ。受け取れ。",
+      "voice": "40010001/15",
+      "layout": "",
+      "sourceFrameOrder": 44
+    },
+    {
+      "line": 148,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 45,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "おっとと、投げてよこすなよ……\nってか、どれも街ではいい値段で売ってたぞ？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 2,
+            "ShakeStrength": 40,
+            "ShakeOnce": 1
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 2,
+            "ShakeStrength": 40,
+            "ShakeOnce": 1
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 149,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 150,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "おっとと、投げてよこすなよ……\nってか、どれも街ではいい値段で売ってたぞ？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 45
+    },
+    {
+      "line": 151,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 46,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "頼めば生徒会が大抵のものは用立ててくれるのだろうが、\nある程度は自活できるようにしておくべきと思ってな。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/16"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 152,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 153,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "頼めば生徒会が大抵のものは用立ててくれるのだろうが、\nある程度は自活できるようにしておくべきと思ってな。",
+      "voice": "40010001/16",
+      "layout": "",
+      "sourceFrameOrder": 46
+    },
+    {
+      "line": 154,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 47,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それにしたって、まあよくこれだけ揃えたもんだ。\n部下にも分けてるのか？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 155,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 156,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "それにしたって、まあよくこれだけ揃えたもんだ。\n部下にも分けてるのか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 47
+    },
+    {
+      "line": 157,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 48,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや、まだだ。機を見てとは思っているのだが……",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/17"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040",
+            "SoundEffect": "sigh"
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "153301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 158,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-48"
+    },
+    {
+      "line": 159,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 160,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "いや、まだだ。機を見てとは思っているのだが……",
+      "voice": "40010001/17",
+      "layout": "",
+      "sourceFrameOrder": 48
+    },
+    {
+      "line": 161,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 49,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "記憶が戻っていないことが、\n思いのほか踏ん切りを悪くさせてしまっていてな。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/18"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "153301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 162,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 163,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "記憶が戻っていないことが、\n思いのほか踏ん切りを悪くさせてしまっていてな。",
+      "voice": "40010001/18",
+      "layout": "",
+      "sourceFrameOrder": 49
+    },
+    {
+      "line": 164,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 50,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その予行演習というわけでもないのだが、\n貴様に味見役をさせてやろうと思ってな。うれしいだろう？",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/19"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "153301s",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 165,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 166,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "その予行演習というわけでもないのだが、\n貴様に味見役をさせてやろうと思ってな。うれしいだろう？",
+      "voice": "40010001/19",
+      "layout": "",
+      "sourceFrameOrder": 50
+    },
+    {
+      "line": 167,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 51,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "うれしすぎて涙が出そうだ。\nありがたくご相伴にあずからせてもらいますよ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040",
+            "SoundEffect": "sigh"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2,
+            "EmotionType": 10,
+            "FadeInType": 1
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2,
+            "EmotionType": 10,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 168,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-51"
+    },
+    {
+      "line": 169,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 170,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "うれしすぎて涙が出そうだ。\nありがたくご相伴にあずからせてもらいますよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 51
+    },
+    {
+      "line": 171,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 52,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ。遠慮は不要だ、ブリッジス少尉――",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/20"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 172,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 173,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "ああ。遠慮は不要だ、ブリッジス少尉――",
+      "voice": "40010001/20",
+      "layout": "",
+      "sourceFrameOrder": 52
+    },
+    {
+      "line": 174,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 53,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……どうもしっくりこないな。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/21"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040",
+            "SoundEffect": "grump"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 6,
+            "EmotionType": 14
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 6,
+            "EmotionType": 14
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 175,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-53"
+    },
+    {
+      "line": 176,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 177,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "……どうもしっくりこないな。",
+      "voice": "40010001/21",
+      "layout": "",
+      "sourceFrameOrder": 53
+    },
+    {
+      "line": 178,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 54,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "今度はどうした？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 179,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 180,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "今度はどうした？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 54
+    },
+    {
+      "line": 181,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 55,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なあ、以前の私は貴様のことをどんなふうに呼んでいたんだ？",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/22"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040",
+            "SoundEffect": "huh"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 182,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-55"
+    },
+    {
+      "line": 183,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 184,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "なあ、以前の私は貴様のことをどんなふうに呼んでいたんだ？",
+      "voice": "40010001/22",
+      "layout": "",
+      "sourceFrameOrder": 55
+    },
+    {
+      "line": 185,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 56,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "どんなって……普通に少尉とか。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040",
+            "SoundEffect": "depression"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 5
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 5
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 186,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-56"
+    },
+    {
+      "line": 187,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 188,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "どんなって……普通に少尉とか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 56
+    },
+    {
+      "line": 189,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 57,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そうか……坊やみたいな相手でも、体裁を整えられるくらいの\n器はあったみたいだな。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/23"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 190,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 191,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "そうか……坊やみたいな相手でも、体裁を整えられるくらいの\n器はあったみたいだな。",
+      "voice": "40010001/23",
+      "layout": "",
+      "sourceFrameOrder": 57
+    },
+    {
+      "line": 192,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 58,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "坊や……坊やか。\nふんっ、そっちの方が、やはりしっくりくるな。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/24"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 193,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 194,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "坊や……坊やか。\nふんっ、そっちの方が、やはりしっくりくるな。",
+      "voice": "40010001/24",
+      "layout": "",
+      "sourceFrameOrder": 58
+    },
+    {
+      "line": 195,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 59,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……あんた本当は記憶が戻ってるってことはないか？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 196,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 197,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "……あんた本当は記憶が戻ってるってことはないか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 59
+    },
+    {
+      "line": 198,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 60,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "さて、まずはこの瓶から開けていこうじゃないか、坊や。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/25"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 199,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 200,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "さて、まずはこの瓶から開けていこうじゃないか、坊や。",
+      "voice": "40010001/25",
+      "layout": "",
+      "sourceFrameOrder": 60
+    },
+    {
+      "line": 201,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 61,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "乾杯……",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MovePathXs": [
+              -2000,
+              -2500
+            ],
+            "MovePathYs": [
+              -12000,
+              -12000
+            ],
+            "MovePathDuration": 500
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MovePathXs": [
+              2000,
+              2500
+            ],
+            "MovePathYs": [
+              -12000,
+              -12000
+            ],
+            "MovePathDuration": 500
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MovePathXs": [
+              -2000,
+              -2500
+            ],
+            "MovePathYs": [
+              -12000,
+              -12000
+            ],
+            "MovePathDuration": 500
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MovePathXs": [
+              2000,
+              2500
+            ],
+            "MovePathYs": [
+              -12000,
+              -12000
+            ],
+            "MovePathDuration": 500
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 202,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 203,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "乾杯……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 61
+    },
+    {
+      "line": 204,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 62,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――乾杯。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/26"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          "Character4": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 205,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 206,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "――乾杯。",
+      "voice": "40010001/26",
+      "layout": "",
+      "sourceFrameOrder": 62
+    },
+    {
+      "line": 207,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 63,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んく……",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "ColorType": 1,
+            "BgmAssetId": "10011",
+            "FadeType": 3,
+            "FadeTiming": 0
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "ColorType": 1,
+          "BgmAssetId": "10011",
+          "FadeType": 3,
+          "FadeTiming": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 208,
+      "type": "bgmStop"
+    },
+    {
+      "line": 209,
+      "type": "bgmPlay",
+      "cue": "10011"
+    },
+    {
+      "line": 210,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 211,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "んく……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 63
+    },
+    {
+      "line": 212,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 64,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……これは……美味すぎるな。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011",
+            "SpineAnimationType": 1
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011",
+          "SpineAnimationType": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 213,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 214,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "……これは……美味すぎるな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 64
+    },
+    {
+      "line": 215,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 65,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ。美味いな。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/27"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011",
+            "SpineAnimationType": 3
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011",
+          "SpineAnimationType": 3
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 216,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 217,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "ああ。美味いな。",
+      "voice": "40010001/27",
+      "layout": "",
+      "sourceFrameOrder": 65
+    },
+    {
+      "line": 218,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 66,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "私たちの世界のウォトカに近い味わいだが、\n似ているようで違っているし、何より深みが全く違う。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/28"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 219,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 220,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "私たちの世界のウォトカに近い味わいだが、\n似ているようで違っているし、何より深みが全く違う。",
+      "voice": "40010001/28",
+      "layout": "",
+      "sourceFrameOrder": 66
+    },
+    {
+      "line": 221,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 67,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "少なくとも、私はここまでの酒は飲んだことはない。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/29"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 222,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 223,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "少なくとも、私はここまでの酒は飲んだことはない。",
+      "voice": "40010001/29",
+      "layout": "",
+      "sourceFrameOrder": 67
+    },
+    {
+      "line": 224,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 68,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "中佐でもですか？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 225,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 226,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "中佐でもですか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 68
+    },
+    {
+      "line": 227,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 69,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "どうやら貴様は『中佐』にずいぶん夢を見ているようだな。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/30"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011",
+            "SpineAnimationType": 2
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011",
+          "SpineAnimationType": 2
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 228,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 229,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "どうやら貴様は『中佐』にずいぶん夢を見ているようだな。",
+      "voice": "40010001/30",
+      "layout": "",
+      "sourceFrameOrder": 69
+    },
+    {
+      "line": 230,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 70,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "中佐の祖国は、酒がよく飲まれるんでしょう？\nいい酒も多そうじゃないですか。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 231,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 232,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "中佐の祖国は、酒がよく飲まれるんでしょう？\nいい酒も多そうじゃないですか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 70
+    },
+    {
+      "line": 233,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 71,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "確かに、よく飲まれているがな。\nかと言って、いい酒が多いというわけでもない。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/31"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 234,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 235,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "確かに、よく飲まれているがな。\nかと言って、いい酒が多いというわけでもない。",
+      "voice": "40010001/31",
+      "layout": "",
+      "sourceFrameOrder": 71
+    },
+    {
+      "line": 236,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 72,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "後方のお偉方となれば、まともな酒を暖かい部屋でふんぞり返りながら\n嗜むことができただろう。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/32"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 237,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 238,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "後方のお偉方となれば、まともな酒を暖かい部屋でふんぞり返りながら\n嗜むことができただろう。",
+      "voice": "40010001/32",
+      "layout": "",
+      "sourceFrameOrder": 72
+    },
+    {
+      "line": 239,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 73,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "かたや、最前線の者たちは、まともな酒にありつけるわけではない。\n冬の寒さに抗うために、酒の力を借りるので精一杯というのが現実だ。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/33"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011",
+            "SpineAnimationType": 2
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011",
+          "SpineAnimationType": 2
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 240,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 241,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "かたや、最前線の者たちは、まともな酒にありつけるわけではない。\n冬の寒さに抗うために、酒の力を借りるので精一杯というのが現実だ。",
+      "voice": "40010001/33",
+      "layout": "",
+      "sourceFrameOrder": 73
+    },
+    {
+      "line": 242,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 74,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "へぇ。じゃあ、俺たちの戦勲を祝った宴で出た酒は\n相当なものだったわけだ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 243,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 244,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "へぇ。じゃあ、俺たちの戦勲を祝った宴で出た酒は\n相当なものだったわけだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 74
+    },
+    {
+      "line": 245,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 75,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんだ、そんな面白そうな出来事があったのか？\n記憶を無くすというのは、存外残念な事ばかりだな。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/34"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 246,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 247,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "なんだ、そんな面白そうな出来事があったのか？\n記憶を無くすというのは、存外残念な事ばかりだな。",
+      "voice": "40010001/34",
+      "layout": "",
+      "sourceFrameOrder": 75
+    },
+    {
+      "line": 248,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 76,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 249,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 250,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "…………",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 76
+    },
+    {
+      "line": 251,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 77,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "守らなければならない祖国の豚共と、倒さねばならない敵、\nそれらに対抗する<r=すべ>術</r>は身体が覚えてくれているというのに……",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/35"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 252,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 253,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "守らなければならない祖国の豚共と、倒さねばならない敵、\nそれらに対抗する術は身体が覚えてくれているというのに……",
+      "voice": "40010001/35",
+      "layout": "",
+      "sourceFrameOrder": 77
+    },
+    {
+      "line": 254,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 78,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "まったく、こんな記憶はしっかり残っているものだな。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/36"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011",
+            "SpineAnimationType": 2
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011",
+          "SpineAnimationType": 2
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 255,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 256,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "まったく、こんな記憶はしっかり残っているものだな。",
+      "voice": "40010001/36",
+      "layout": "",
+      "sourceFrameOrder": 78
+    },
+    {
+      "line": 257,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 79,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 258,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 259,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "…………",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 79
+    },
+    {
+      "line": 260,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 80,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ま、飲みましょう。\n嫌な事は上書きして。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 261,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 262,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ま、飲みましょう。\n嫌な事は上書きして。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 80
+    },
+    {
+      "line": 263,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 81,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、そうだな。\n……んく。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/37"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011",
+            "SpineAnimationType": 1
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011",
+          "SpineAnimationType": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 264,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 265,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "ああ、そうだな。\n……んく。",
+      "voice": "40010001/37",
+      "layout": "",
+      "sourceFrameOrder": 81
+    },
+    {
+      "line": 266,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 82,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んくっ……",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 267,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 268,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "んくっ……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 82
+    },
+    {
+      "line": 269,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 83,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ん……",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/38"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011",
+            "SpineAnimationType": 3
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011",
+          "SpineAnimationType": 3
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 270,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 271,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "……ん……",
+      "voice": "40010001/38",
+      "layout": "",
+      "sourceFrameOrder": 83
+    },
+    {
+      "line": 272,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 84,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "静かな空間の中、酒を揺らす氷の音が響く。"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "ColorType": 1,
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "ColorType": 1,
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 273,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 274,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "静かな空間の中、酒を揺らす氷の音が響く。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 84
+    },
+    {
+      "line": 275,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 85,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……中佐。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10011"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -1500
+            ],
+            "MovePathYs": [
+              -12050
+            ],
+            "MovePathDuration": 990
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10011"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -1500
+            ],
+            "MovePathYs": [
+              -12050
+            ],
+            "MovePathDuration": 990
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 276,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 277,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "……中佐。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 85
+    },
+    {
+      "line": 278,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 86,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん？　ああ。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/39"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10011"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -1500,
+            "Y": -12050,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 700,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -12000
+            ],
+            "MovePathDuration": 700
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10011"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -1500,
+            "Y": -12050,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 700,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -12000
+            ],
+            "MovePathDuration": 700
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 279,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 280,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "ん？　ああ。",
+      "voice": "40010001/39",
+      "layout": "",
+      "sourceFrameOrder": 86
+    },
+    {
+      "line": 281,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 87,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "少しは気が利くじゃないか。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/40"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "ColorType": 1,
+            "BgmAssetId": "10011",
+            "SpineAnimationType": 3
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "ColorType": 1,
+          "BgmAssetId": "10011",
+          "SpineAnimationType": 3
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 282,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 283,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "少しは気が利くじゃないか。",
+      "voice": "40010001/40",
+      "layout": "",
+      "sourceFrameOrder": 87
+    },
+    {
+      "line": 284,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 88,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……なんで、酒を注いだだけでそこまで意外そうにするんだよ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 285,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 286,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "……なんで、酒を注いだだけでそこまで意外そうにするんだよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 88
+    },
+    {
+      "line": 287,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 89,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "坊やがそんな気を使えるなんて知らなかったからな。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/41"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 288,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 289,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "坊やがそんな気を使えるなんて知らなかったからな。",
+      "voice": "40010001/41",
+      "layout": "",
+      "sourceFrameOrder": 89
+    },
+    {
+      "line": 290,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 90,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "記憶喪失のくせに言ってくれるじゃねぇか。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 291,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 292,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "記憶喪失のくせに言ってくれるじゃねぇか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 90
+    },
+    {
+      "line": 293,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 91,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふっ、それはそうだな。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/42"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011",
+            "SpineAnimationType": 3
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011",
+          "SpineAnimationType": 3
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 294,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 295,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "ふっ、それはそうだな。",
+      "voice": "40010001/42",
+      "layout": "",
+      "sourceFrameOrder": 91
+    },
+    {
+      "line": 296,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 92,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ま、誰かにやって欲しいなら、部下どもに言ったらどうです？\n喜んでやってくれるんじゃないですか？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 297,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 298,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ま、誰かにやって欲しいなら、部下どもに言ったらどうです？\n喜んでやってくれるんじゃないですか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 92
+    },
+    {
+      "line": 299,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 93,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あの子たちにそんなことをさせられるわけがないだろう。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/43"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 300,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 301,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "あの子たちにそんなことをさせられるわけがないだろう。",
+      "voice": "40010001/43",
+      "layout": "",
+      "sourceFrameOrder": 93
+    },
+    {
+      "line": 302,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 94,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや、俺ならいいのかよ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 303,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 304,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "いや、俺ならいいのかよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 94
+    },
+    {
+      "line": 305,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 95,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "年端もいかない子供たちに酒の相手をさせろというのか？",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/44"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 306,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 307,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "年端もいかない子供たちに酒の相手をさせろというのか？",
+      "voice": "40010001/44",
+      "layout": "",
+      "sourceFrameOrder": 95
+    },
+    {
+      "line": 308,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 96,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こんな時にそれを持ち出すなよ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 309,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 310,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "こんな時にそれを持ち出すなよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 96
+    },
+    {
+      "line": 311,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 97,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ったく、やっぱ本当はガキどもに面倒みられるのが\n恥ずかしかったんだろ。だからあいつらを遠ざけてたんだ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011"
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 312,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 313,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ったく、やっぱ本当はガキどもに面倒みられるのが\n恥ずかしかったんだろ。だからあいつらを遠ざけてたんだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 97
+    },
+    {
+      "line": 314,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 98,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふんっ、貴様も言ってくれるな。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/45"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "Type": 1,
+            "AssetId": "153301",
+            "BgmAssetId": "10011",
+            "SpineAnimationType": 1
+          }
+        },
+        "background": {
+          "Type": 1,
+          "AssetId": "153301",
+          "BgmAssetId": "10011",
+          "SpineAnimationType": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 315,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 316,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "ふんっ、貴様も言ってくれるな。",
+      "voice": "40010001/45",
+      "layout": "",
+      "sourceFrameOrder": 98
+    },
+    {
+      "line": 317,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 99,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "わざとらしく吐き捨て、中佐は一気に酒を煽る。"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "ColorType": 1,
+            "BgmAssetId": "10007"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "ColorType": 1,
+          "BgmAssetId": "10007"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 318,
+      "type": "bgmStop"
+    },
+    {
+      "line": 319,
+      "type": "bgmPlay",
+      "cue": "10007"
+    },
+    {
+      "line": 320,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 321,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "わざとらしく吐き捨て、中佐は一気に酒を煽る。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 99
+    },
+    {
+      "line": 322,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 100,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ガキみたいな飲み方しないでくださいよ。\nほら――",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007",
+            "SoundEffect": "depression"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5,
+            "FadeInType": 1
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 323,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-100"
+    },
+    {
+      "line": 324,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 325,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ガキみたいな飲み方しないでくださいよ。\nほら――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 100
+    },
+    {
+      "line": 326,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 101,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "貸せ。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/46"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              3000,
+              2500
+            ],
+            "MovePathYs": [
+              -12000,
+              -12000
+            ],
+            "MovePathDuration": 500
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              3000,
+              2500
+            ],
+            "MovePathYs": [
+              -12000,
+              -12000
+            ],
+            "MovePathDuration": 500
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 327,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 328,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "貸せ。",
+      "voice": "40010001/46",
+      "layout": "",
+      "sourceFrameOrder": 101
+    },
+    {
+      "line": 329,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 102,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "中佐の空いたグラスに注ごうと持ったボトルを、\nひったくるように取られる。"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 330,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 331,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "中佐の空いたグラスに注ごうと持ったボトルを、\nひったくるように取られる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 102
+    },
+    {
+      "line": 332,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 103,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ほら。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/47"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 333,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 334,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "ほら。",
+      "voice": "40010001/47",
+      "layout": "",
+      "sourceFrameOrder": 103
+    },
+    {
+      "line": 335,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 104,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あ、ああ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 336,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 337,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "あ、ああ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 104
+    },
+    {
+      "line": 338,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 105,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "空になったグラスに、中佐が無言で注ぎ足してくる。\nゆっくりと、氷の音も立てないように丁寧に――"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 339,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 340,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "空になったグラスに、中佐が無言で注ぎ足してくる。\nゆっくりと、氷の音も立てないように丁寧に――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 105
+    },
+    {
+      "line": 341,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 106,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（……ああ、そうか。\n酒に付き合えと言ったのは、そういうことか）",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 342,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 343,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "（……ああ、そうか。\n酒に付き合えと言ったのは、そういうことか）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 106
+    },
+    {
+      "line": 344,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 107,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "中佐は不器用な人ですね、本当に。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007",
+            "SoundEffect": "laugh"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007",
+          "SoundEffect": "laugh"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 345,
+      "type": "soundEffect",
+      "cue": "laugh",
+      "tag": "frame-107"
+    },
+    {
+      "line": 346,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 347,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "中佐は不器用な人ですね、本当に。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 107
+    },
+    {
+      "line": 348,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 108,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "貴様、いきなり何の話だ。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/48"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007",
+            "SoundEffect": "depression"
+          },
+          "HiddenCharacter": {
+            "AssetId": "153301s",
+            "FacialType": 6,
+            "EmotionType": 5
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 349,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-108"
+    },
+    {
+      "line": 350,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 351,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "貴様、いきなり何の話だ。",
+      "voice": "40010001/48",
+      "layout": "",
+      "sourceFrameOrder": 108
+    },
+    {
+      "line": 352,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 109,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（だが、義理堅く、優しい人だ。\nだからこそ、ジャール大隊の連中にあれだけ慕われている）",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 353,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 354,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "（だが、義理堅く、優しい人だ。\nだからこそ、ジャール大隊の連中にあれだけ慕われている）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 109
+    },
+    {
+      "line": 355,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 110,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（そして、そんな中佐のお陰で、俺も少しは変われた）",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 356,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 357,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "（そして、そんな中佐のお陰で、俺も少しは変われた）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 110
+    },
+    {
+      "line": 358,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 111,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "世界が変わろうが、記憶を失おうが中佐は中佐ってことか。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007",
+            "SoundEffect": "laugh"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007",
+          "SoundEffect": "laugh"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 359,
+      "type": "soundEffect",
+      "cue": "laugh",
+      "tag": "frame-111"
+    },
+    {
+      "line": 360,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 361,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "世界が変わろうが、記憶を失おうが中佐は中佐ってことか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 111
+    },
+    {
+      "line": 362,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 112,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "訳のわからんことを言うな。\n当たり前だろう。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/49"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007"
+          },
+          "HiddenCharacter": {
+            "AssetId": "153301s",
+            "FacialType": 3
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": 0,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 363,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 364,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "訳のわからんことを言うな。\n当たり前だろう。",
+      "voice": "40010001/49",
+      "layout": "",
+      "sourceFrameOrder": 112
+    },
+    {
+      "line": 365,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 113,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "どんな時も、そして恐らく、最後まで――\n中佐は中佐らしく生き抜くのだろうと、そんな気がした。"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007"
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 366,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 367,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "どんな時も、そして恐らく、最後まで――\n中佐は中佐らしく生き抜くのだろうと、そんな気がした。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 113
+    },
+    {
+      "line": 368,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 114,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "中佐、俺も注ぎますよ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 369,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 370,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "中佐、俺も注ぎますよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 114
+    },
+    {
+      "line": 371,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 115,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん……ああ。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/50"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 372,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 373,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "ん……ああ。",
+      "voice": "40010001/50",
+      "layout": "",
+      "sourceFrameOrder": 115
+    },
+    {
+      "line": 374,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 116,
+        "sceneId": 40010001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――感謝する。",
+            "SpeakerName": "ラトロワ",
+            "VoiceAssetIds": [
+              "40010001/51"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "153301s"
+          },
+          "Background": {
+            "AssetId": "20014",
+            "BgmAssetId": "10007"
+          },
+          "Character1": {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -12300,
+              -12000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "20014",
+          "BgmAssetId": "10007"
+        },
+        "characters": [
+          {
+            "AssetId": "n10061",
+            "X": -2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "153301s",
+            "X": 2500,
+            "Y": -12000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -12300,
+              -12000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 375,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 376,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ラトロワ",
+      "text": "――感謝する。",
+      "voice": "40010001/51",
+      "layout": "",
+      "sourceFrameOrder": 116
+    },
+    {
+      "line": 377,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "runtime": "Muv-Luv Girls Garden native-frame interpreter with official Spine WebGL 4.2",
+    "availability": "playable",
+    "source": "用户采集的网页版原始档案",
+    "sourceFrameCount": 116,
+    "branchGraph": {
+      "occurrences": 1,
+      "branchMasterIds": [
+        4001001
+      ],
+      "uniqueBranchMasterIds": [
+        4001001
+      ]
+    }
+  }
+}

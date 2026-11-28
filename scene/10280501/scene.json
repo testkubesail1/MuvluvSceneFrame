@@ -47,6 +47,7 @@
           "10280501/14": "../../assets/muvluv/audio/voice/b8a49fbcb26cc5940ab299949cddfcf5.ogg",
           "10280501/15": "../../assets/muvluv/audio/voice/589e4d3df4913044d8b0429cc41f3b97.ogg",
           "10280501/16": "../../assets/muvluv/audio/voice/17425e4335693814e890869144c9426f.ogg",
+          "c117301/Surprised_2": "../../assets/muvluv/audio/voice/16b46638b354d9f479fc9af4c38fd29a.ogg",
           "10280501/17": "../../assets/muvluv/audio/voice/2d982100285c90c42bda3623eef6c4fc.ogg",
           "10280501/18": "../../assets/muvluv/audio/voice/a21e35bd9357e134d8832448624d59c6.ogg",
           "10280501/19": "../../assets/muvluv/audio/voice/6494fa343e704f44aa15f8fe1ae3b154.ogg",
@@ -2254,11 +2255,11 @@
     },
     {
       "line": 84,
-      "cmd": "message",
+      "cmd": "l2dmessage",
       "type": "text",
       "speaker": "エヴィ",
       "text": "何か対策は浮かびそう？　ハッキングが必要になったら、\n私やファルファッラを呼んでね。",
-      "voice": "",
+      "voice": "c117301/Surprised_2",
       "layout": "",
       "sourceFrameOrder": 24
     },

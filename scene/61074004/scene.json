@@ -1,0 +1,2053 @@
+{
+  "id": "61074004",
+  "title": "デートの行き先",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "61074004",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-40042.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-40042.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-40042.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-40042.png",
+      "backgrounds": {
+        "40042": "../../assets/muvluv/backgrounds/background-40042.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10002": "../../assets/muvluv/audio/bgm/10002.ogg"
+        },
+        "voice": {
+          "c152301/Surprised_2": "../../assets/muvluv/audio/voice/2ce7d4795f11b784c8cdae4f596303f4.ogg",
+          "c152301/Happiness_2": "../../assets/muvluv/audio/voice/a0e4ef9e73ba85a4bbcab4ca0f6d963b.ogg"
+        },
+        "bgvoice": {},
+        "se": {
+          "spark": "../../assets/muvluv/audio/se/spark.ogg",
+          "huh": "../../assets/muvluv/audio/se/huh.ogg",
+          "joy": "../../assets/muvluv/audio/se/joy.ogg",
+          "love": "../../assets/muvluv/audio/se/love.ogg",
+          "grump": "../../assets/muvluv/audio/se/grump.ogg",
+          "sigh": "../../assets/muvluv/audio/se/sigh.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "152301s": {
+          "key": "152301s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/152301s/152301s.json",
+          "atlas": "../../assets/muvluv/spine/152301s/152301s.atlas",
+          "textureBase": "../../assets/muvluv/spine/152301s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {}
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10002"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ほらほら！\n次はあっちのお店行ってみましょ！",
+            "SpeakerName": "亦菲",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002",
+            "SoundEffect": "spark"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 11,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002",
+          "SoundEffect": "spark"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 11,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "soundEffect",
+      "cue": "spark",
+      "tag": "frame-2"
+    },
+    {
+      "line": 5,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 6,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "ほらほら！\n次はあっちのお店行ってみましょ！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 7,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だから引っ張るなっての！",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 8,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 9,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "だから引っ張るなっての！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 10,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ったく、いつもいきなり来て、いきなり連れ出しやがって。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 11,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 12,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ったく、いつもいきなり来て、いきなり連れ出しやがって。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 13,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あら？\nユウヤは私とのデート嫌なの？",
+            "SpeakerName": "亦菲",
+            "VoiceAssetIds": [
+              "c152301/Surprised_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 14,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-5"
+    },
+    {
+      "line": 15,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 16,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "あら？\nユウヤは私とのデート嫌なの？",
+      "voice": "c152301/Surprised_2",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 17,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "嫌とか以前の問題だっての。\n少しはこっちの事情とか話も聞けって。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 18,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 19,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "嫌とか以前の問題だっての。\n少しはこっちの事情とか話も聞けって。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 20,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふぅん、なるほどね。",
+            "SpeakerName": "亦菲",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 21,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 22,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "ふぅん、なるほどね。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 23,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 61074004,
+        "branchId": 6120601,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それじゃ、この後はユウヤの希望を聞いてあげるわ。\nどこに行きたい？",
+            "SpeakerName": "亦菲",
+            "VoiceAssetIds": [
+              "c152301/Happiness_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002",
+            "SoundEffect": "joy"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 24,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-8"
+    },
+    {
+      "line": 25,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 26,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "それじゃ、この後はユウヤの希望を聞いてあげるわ。\nどこに行きたい？",
+      "voice": "c152301/Happiness_2",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 27,
+      "type": "choice",
+      "branchMasterId": 6120601,
+      "branchType": 3,
+      "requiresSelection": false,
+      "sourceFrameOrder": 8,
+      "options": [
+        {
+          "id": 61206011,
+          "text": "格納庫",
+          "isSelectSuccess": true,
+          "sceneBranchSelectAffectionMasterId": 1523012
+        },
+        {
+          "id": 61206012,
+          "text": "自室",
+          "isSelectSuccess": false,
+          "sceneBranchSelectAffectionMasterId": 1523011
+        }
+      ]
+    },
+    {
+      "line": 28,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206012,
+        "configuration": {
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 29,
+      "type": "bgmPlay",
+      "cue": "10002",
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 30,
+      "type": "bgvStop",
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 31,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206012,
+        "configuration": {
+          "Phrase": {
+            "Text": "……部屋に帰りてぇ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 32,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 33,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "……部屋に帰りてぇ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 34,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206012,
+        "configuration": {
+          "Phrase": {
+            "Text": "おうちデートってやつかしら？",
+            "SpeakerName": "亦菲",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002",
+            "SoundEffect": "love"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 7
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002",
+          "SoundEffect": "love"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 7
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 35,
+      "type": "soundEffect",
+      "cue": "love",
+      "tag": "frame-11",
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 36,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 37,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "おうちデートってやつかしら？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 38,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206012,
+        "configuration": {
+          "Phrase": {
+            "Text": "違う！　部屋で休みたいだけだ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 39,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 40,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "違う！　部屋で休みたいだけだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 12,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 41,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206012,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふたりで休みたいだなんて……もう、ユウヤってば大胆ね。",
+            "SpeakerName": "亦菲",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 950,
+            "MovePathXs": [
+              0,
+              500,
+              -500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 950
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 950,
+            "MovePathXs": [
+              0,
+              500,
+              -500,
+              0
+            ],
+            "MovePathYs": [
+              -11000,
+              -11000,
+              -11000,
+              -11000
+            ],
+            "MovePathDuration": 950
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 42,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 43,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "ふたりで休みたいだなんて……もう、ユウヤってば大胆ね。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 13,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 44,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206012,
+        "configuration": {
+          "Phrase": {
+            "Text": "言ってねぇよ！",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 45,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 46,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "言ってねぇよ！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 14,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 47,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206012,
+        "configuration": {
+          "Phrase": {
+            "Text": "まだ時間は早いけど……ユウヤがそう望むのならいいわ。",
+            "SpeakerName": "亦菲",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002",
+            "SoundEffect": "love"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 7
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002",
+          "SoundEffect": "love"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 7
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 48,
+      "type": "soundEffect",
+      "cue": "love",
+      "tag": "frame-15",
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 49,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 50,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "まだ時間は早いけど……ユウヤがそう望むのならいいわ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 15,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 51,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206012,
+        "configuration": {
+          "Phrase": {
+            "Text": "だから、話を聞けって！\nってか、分かってて言ってるだろ！？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 52,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 53,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "だから、話を聞けって！\nってか、分かってて言ってるだろ！？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 54,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206012,
+        "configuration": {
+          "Phrase": {
+            "Text": "……結局その後も中尉に振り回され続けるのだった。"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 55,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 56,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "……結局その後も中尉に振り回され続けるのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 17,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206012
+    },
+    {
+      "line": 57,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206011,
+        "configuration": {
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 58,
+      "type": "bgmPlay",
+      "cue": "10002",
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 59,
+      "type": "bgvStop",
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 60,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206011,
+        "configuration": {
+          "Phrase": {
+            "Text": "んじゃ、格納庫行こうぜ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 61,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 62,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "んじゃ、格納庫行こうぜ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 63,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206011,
+        "configuration": {
+          "Phrase": {
+            "Text": "……あんたねぇ、いくら何でもそれはないでしょ。",
+            "SpeakerName": "亦菲",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002",
+            "SoundEffect": "grump"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 14
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 14
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 64,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-20",
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 65,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 66,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "……あんたねぇ、いくら何でもそれはないでしょ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 67,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206011,
+        "configuration": {
+          "Phrase": {
+            "Text": "いいじゃねーか。\n中尉が俺が行きたい場所でいいって言ったんだろ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 68,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 69,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "いいじゃねーか。\n中尉が俺が行きたい場所でいいって言ったんだろ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 21,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 70,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206011,
+        "configuration": {
+          "Phrase": {
+            "Text": "ちょうど中尉に聞きたいことがあったんだよ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 71,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 72,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ちょうど中尉に聞きたいことがあったんだよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 22,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 73,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206011,
+        "configuration": {
+          "Phrase": {
+            "Text": "今、ＭＧを参考に戦術機の新しい武器を考えててな。\n近接戦が得意な中尉の意見が欲しかったんだよ。",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 74,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 75,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "今、ＭＧを参考に戦術機の新しい武器を考えててな。\n近接戦が得意な中尉の意見が欲しかったんだよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 23,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 76,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206011,
+        "configuration": {
+          "Phrase": {
+            "Text": "ほら、ＭＧってたまに採掘道具が\n武器を兼ねていたりすることもあるだろ？",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 77,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 78,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "ほら、ＭＧってたまに採掘道具が\n武器を兼ねていたりすることもあるだろ？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 24,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 79,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206011,
+        "configuration": {
+          "Phrase": {
+            "Text": "あれ、戦術機でも一考の余地があったりしないかって――",
+            "SpeakerName": "ユウヤ",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10061"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 80,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 81,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ユウヤ",
+      "text": "あれ、戦術機でも一考の余地があったりしないかって――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 82,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206011,
+        "configuration": {
+          "Phrase": {
+            "Text": "……はぁ、まったく。\nま、ユウヤらしいっちゃらしいわね。",
+            "SpeakerName": "亦菲",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 83,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-26",
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 84,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 85,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "……はぁ、まったく。\nま、ユウヤらしいっちゃらしいわね。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 26,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 86,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 61074004,
+        "branchId": null,
+        "selectedBranchId": 61206011,
+        "configuration": {
+          "Phrase": {
+            "Text": "仕方ないわね！\n私が付き合ってあげるわ！",
+            "SpeakerName": "亦菲",
+            "VoiceAssetIds": [
+              "c152301/Happiness_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "152301s"
+          },
+          "Background": {
+            "AssetId": "40042",
+            "BgmAssetId": "10002",
+            "SoundEffect": "joy"
+          },
+          "Character1": {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        },
+        "background": {
+          "AssetId": "40042",
+          "BgmAssetId": "10002",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "152301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 87,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-27",
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 88,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 89,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "亦菲",
+      "text": "仕方ないわね！\n私が付き合ってあげるわ！",
+      "voice": "c152301/Happiness_2",
+      "layout": "",
+      "sourceFrameOrder": 27,
+      "branchMasterId": 6120601,
+      "branchSelectionId": 61206011
+    },
+    {
+      "line": 90,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "runtime": "Muv-Luv Girls Garden native-frame interpreter with official Spine WebGL 4.2",
+    "availability": "playable",
+    "source": "登录后的 Windows 客户端资源下载",
+    "sourceFrameCount": 27,
+    "branchGraph": {
+      "occurrences": 1,
+      "branchMasterIds": [
+        6120601
+      ],
+      "uniqueBranchMasterIds": [
+        6120601
+      ]
+    }
+  }
+}

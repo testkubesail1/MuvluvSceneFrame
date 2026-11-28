@@ -1,0 +1,2169 @@
+{
+  "id": "61076003",
+  "title": "お茶を点てよう",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "61076003",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-20062.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-20062.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-20062.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-20062.png",
+      "backgrounds": {
+        "20062": "../../assets/muvluv/backgrounds/background-20062.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10002": "../../assets/muvluv/audio/bgm/10002.ogg"
+        },
+        "voice": {
+          "c113301/Happiness_2": "../../assets/muvluv/audio/voice/905091ffb8b049e4a9218b7647298834.ogg"
+        },
+        "bgvoice": {},
+        "se": {
+          "joy": "../../assets/muvluv/audio/se/joy.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "113303s": {
+          "key": "113303s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/113303s/113303s.json",
+          "atlas": "../../assets/muvluv/spine/113303s/113303s.atlas",
+          "textureBase": "../../assets/muvluv/spine/113303s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {}
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10002"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "茶室にやってくると、そこにはフィーの姿があった。"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "茶室にやってくると、そこにはフィーの姿があった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "%usernameusernameuserna%、こんにちは。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 8,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "<user>、こんにちは。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 9,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、フィーも茶室に来てたのか。\n休憩か？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 10,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 11,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ、フィーも茶室に来てたのか。\n休憩か？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 12,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "うん、そう。トレーニングの合間に休んでた。\n%usernameusernameuserna%は？",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 13,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 14,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "うん、そう。トレーニングの合間に休んでた。\n<user>は？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 15,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん？　俺はお茶を飲みに来たんだ。\nたまには本格的なのを淹れようかと思ってな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 16,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 17,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ん？　俺はお茶を飲みに来たんだ。\nたまには本格的なのを淹れようかと思ってな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 18,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そうなんだ。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 19,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 20,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "そうなんだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 21,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……そうだ、フィーに頼んでもいいか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 22,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 23,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……そうだ、フィーに頼んでもいいか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 24,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 61076003,
+        "branchId": 6121301,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "わたしに？　別にいいけど……",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 25,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 26,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "わたしに？　別にいいけど……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 27,
+      "type": "choice",
+      "branchMasterId": 6121301,
+      "branchType": 3,
+      "requiresSelection": false,
+      "sourceFrameOrder": 9,
+      "options": [
+        {
+          "id": 61213011,
+          "text": "フィーに沙耶っぽく淹れてもらう",
+          "isSelectSuccess": true,
+          "sceneBranchSelectAffectionMasterId": 1133032
+        },
+        {
+          "id": 61213012,
+          "text": "フィーに普通に淹れてもらう",
+          "isSelectSuccess": false,
+          "sceneBranchSelectAffectionMasterId": 1133031
+        }
+      ]
+    },
+    {
+      "line": 28,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213012,
+        "configuration": {
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 29,
+      "type": "bgmPlay",
+      "cue": "10002",
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 30,
+      "type": "bgvStop",
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 31,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213012,
+        "configuration": {
+          "Phrase": {
+            "Text": "確か手引きがあったはずだから、\nそれを見ながら淹れてみてもらえるか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 32,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 33,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "確か手引きがあったはずだから、\nそれを見ながら淹れてみてもらえるか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 34,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213012,
+        "configuration": {
+          "Phrase": {
+            "Text": "……わかった。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 35,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 36,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "……わかった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 12,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 37,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213012,
+        "configuration": {
+          "Phrase": {
+            "Text": "そうしてフィーは、手引きを見ながらつたない手つきで\nお茶を淹れていく――"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 38,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 39,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そうしてフィーは、手引きを見ながらつたない手つきで\nお茶を淹れていく――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 13,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 40,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213012,
+        "configuration": {
+          "Phrase": {
+            "Text": "……できた、どうぞ。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 41,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 42,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "……できた、どうぞ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 14,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 43,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213012,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、ありがとう。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 44,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 45,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ、ありがとう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 15,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 46,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213012,
+        "configuration": {
+          "Phrase": {
+            "Text": "受け取ったお茶を飲む……が、結構苦い。"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 47,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 48,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "受け取ったお茶を飲む……が、結構苦い。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 49,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213012,
+        "configuration": {
+          "Phrase": {
+            "Text": "美味しくなかった……？",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 50,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 51,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "美味しくなかった……？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 17,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 52,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213012,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺の表情から察したのか、フィーがそう聞いてくる。"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 53,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 54,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺の表情から察したのか、フィーがそう聞いてくる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 18,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 55,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213012,
+        "configuration": {
+          "Phrase": {
+            "Text": "まあ、初めてならこんなところじゃないか？\nそれよりありがとうな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 56,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 57,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "まあ、初めてならこんなところじゃないか？\nそれよりありがとうな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 58,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213012,
+        "configuration": {
+          "Phrase": {
+            "Text": "そうお礼を告げるが、フィーはうまく淹れられなかったことで\n少し残念そうな顔を浮かべるのだった。"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 59,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 60,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そうお礼を告げるが、フィーはうまく淹れられなかったことで\n少し残念そうな顔を浮かべるのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213012
+    },
+    {
+      "line": 61,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213011,
+        "configuration": {
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 62,
+      "type": "bgmPlay",
+      "cue": "10002",
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 63,
+      "type": "bgvStop",
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 64,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213011,
+        "configuration": {
+          "Phrase": {
+            "Text": "そうだ、沙耶っぽく演技しながら淹れることはできるか？\n淹れ方の手引きはそこにあるから、それを見ながらでいい。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 65,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 66,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "そうだ、沙耶っぽく演技しながら淹れることはできるか？\n淹れ方の手引きはそこにあるから、それを見ながらでいい。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 22,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 67,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213011,
+        "configuration": {
+          "Phrase": {
+            "Text": "沙耶の演技でお茶を……？\n……ふふ、わかりました。それでは少々お待ちください。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "VoiceAssetIds": [
+              "c113301/Happiness_2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002",
+            "SoundEffect": "joy"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 68,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-23",
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 69,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 70,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "沙耶の演技でお茶を……？\n……ふふ、わかりました。それでは少々お待ちください。",
+      "voice": "c113301/Happiness_2",
+      "layout": "",
+      "sourceFrameOrder": 23,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 71,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213011,
+        "configuration": {
+          "Phrase": {
+            "Text": "早速演技に入るフィー。淹れ方こそ手引きを確認しながらではあったが、\n心なしか、お茶を淹れる仕草は本物の沙耶のように優雅に見えた。"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 72,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 73,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "早速演技に入るフィー。淹れ方こそ手引きを確認しながらではあったが、\n心なしか、お茶を淹れる仕草は本物の沙耶のように優雅に見えた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 24,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 74,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213011,
+        "configuration": {
+          "Phrase": {
+            "Text": "……どうぞ、%usernameusernameuserna%さん。\nお召し上がりください。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 75,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 76,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "……どうぞ、<user>さん。\nお召し上がりください。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 77,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213011,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、ありがとう。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 78,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 79,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ、ありがとう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 26,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 80,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213011,
+        "configuration": {
+          "Phrase": {
+            "Text": "受け取ったお茶を飲む――そのお茶はさすがに沙耶本人が点てたものには\n及ばないものの、初心者とは思えないくらい飲みやすいものだった。"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 81,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 82,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "受け取ったお茶を飲む――そのお茶はさすがに沙耶本人が点てたものには\n及ばないものの、初心者とは思えないくらい飲みやすいものだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 27,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 83,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213011,
+        "configuration": {
+          "Phrase": {
+            "Text": "おお、美味いな。本当に初心者なのか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 84,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 85,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "おお、美味いな。本当に初心者なのか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 28,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 86,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213011,
+        "configuration": {
+          "Phrase": {
+            "Text": "……うん。だけど沙耶がお茶を淹れる姿は覚えてたから。\n%usernameusernameuserna%に美味しいお茶を淹れられてよかった。",
+            "SpeakerName": "フィー",
+            "TeamName": "<color=#e4a8a5>カオスメイデン</color>",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "113303s"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 87,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 88,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "フィー",
+      "text": "……うん。だけど沙耶がお茶を淹れる姿は覚えてたから。\n<user>に美味しいお茶を淹れられてよかった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 29,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 89,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 61076003,
+        "branchId": null,
+        "selectedBranchId": 61213011,
+        "configuration": {
+          "Phrase": {
+            "Text": "そう笑う姿を見ながら、\n俺は改めてフィーの演技の上手さに驚くと共に、感心したのだった。"
+          },
+          "Background": {
+            "AssetId": "20062",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20062",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "113303s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 90,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 91,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そう笑う姿を見ながら、\n俺は改めてフィーの演技の上手さに驚くと共に、感心したのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 30,
+      "branchMasterId": 6121301,
+      "branchSelectionId": 61213011
+    },
+    {
+      "line": 92,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "runtime": "Muv-Luv Girls Garden native-frame interpreter with official Spine WebGL 4.2",
+    "availability": "playable",
+    "source": "登录后的 Windows 客户端资源下载",
+    "sourceFrameCount": 30,
+    "branchGraph": {
+      "occurrences": 1,
+      "branchMasterIds": [
+        6121301
+      ],
+      "uniqueBranchMasterIds": [
+        6121301
+      ]
+    }
+  }
+}
