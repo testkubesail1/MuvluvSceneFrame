@@ -1,0 +1,1458 @@
+{
+  "id": "61081004",
+  "title": "森の中での鍛錬",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "61081004",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-80232.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-80232.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-80232.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-80232.png",
+      "backgrounds": {
+        "80232": "../../assets/muvluv/backgrounds/background-80232.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10002": "../../assets/muvluv/audio/bgm/10002.ogg"
+        },
+        "voice": {},
+        "bgvoice": {},
+        "se": {
+          "surprise": "../../assets/muvluv/audio/se/surprise.ogg",
+          "hush": "../../assets/muvluv/audio/se/hush.ogg",
+          "gasp": "../../assets/muvluv/audio/se/gasp.ogg",
+          "laugh": "../../assets/muvluv/audio/se/laugh.ogg",
+          "joy": "../../assets/muvluv/audio/se/joy.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "163301s": {
+          "key": "163301s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/163301s-5a33dd37aa93/163301s.json",
+          "atlas": "../../assets/muvluv/spine/163301s-5a33dd37aa93/163301s.atlas",
+          "textureBase": "../../assets/muvluv/spine/163301s-5a33dd37aa93/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {}
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10002"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はっ！　――ふっ！　はぁぁぁッ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002",
+            "SoundEffect": "surprise"
+          },
+          "HiddenCharacter": {
+            "AssetId": "163301s",
+            "FacialType": 3,
+            "EmotionType": 4
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002",
+          "SoundEffect": "surprise"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-2"
+    },
+    {
+      "line": 5,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 6,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "はっ！　――ふっ！　はぁぁぁッ！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 7,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "生徒会庁舎の裏手を歩いていると、何やら声がする。\n出所に足を向けると、鍛錬中のアヤの姿があった。"
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 8,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 9,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "生徒会庁舎の裏手を歩いていると、何やら声がする。\n出所に足を向けると、鍛錬中のアヤの姿があった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 10,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "鍛錬中か？　精が出るな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 11,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 12,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "鍛錬中か？　精が出るな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 13,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、貴様か。鍛錬というものは一日にしてならず。\n空いた時間があれば、こうして鍛錬を積むのは当然のことだ。",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 14,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-5"
+    },
+    {
+      "line": 15,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 16,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ああ、貴様か。鍛錬というものは一日にしてならず。\n空いた時間があれば、こうして鍛錬を積むのは当然のことだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 17,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それはいいが、どうしてわざわざこんなところでやっていたんだ？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 18,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 19,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "それはいいが、どうしてわざわざこんなところでやっていたんだ？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 20,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 61081004,
+        "branchId": 6123401,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "門外不出というわけではないが、一部ヤシマの秘伝の技もあるからな。\n大っぴらに人の目がある場所より、こうした場所の方が都合がいいのだ。",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002",
+            "SoundEffect": "gasp"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 9,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002",
+          "SoundEffect": "gasp"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 9,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 21,
+      "type": "soundEffect",
+      "cue": "gasp",
+      "tag": "frame-7"
+    },
+    {
+      "line": 22,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 23,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "門外不出というわけではないが、一部ヤシマの秘伝の技もあるからな。\n大っぴらに人の目がある場所より、こうした場所の方が都合がいいのだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 24,
+      "type": "choice",
+      "branchMasterId": 6123401,
+      "branchType": 3,
+      "requiresSelection": false,
+      "sourceFrameOrder": 7,
+      "options": [
+        {
+          "id": 61234011,
+          "text": "いなくなった方がいいか？",
+          "isSelectSuccess": true,
+          "sceneBranchSelectAffectionMasterId": 1633011
+        },
+        {
+          "id": 61234012,
+          "text": "それはすまなかった",
+          "isSelectSuccess": false,
+          "sceneBranchSelectAffectionMasterId": 1633012
+        }
+      ]
+    },
+    {
+      "line": 25,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": 61234012,
+        "configuration": {
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 26,
+      "type": "bgmPlay",
+      "cue": "10002",
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 27,
+      "type": "bgvStop",
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 28,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": 61234012,
+        "configuration": {
+          "Phrase": {
+            "Text": "それはすまなかったな。\n気になってここまで見にきちまって……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 29,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 30,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "それはすまなかったな。\n気になってここまで見にきちまって……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 9,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 31,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": 61234012,
+        "configuration": {
+          "Phrase": {
+            "Text": "門外不出ではないと言っただろう。\nそこまで気にすることではない。",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002",
+            "SoundEffect": "laugh"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002",
+          "SoundEffect": "laugh"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 32,
+      "type": "soundEffect",
+      "cue": "laugh",
+      "tag": "frame-10",
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 33,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 34,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "門外不出ではないと言っただろう。\nそこまで気にすることではない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 35,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": 61234012,
+        "configuration": {
+          "Phrase": {
+            "Text": "だが、あまり見られると気が散る。\n用事がないのであれば、早々に去ってくれると助かる。",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 36,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 37,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "だが、あまり見られると気が散る。\n用事がないのであれば、早々に去ってくれると助かる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 38,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": 61234012,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、わかった。\nそれじゃ、鍛錬頑張ってな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 39,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 40,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ、わかった。\nそれじゃ、鍛錬頑張ってな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 12,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 41,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": 61234012,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺は早々にその場を後にしたのだった。"
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 42,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 43,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺は早々にその場を後にしたのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 13,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234012
+    },
+    {
+      "line": 44,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": 61234011,
+        "configuration": {
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 45,
+      "type": "bgmPlay",
+      "cue": "10002",
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 46,
+      "type": "bgvStop",
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 47,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": 61234011,
+        "configuration": {
+          "Phrase": {
+            "Text": "もしかして、ここから居なくなった方がいいか？\n出来れば少し見ていたいんだが……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 48,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 49,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "もしかして、ここから居なくなった方がいいか？\n出来れば少し見ていたいんだが……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 15,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 50,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": 61234011,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや、静かにしていてくれるなら構わない。\nヤシマの武術に興味を持ってくれることは嬉しいしな。",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002",
+            "SoundEffect": "joy"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 51,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-16",
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 52,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 53,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "いや、静かにしていてくれるなら構わない。\nヤシマの武術に興味を持ってくれることは嬉しいしな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 54,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": 61234011,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、わかったよ。\nそれなら、少し見させてくれ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 55,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 56,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ、わかったよ。\nそれなら、少し見させてくれ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 17,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 57,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": 61234011,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ。\n――ふっ！　はっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 58,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-18",
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 59,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 60,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ああ。\n――ふっ！　はっ！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 18,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 61,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 61081004,
+        "branchId": null,
+        "selectedBranchId": 61234011,
+        "configuration": {
+          "Phrase": {
+            "Text": "アヤは軽く頷いた後、鍛錬を再開する。\n俺はそんな姿を、飽きるまで眺め続けたのだった。"
+          },
+          "Background": {
+            "AssetId": "80232",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "80232",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 62,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 63,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "アヤは軽く頷いた後、鍛錬を再開する。\n俺はそんな姿を、飽きるまで眺め続けたのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19,
+      "branchMasterId": 6123401,
+      "branchSelectionId": 61234011
+    },
+    {
+      "line": 64,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "availability": "playable",
+    "source": "X版原始剧情档案",
+    "sourceSha256": "bd96aa32dc1c7bdfd1faf2c50e17d47054ffc1f3bb9a1926794ba99ccf0ec3c3",
+    "sourceFrameCount": 19,
+    "masterVersion": "1796716597_1796932799",
+    "branchGraph": {
+      "occurrences": 1,
+      "branchMasterIds": [
+        6123401
+      ],
+      "uniqueBranchMasterIds": [
+        6123401
+      ]
+    }
+  }
+}

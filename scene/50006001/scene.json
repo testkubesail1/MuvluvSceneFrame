@@ -1,0 +1,3065 @@
+{
+  "id": "50006001",
+  "title": "穏やかな日々",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "50006001",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/memoryBackground-30056.png",
+      "bodyA": "../../assets/muvluv/backgrounds/memoryBackground-30056.png",
+      "bodyB": "../../assets/muvluv/backgrounds/memoryBackground-30056.png",
+      "cutin": "../../assets/muvluv/backgrounds/memoryBackground-30056.png",
+      "backgrounds": {
+        "30056": "../../assets/muvluv/backgrounds/memoryBackground-30056.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {},
+        "voice": {
+          "50006001/1": "../../assets/muvluv/audio/voice/175d34f861a06b74292b4786a87bad5a.ogg",
+          "50006001/2": "../../assets/muvluv/audio/voice/3398c888a97e41944ad90167d059ccd6.ogg",
+          "50006001/3": "../../assets/muvluv/audio/voice/52ada0f2f5472204f9845ea57cae40be.ogg",
+          "50006001/4": "../../assets/muvluv/audio/voice/106460fe9879fff41a0880f6919bc48b.ogg",
+          "50006001/5": "../../assets/muvluv/audio/voice/624e271e820262e40a843ca1265c15a6.ogg",
+          "50006001/6": "../../assets/muvluv/audio/voice/d4b62b3ef5e1fc04793a9dd5188a6bfd.ogg",
+          "50006001/7": "../../assets/muvluv/audio/voice/29bd197f458d9224696f484bbc2131d9.ogg",
+          "50006001/8": "../../assets/muvluv/audio/voice/44f7908f7b31b854797100e1cc664b68.ogg",
+          "50006001/9": "../../assets/muvluv/audio/voice/7f5228790682c2145ab7cb5989dfbac5.ogg",
+          "50006001/10": "../../assets/muvluv/audio/voice/97685843de998234fa5939151e610b95.ogg",
+          "50006001/11": "../../assets/muvluv/audio/voice/3702d11f513d95c4babed35d95e8c9fc.ogg",
+          "50006001/12": "../../assets/muvluv/audio/voice/b2bf237dc28a13b4b9f97d772d0c629d.ogg",
+          "50006001/13": "../../assets/muvluv/audio/voice/5554c4ded062ce14b8c255f00d529928.ogg",
+          "50006001/14": "../../assets/muvluv/audio/voice/bd9ea7507c64d6849a8649fd1358d8ac.ogg",
+          "50006001/15": "../../assets/muvluv/audio/voice/dd136a699eae17a4cb65b24dc93e6730.ogg",
+          "50006001/16": "../../assets/muvluv/audio/voice/42169e839fdf24d44a34e1147b8004a8.ogg",
+          "50006001/17": "../../assets/muvluv/audio/voice/1a3e7c3e8cd92024aaa8a50ae52177d4.ogg",
+          "50006001/18": "../../assets/muvluv/audio/voice/6978244b17db9cf4d8070a1d239d9e4c.ogg",
+          "50006001/19": "../../assets/muvluv/audio/voice/1b87eda8eb8f4ed44a13851388838100.ogg",
+          "50006001/20": "../../assets/muvluv/audio/voice/f36d86674122cb44a8ceeae2fba322ff.ogg",
+          "50006001/21": "../../assets/muvluv/audio/voice/80bd43acd38a6d441b36a0b5f383abfa.ogg",
+          "50006001/22": "../../assets/muvluv/audio/voice/397dbdfe98aff644c9573d2e45bcc639.ogg",
+          "50006001/23": "../../assets/muvluv/audio/voice/be0cda95193d58c47b6de72ac31ede64.ogg",
+          "50006001/24": "../../assets/muvluv/audio/voice/98ba24e7282467a4abedc96c9c356af3.ogg",
+          "50006001/25": "../../assets/muvluv/audio/voice/283753a19e253d2418852c32d0c86206.ogg",
+          "50006001/26": "../../assets/muvluv/audio/voice/f86f9a0317f000b4a9a6ca6cc7b42822.ogg",
+          "50006001/27": "../../assets/muvluv/audio/voice/10ddf7888f6bb1442830dee44fb17430.ogg",
+          "50006001/28": "../../assets/muvluv/audio/voice/7fd477e75d184a342b207676c34d8446.ogg",
+          "50006001/29": "../../assets/muvluv/audio/voice/cf1afaf0b919b2d48bc77347754f8c48.ogg",
+          "50006001/30": "../../assets/muvluv/audio/voice/577c2be81ce58c44faeddd243ba6a74e.ogg",
+          "50006001/31": "../../assets/muvluv/audio/voice/257237854e2c42548a48ceb67bae6ca1.ogg",
+          "50006001/32": "../../assets/muvluv/audio/voice/4684a3343e167e3489c2a61244896353.ogg",
+          "50006001/33": "../../assets/muvluv/audio/voice/6905adc5d0b7a6545877c48bccd91c81.ogg",
+          "50006001/34": "../../assets/muvluv/audio/voice/da222d147c1be954aa22c4d5cda636de.ogg",
+          "50006001/35": "../../assets/muvluv/audio/voice/3328771f3320be544b7e9115cb41ef38.ogg",
+          "50006001/36": "../../assets/muvluv/audio/voice/a5cc0b1c22e6d214387575b30bdfe705.ogg",
+          "50006001/37": "../../assets/muvluv/audio/voice/e1f3806304786784f9ed0b72fb36a4b6.ogg",
+          "50006001/38": "../../assets/muvluv/audio/voice/42162faf278a2e444b6c4f0975e08ef1.ogg",
+          "50006001/39": "../../assets/muvluv/audio/voice/d1e88d2c0203a3d4da8d4cf7ec5ca918.ogg",
+          "50006001/40": "../../assets/muvluv/audio/voice/1e5ec8e4c2a5d754ea1d6fed926795d5.ogg",
+          "50006001/41": "../../assets/muvluv/audio/voice/c162465322320914fa6599adf0026828.ogg",
+          "50006001/42": "../../assets/muvluv/audio/voice/7eee3ee9c9d81a0469313d4db4607746.ogg",
+          "50006001/43": "../../assets/muvluv/audio/voice/4363ee11f88db3f409dcdd91595901a5.ogg",
+          "50006001/44": "../../assets/muvluv/audio/voice/19e627ef3864cc04ebd34c217d332840.ogg",
+          "50006001/45": "../../assets/muvluv/audio/voice/e540611ebe47de140b952650357d9c8c.ogg",
+          "50006001/46": "../../assets/muvluv/audio/voice/05b4278c91e3fa942aed77dbd546a1d7.ogg",
+          "50006001/47": "../../assets/muvluv/audio/voice/a04f8c93aee0255458abb0e4966bedd0.ogg",
+          "50006001/48": "../../assets/muvluv/audio/voice/21a61ac658f2b604897f2bb67ed1fdc4.ogg",
+          "50006001/49": "../../assets/muvluv/audio/voice/abcd2b62732e8a241874bf44dbe31a93.ogg",
+          "50006001/50": "../../assets/muvluv/audio/voice/01bd901e6c0c2b347a21ab09da035651.ogg",
+          "50006001/51": "../../assets/muvluv/audio/voice/78e4150a90d0cf746a2092454672425a.ogg",
+          "50006001/52": "../../assets/muvluv/audio/voice/7e681012b39370e4dbe46d0c8dbb6cc2.ogg",
+          "50006001/53": "../../assets/muvluv/audio/voice/4e608c0fd90002b48a52794cc446c094.ogg",
+          "50006001/54": "../../assets/muvluv/audio/voice/25b220fbcc0bded4285a1393218420ce.ogg",
+          "50006001/55": "../../assets/muvluv/audio/voice/8ad1923a1eee29641a592009b4914098.ogg",
+          "50006001/56": "../../assets/muvluv/audio/voice/611ccc43231e7ba4681e0262317b49cb.ogg",
+          "50006001/57": "../../assets/muvluv/audio/voice/629106445865e71458ef56c6627ea2fe.ogg",
+          "50006001/58": "../../assets/muvluv/audio/voice/d75ee0e3de7272c48ad4d2ab2a64f187.ogg",
+          "50006001/59": "../../assets/muvluv/audio/voice/d30ca647237c4344bb12f57a0d5f05c4.ogg"
+        },
+        "bgvoice": {},
+        "se": {}
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": false,
+      "models": {},
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {}
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "VoiceAssetIds": [
+              "50006001/1"
+            ]
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 3,
+      "type": "window",
+      "visible": false
+    },
+    {
+      "line": 4,
+      "type": "voiceOnly",
+      "voice": "50006001/1",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 5,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ふぅ。えっと、指揮官さん。\nこの問題の解き方なんですけど……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/2"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 6,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 7,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……ふぅ。えっと、指揮官さん。\nこの問題の解き方なんですけど……",
+      "voice": "50006001/2",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 8,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "VoiceAssetIds": [
+              "50006001/3"
+            ]
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 9,
+      "type": "window",
+      "visible": false
+    },
+    {
+      "line": 10,
+      "type": "voiceOnly",
+      "voice": "50006001/3",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 11,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……あれ？　指揮官さん……？",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/4"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 12,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 13,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……あれ？　指揮官さん……？",
+      "voice": "50006001/4",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 14,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……指揮官さん……ノートの手が止まっちゃってますよ……？",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/5"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 15,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 16,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……指揮官さん……ノートの手が止まっちゃってますよ……？",
+      "voice": "50006001/5",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 17,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ふふっ、なんだぁ。すやすや眠っちゃってます……\nずいぶんお疲れだったんですね……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/6"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 18,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 19,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……ふふっ、なんだぁ。すやすや眠っちゃってます……\nずいぶんお疲れだったんですね……",
+      "voice": "50006001/6",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 20,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "VoiceAssetIds": [
+              "50006001/7"
+            ]
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 21,
+      "type": "window",
+      "visible": false
+    },
+    {
+      "line": 22,
+      "type": "voiceOnly",
+      "voice": "50006001/7",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 23,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……指揮官さん、起きてください……？\nこんなところで寝ちゃったら、風邪ひいちゃいますよ……？",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/8"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 24,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 25,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……指揮官さん、起きてください……？\nこんなところで寝ちゃったら、風邪ひいちゃいますよ……？",
+      "voice": "50006001/8",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 26,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……指揮官さん……？　ベッドで横になった方がいいですよ……？\n…………指揮官さ〜ん？",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/9"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 27,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 28,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……指揮官さん……？　ベッドで横になった方がいいですよ……？\n…………指揮官さ〜ん？",
+      "voice": "50006001/9",
+      "layout": "",
+      "sourceFrameOrder": 10
+    },
+    {
+      "line": 29,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……うーん、全然起きそうにないです……ふふっ、ぐっすりですね……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/10"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 30,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 31,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……うーん、全然起きそうにないです……ふふっ、ぐっすりですね……",
+      "voice": "50006001/10",
+      "layout": "",
+      "sourceFrameOrder": 11
+    },
+    {
+      "line": 32,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……しょうがないですね……\nもうちょっとぐらい寝てても大丈夫ですから……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/11"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 33,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 34,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……しょうがないですね……\nもうちょっとぐらい寝てても大丈夫ですから……",
+      "voice": "50006001/11",
+      "layout": "",
+      "sourceFrameOrder": 12
+    },
+    {
+      "line": 35,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ふぅ…………んふふ、指揮官さんの寝顔……\n近くで見ちゃいました……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/12"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 36,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 37,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……ふぅ…………んふふ、指揮官さんの寝顔……\n近くで見ちゃいました……",
+      "voice": "50006001/12",
+      "layout": "",
+      "sourceFrameOrder": 13
+    },
+    {
+      "line": 38,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "VoiceAssetIds": [
+              "50006001/13"
+            ]
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 39,
+      "type": "window",
+      "visible": false
+    },
+    {
+      "line": 40,
+      "type": "voiceOnly",
+      "voice": "50006001/13",
+      "sourceFrameOrder": 14
+    },
+    {
+      "line": 41,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……やっぱり、指揮官さんの寝顔って……すごく素敵です……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/14"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 42,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 43,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……やっぱり、指揮官さんの寝顔って……すごく素敵です……",
+      "voice": "50006001/14",
+      "layout": "",
+      "sourceFrameOrder": 15
+    },
+    {
+      "line": 44,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……普段は凛としてて、頼もしくて、引っ張っていってくれる。こうして\n眠ってる姿は……なんだか、子どもみたいで……とっても可愛いです♪",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/15"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 45,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 46,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……普段は凛としてて、頼もしくて、引っ張っていってくれる。こうして\n眠ってる姿は……なんだか、子どもみたいで……とっても可愛いです♪",
+      "voice": "50006001/15",
+      "layout": "",
+      "sourceFrameOrder": 16
+    },
+    {
+      "line": 47,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……あ、髪……サラサラです…………ふふっ、触っちゃいました……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/16"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 48,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 49,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……あ、髪……サラサラです…………ふふっ、触っちゃいました……",
+      "voice": "50006001/16",
+      "layout": "",
+      "sourceFrameOrder": 17
+    },
+    {
+      "line": 50,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "VoiceAssetIds": [
+              "50006001/17"
+            ]
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 51,
+      "type": "window",
+      "visible": false
+    },
+    {
+      "line": 52,
+      "type": "voiceOnly",
+      "voice": "50006001/17",
+      "sourceFrameOrder": 18
+    },
+    {
+      "line": 53,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……いつも、私のこと……助けてくれて、ありがとうございます……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/18"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 54,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 55,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……いつも、私のこと……助けてくれて、ありがとうございます……",
+      "voice": "50006001/18",
+      "layout": "",
+      "sourceFrameOrder": 19
+    },
+    {
+      "line": 56,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……目の前のことに集中しすぎて周りが見えなくなった時も、ドジをして\n落ち込んでいる時も……指揮官さんは、優しく導いてくれました……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/19"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 57,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 58,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……目の前のことに集中しすぎて周りが見えなくなった時も、ドジをして\n落ち込んでいる時も……指揮官さんは、優しく導いてくれました……",
+      "voice": "50006001/19",
+      "layout": "",
+      "sourceFrameOrder": 20
+    },
+    {
+      "line": 59,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "VoiceAssetIds": [
+              "50006001/20"
+            ]
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 60,
+      "type": "window",
+      "visible": false
+    },
+    {
+      "line": 61,
+      "type": "voiceOnly",
+      "voice": "50006001/20",
+      "sourceFrameOrder": 21
+    },
+    {
+      "line": 62,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……『迷ったら、ひとつ前に踏み出す』……指揮官さんに導いて\nもらったから、こんなふうに考えられるようになったんです……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/21"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 63,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 64,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……『迷ったら、ひとつ前に踏み出す』……指揮官さんに導いて\nもらったから、こんなふうに考えられるようになったんです……",
+      "voice": "50006001/21",
+      "layout": "",
+      "sourceFrameOrder": 22
+    },
+    {
+      "line": 65,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……だから……私……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/22"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 66,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 67,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……だから……私……",
+      "voice": "50006001/22",
+      "layout": "",
+      "sourceFrameOrder": 23
+    },
+    {
+      "line": 68,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ふぅ……っ…………どうしよう、胸が……\nすごくドキドキしてきました……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/23"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 69,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 70,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……ふぅ……っ…………どうしよう、胸が……\nすごくドキドキしてきました……",
+      "voice": "50006001/23",
+      "layout": "",
+      "sourceFrameOrder": 24
+    },
+    {
+      "line": 71,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……本当は……私……勉強が終わった後も…\n…もっともっと、指揮官さんと一緒にお話ししたかったんです……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/24"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 72,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 73,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……本当は……私……勉強が終わった後も…\n…もっともっと、指揮官さんと一緒にお話ししたかったんです……",
+      "voice": "50006001/24",
+      "layout": "",
+      "sourceFrameOrder": 25
+    },
+    {
+      "line": 74,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……今日のお勉強が終わったら、一緒にお茶を飲んだり……\n好きな食べ物の話とか、たくさんしたくて……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/25"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 75,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 76,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……今日のお勉強が終わったら、一緒にお茶を飲んだり……\n好きな食べ物の話とか、たくさんしたくて……",
+      "voice": "50006001/25",
+      "layout": "",
+      "sourceFrameOrder": 26
+    },
+    {
+      "line": 77,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……二人きりの時間、終わってほしくないなぁって……ずっと、\nこうして指揮官さんの隣にいたいなぁって……思っちゃってました……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/26"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 78,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 79,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……二人きりの時間、終わってほしくないなぁって……ずっと、\nこうして指揮官さんの隣にいたいなぁって……思っちゃってました……",
+      "voice": "50006001/26",
+      "layout": "",
+      "sourceFrameOrder": 27
+    },
+    {
+      "line": 80,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "VoiceAssetIds": [
+              "50006001/27"
+            ]
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 81,
+      "type": "window",
+      "visible": false
+    },
+    {
+      "line": 82,
+      "type": "voiceOnly",
+      "voice": "50006001/27",
+      "sourceFrameOrder": 28
+    },
+    {
+      "line": 83,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……私……なんてこと考えてるんだろう……\n顔、火が出そうなくらい熱いです……っ",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/28"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 84,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 85,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……私……なんてこと考えてるんだろう……\n顔、火が出そうなくらい熱いです……っ",
+      "voice": "50006001/28",
+      "layout": "",
+      "sourceFrameOrder": 29
+    },
+    {
+      "line": 86,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……でも……もう、自分の気持ちに……嘘はつけません……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/29"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 87,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 88,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……でも……もう、自分の気持ちに……嘘はつけません……",
+      "voice": "50006001/29",
+      "layout": "",
+      "sourceFrameOrder": 30
+    },
+    {
+      "line": 89,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ねぇ、指揮官さん……？　……聞こえてません、よね……？",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/30"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 90,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 91,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……ねぇ、指揮官さん……？　……聞こえてません、よね……？",
+      "voice": "50006001/30",
+      "layout": "",
+      "sourceFrameOrder": 31
+    },
+    {
+      "line": 92,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……私……指揮官さんのことが……っ……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/31"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 93,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 94,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……私……指揮官さんのことが……っ……",
+      "voice": "50006001/31",
+      "layout": "",
+      "sourceFrameOrder": 32
+    },
+    {
+      "line": 95,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……誰よりも大切で……\nずっと、そばにいたいって思ってて……だから……私……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/32"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 96,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 97,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……誰よりも大切で……\nずっと、そばにいたいって思ってて……だから……私……",
+      "voice": "50006001/32",
+      "layout": "",
+      "sourceFrameOrder": 33
+    },
+    {
+      "line": 98,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "VoiceAssetIds": [
+              "50006001/33"
+            ]
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 99,
+      "type": "window",
+      "visible": false
+    },
+    {
+      "line": 100,
+      "type": "voiceOnly",
+      "voice": "50006001/33",
+      "sourceFrameOrder": 34
+    },
+    {
+      "line": 101,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……言えませんでした……ふふっ、眠ってる指揮官さんになら\n言えるかも、なんて……私、卑怯ですね……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/34"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 102,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 103,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……言えませんでした……ふふっ、眠ってる指揮官さんになら\n言えるかも、なんて……私、卑怯ですね……",
+      "voice": "50006001/34",
+      "layout": "",
+      "sourceFrameOrder": 35
+    },
+    {
+      "line": 104,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 36,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……でも……いつか、起きてる指揮官さんにも……\nちゃんと伝えられたらいいな……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/35"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 105,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 106,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……でも……いつか、起きてる指揮官さんにも……\nちゃんと伝えられたらいいな……",
+      "voice": "50006001/35",
+      "layout": "",
+      "sourceFrameOrder": 36
+    },
+    {
+      "line": 107,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 37,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……あ、いけない。このままじゃ、\n本当に指揮官さん風邪ひいちゃいます……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/36"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 108,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 109,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……あ、いけない。このままじゃ、\n本当に指揮官さん風邪ひいちゃいます……",
+      "voice": "50006001/36",
+      "layout": "",
+      "sourceFrameOrder": 37
+    },
+    {
+      "line": 110,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 38,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……指揮官さん、寒くないですか……？\nブランケット、持ってきますね……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/37"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 111,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 112,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……指揮官さん、寒くないですか……？\nブランケット、持ってきますね……",
+      "voice": "50006001/37",
+      "layout": "",
+      "sourceFrameOrder": 38
+    },
+    {
+      "line": 113,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 39,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "VoiceAssetIds": [
+              "50006001/38"
+            ]
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 114,
+      "type": "window",
+      "visible": false
+    },
+    {
+      "line": 115,
+      "type": "voiceOnly",
+      "voice": "50006001/38",
+      "sourceFrameOrder": 39
+    },
+    {
+      "line": 116,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 40,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……よいしょっと。肩までしっかり、かけておきますね……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/39"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 117,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 118,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……よいしょっと。肩までしっかり、かけておきますね……",
+      "voice": "50006001/39",
+      "layout": "",
+      "sourceFrameOrder": 40
+    },
+    {
+      "line": 119,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 41,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ふふっ。これで、あったかいですね……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/40"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 120,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 121,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……ふふっ。これで、あったかいですね……",
+      "voice": "50006001/40",
+      "layout": "",
+      "sourceFrameOrder": 41
+    },
+    {
+      "line": 122,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 42,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……よしよし……今日も一日、お疲れ様でした……指揮官さん……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/41"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 123,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 124,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……よしよし……今日も一日、お疲れ様でした……指揮官さん……",
+      "voice": "50006001/41",
+      "layout": "",
+      "sourceFrameOrder": 42
+    },
+    {
+      "line": 125,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 43,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "VoiceAssetIds": [
+              "50006001/42"
+            ]
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 126,
+      "type": "window",
+      "visible": false
+    },
+    {
+      "line": 127,
+      "type": "voiceOnly",
+      "voice": "50006001/42",
+      "sourceFrameOrder": 43
+    },
+    {
+      "line": 128,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 44,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……私……指揮官さんの隣で、ちょっとだけ、眠ってもいいですか……？",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/43"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 129,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 130,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……私……指揮官さんの隣で、ちょっとだけ、眠ってもいいですか……？",
+      "voice": "50006001/43",
+      "layout": "",
+      "sourceFrameOrder": 44
+    },
+    {
+      "line": 131,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 45,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……あっ……さすがにこれだと、近すぎるかな……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/44"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 132,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 133,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……あっ……さすがにこれだと、近すぎるかな……",
+      "voice": "50006001/44",
+      "layout": "",
+      "sourceFrameOrder": 45
+    },
+    {
+      "line": 134,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 46,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……でも……ほんの少しだけなら……いいでしょうか……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/45"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 135,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 136,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……でも……ほんの少しだけなら……いいでしょうか……",
+      "voice": "50006001/45",
+      "layout": "",
+      "sourceFrameOrder": 46
+    },
+    {
+      "line": 137,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 47,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……すーっ、はーっ……し、失礼します……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/46"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 138,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 139,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……すーっ、はーっ……し、失礼します……",
+      "voice": "50006001/46",
+      "layout": "",
+      "sourceFrameOrder": 47
+    },
+    {
+      "line": 140,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 48,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "えへへ……すごく、あったかいです……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/47"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 141,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 142,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "えへへ……すごく、あったかいです……",
+      "voice": "50006001/47",
+      "layout": "",
+      "sourceFrameOrder": 48
+    },
+    {
+      "line": 143,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 49,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……シリウスシュガーのみんなにも……\n明日、美味しいお弁当作って持っていきましょうね……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/48"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 144,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 145,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……シリウスシュガーのみんなにも……\n明日、美味しいお弁当作って持っていきましょうね……",
+      "voice": "50006001/48",
+      "layout": "",
+      "sourceFrameOrder": 49
+    },
+    {
+      "line": 146,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 50,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……指揮官さんには……特別に、オムライス作っちゃいます……\n……ふふっ……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/49"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 147,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 148,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……指揮官さんには……特別に、オムライス作っちゃいます……\n……ふふっ……",
+      "voice": "50006001/49",
+      "layout": "",
+      "sourceFrameOrder": 50
+    },
+    {
+      "line": 149,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 51,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……んぅ…………明日も、これからも……ずっと、一緒に……\nいさせて…………ください…………",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/50"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 150,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 151,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……んぅ…………明日も、これからも……ずっと、一緒に……\nいさせて…………ください…………",
+      "voice": "50006001/50",
+      "layout": "",
+      "sourceFrameOrder": 51
+    },
+    {
+      "line": 152,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 52,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……おやすみなさい……指揮官さん……\n……大切な、私の指揮官さん……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/51"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 153,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 154,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……おやすみなさい……指揮官さん……\n……大切な、私の指揮官さん……",
+      "voice": "50006001/51",
+      "layout": "",
+      "sourceFrameOrder": 52
+    },
+    {
+      "line": 155,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 53,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ふふっ…………えへへ……すぅ……\n……すぅ……んぅ…………すぅ……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/52"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 156,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 157,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……ふふっ…………えへへ……すぅ……\n……すぅ……んぅ…………すぅ……",
+      "voice": "50006001/52",
+      "layout": "",
+      "sourceFrameOrder": 53
+    },
+    {
+      "line": 158,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 54,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……むにゃ……わたし……指揮官さんのこと……\nもっと……知りたいです……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/53"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 159,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 160,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……むにゃ……わたし……指揮官さんのこと……\nもっと……知りたいです……",
+      "voice": "50006001/53",
+      "layout": "",
+      "sourceFrameOrder": 54
+    },
+    {
+      "line": 161,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 55,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……むにゃ…………ずっと……指揮官さんのそばに……\n……すぅ…………すぅ…………んふ……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/54"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 162,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 163,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……むにゃ…………ずっと……指揮官さんのそばに……\n……すぅ…………すぅ…………んふ……",
+      "voice": "50006001/54",
+      "layout": "",
+      "sourceFrameOrder": 55
+    },
+    {
+      "line": 164,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 56,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ずっと……一緒に……いさせて……\n……ください…………すぅ……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/55"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 165,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 166,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……ずっと……一緒に……いさせて……\n……ください…………すぅ……",
+      "voice": "50006001/55",
+      "layout": "",
+      "sourceFrameOrder": 56
+    },
+    {
+      "line": 167,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 57,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……すぅ…………すぅ……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/56"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 168,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 169,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……すぅ…………すぅ……",
+      "voice": "50006001/56",
+      "layout": "",
+      "sourceFrameOrder": 57
+    },
+    {
+      "line": 170,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 58,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……むにゃ……\n……また……おいしいごはん……作りますね……すぅ……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/57"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 171,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 172,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……むにゃ……\n……また……おいしいごはん……作りますね……すぅ……",
+      "voice": "50006001/57",
+      "layout": "",
+      "sourceFrameOrder": 58
+    },
+    {
+      "line": 173,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 59,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……指揮官さんに……いっぱい……喜んでもらえるように……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/58"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 174,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 175,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……指揮官さんに……いっぱい……喜んでもらえるように……",
+      "voice": "50006001/58",
+      "layout": "",
+      "sourceFrameOrder": 59
+    },
+    {
+      "line": 176,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 60,
+        "sceneId": 50006001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……すぅ…………すぅ……",
+            "SpeakerName": "める",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "50006001/59"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "100201"
+          },
+          "Background": {
+            "Type": 4,
+            "AssetId": "30056"
+          }
+        },
+        "background": {
+          "Type": 4,
+          "AssetId": "30056"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 177,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 178,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "める",
+      "text": "……すぅ…………すぅ……",
+      "voice": "50006001/59",
+      "layout": "",
+      "sourceFrameOrder": 60
+    }
+  ],
+  "notes": {
+    "availability": "playable",
+    "source": "原始bin",
+    "sourceSha256": "d195bcf0f0fda117d62a05867d7a826f23379795f2d8d0192510fad125c1357e",
+    "sourceFrameCount": 60,
+    "masterVersion": "1795733153_1795733153",
+    "branchGraph": {
+      "occurrences": 0,
+      "branchMasterIds": [],
+      "uniqueBranchMasterIds": []
+    }
+  }
+}

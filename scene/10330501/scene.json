@@ -1,0 +1,7921 @@
+{
+  "id": "10330501",
+  "title": "友好の条件",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "10330501",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-50012.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-50012.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-50012.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-50012.png",
+      "backgrounds": {
+        "50012": "../../assets/muvluv/backgrounds/background-50012.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10040": "../../assets/muvluv/audio/bgm/10040.ogg",
+          "10012": "../../assets/muvluv/audio/bgm/10012.ogg",
+          "10003": "../../assets/muvluv/audio/bgm/10003.ogg"
+        },
+        "voice": {
+          "10330501/1": "../../assets/muvluv/audio/voice/e7dbcac1427388a4db518d2bf5078466.ogg",
+          "10330501/2": "../../assets/muvluv/audio/voice/818b0f8cf762ba14d835041767afb018.ogg",
+          "10330501/3": "../../assets/muvluv/audio/voice/e364b48f9b2412441a8de603e21f652f.ogg",
+          "10330501/4": "../../assets/muvluv/audio/voice/0bb9fb6117d95694880a09f307e4b3b9.ogg",
+          "10330501/5": "../../assets/muvluv/audio/voice/e3834e597a7231e4c8f6d55fa32fe6d1.ogg",
+          "10330501/6": "../../assets/muvluv/audio/voice/4569dd5711865bb48b67cce79795349e.ogg",
+          "10330501/7": "../../assets/muvluv/audio/voice/c29195438b25c8e4e9984a59cabfc6cb.ogg",
+          "10330501/8": "../../assets/muvluv/audio/voice/8ee5e651f8af19a41a6254446cae2e94.ogg",
+          "10330501/9": "../../assets/muvluv/audio/voice/31b40bf6f047684458a40420588cf865.ogg",
+          "10330501/10": "../../assets/muvluv/audio/voice/03470746133e81248b013df6354395c5.ogg",
+          "10330501/11": "../../assets/muvluv/audio/voice/e82e6f82dee8ad842a27bc9eed3ae640.ogg",
+          "10330501/12": "../../assets/muvluv/audio/voice/5af61581dcba607408512a30f70ec309.ogg",
+          "10330501/13": "../../assets/muvluv/audio/voice/89a05e7c8fcb50d4cbabcaac5d18af88.ogg",
+          "10330501/14": "../../assets/muvluv/audio/voice/fde63241801e6dd49a1fd62191fbf62e.ogg",
+          "10330501/15": "../../assets/muvluv/audio/voice/0e7a7b6a1e3bae94484b03762220a2f4.ogg",
+          "10330501/16": "../../assets/muvluv/audio/voice/b1552588b84408b4aac0d5aa32928104.ogg",
+          "10330501/17": "../../assets/muvluv/audio/voice/f2f04e5c9ad1c8648a01e67da56f39e4.ogg",
+          "10330501/18": "../../assets/muvluv/audio/voice/38582efbfd8727b43a85c17687c12f71.ogg",
+          "10330501/19": "../../assets/muvluv/audio/voice/464030398f6f9564cb7d9e9b1586c742.ogg",
+          "10330501/20": "../../assets/muvluv/audio/voice/a9e2147f90a4ad545885d53ef670f9a3.ogg",
+          "10330501/21": "../../assets/muvluv/audio/voice/9e02f84fe878cd54e91dd2071f517087.ogg",
+          "10330501/22": "../../assets/muvluv/audio/voice/662e4d69ebe9a7b4cb15337003407e1f.ogg",
+          "10330501/23": "../../assets/muvluv/audio/voice/11a2fa70f5841ad4baa81aac775f62c5.ogg",
+          "10330501/24": "../../assets/muvluv/audio/voice/5b5fd027e88f5f64488ac573733feaaa.ogg",
+          "10330501/25": "../../assets/muvluv/audio/voice/ff223b2b11fd8fa40aa8a68613588591.ogg",
+          "10330501/26": "../../assets/muvluv/audio/voice/fbcfc0af7d32a204ea68d41fce4e6afc.ogg",
+          "10330501/27": "../../assets/muvluv/audio/voice/1df27626e49be5846970bb0932e48b21.ogg",
+          "10330501/28": "../../assets/muvluv/audio/voice/9d80ac3cec350944c8b6e94a6b8291a6.ogg",
+          "10330501/29": "../../assets/muvluv/audio/voice/3f4a9d0ed9b24b242a088fc46f33fad5.ogg",
+          "10330501/30": "../../assets/muvluv/audio/voice/95127a105a7634943a5a2b2b74bd1177.ogg",
+          "10330501/31": "../../assets/muvluv/audio/voice/2fec296b1eced454f8d61471d36326c5.ogg",
+          "10330501/32": "../../assets/muvluv/audio/voice/81bccae3350f6e94d92e3b8c5de4a8de.ogg",
+          "10330501/33": "../../assets/muvluv/audio/voice/e29e3c9821689da4694ffa7f252dd86d.ogg",
+          "10330501/34": "../../assets/muvluv/audio/voice/137bd0e2bde75354e8626d8bbdd581ac.ogg",
+          "10330501/35": "../../assets/muvluv/audio/voice/35bbd199336ae7949b3b3f4160d1d9b8.ogg",
+          "10330501/36": "../../assets/muvluv/audio/voice/783128940234c46429ca56e6e32fc3d1.ogg",
+          "10330501/37": "../../assets/muvluv/audio/voice/aff1b707722001d4a87a8a87ffa7b36b.ogg",
+          "10330501/38": "../../assets/muvluv/audio/voice/f97a729139cd03243a77cb6b20f5be8d.ogg",
+          "10330501/39": "../../assets/muvluv/audio/voice/70ec26a9a29422742b1f223a88c9f58d.ogg",
+          "10330501/40": "../../assets/muvluv/audio/voice/af398ad1fe8e99f44baaeab12f77b97f.ogg",
+          "10330501/41": "../../assets/muvluv/audio/voice/00aeac693f02f744b9febd612801adc9.ogg",
+          "10330501/42": "../../assets/muvluv/audio/voice/bb20d38aa62a215438ee658be52892b2.ogg",
+          "10330501/43": "../../assets/muvluv/audio/voice/096d5297ab14f164bba57f998ee1c4da.ogg",
+          "10330501/1_1": "../../assets/muvluv/audio/voice/634ade4aab9a8c64fb341c0f16807919.ogg",
+          "10330501/44": "../../assets/muvluv/audio/voice/f0bd6c9ffdd1b1940bc9e913bb935e77.ogg",
+          "10330501/45": "../../assets/muvluv/audio/voice/2e8cdbb20cd9b7a4fa68ef8df357e822.ogg",
+          "10330501/46": "../../assets/muvluv/audio/voice/4d4c03ea4db39784ead92acd69ea28c5.ogg",
+          "10330501/47": "../../assets/muvluv/audio/voice/e7cbfaf2f3cfe00439a08e71e679c621.ogg"
+        },
+        "bgvoice": {},
+        "se": {
+          "sigh": "../../assets/muvluv/audio/se/sigh.ogg",
+          "gasp": "../../assets/muvluv/audio/se/gasp.ogg",
+          "hush": "../../assets/muvluv/audio/se/hush.ogg",
+          "surprise": "../../assets/muvluv/audio/se/surprise.ogg",
+          "grump": "../../assets/muvluv/audio/se/grump.ogg",
+          "depression": "../../assets/muvluv/audio/se/depression.ogg",
+          "huh": "../../assets/muvluv/audio/se/huh.ogg",
+          "joy": "../../assets/muvluv/audio/se/joy.ogg",
+          "spark": "../../assets/muvluv/audio/se/spark.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "154302s": {
+          "key": "154302s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/154302s/154302s.json",
+          "atlas": "../../assets/muvluv/spine/154302s/154302s.atlas",
+          "textureBase": "../../assets/muvluv/spine/154302s/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "n10001": {
+          "key": "n10001",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/n10001/n10001.json",
+          "atlas": "../../assets/muvluv/spine/n10001/n10001.atlas",
+          "textureBase": "../../assets/muvluv/spine/n10001/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "n10063": {
+          "key": "n10063",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/n10063/n10063.json",
+          "atlas": "../../assets/muvluv/spine/n10063/n10063.atlas",
+          "textureBase": "../../assets/muvluv/spine/n10063/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "n10002": {
+          "key": "n10002",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/n10002/n10002.json",
+          "atlas": "../../assets/muvluv/spine/n10002/n10002.atlas",
+          "textureBase": "../../assets/muvluv/spine/n10002/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {}
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10040"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "数日後――俺、会長、コトハ、\nファルファッラ、ピコの５人が再び会長室に集まった。"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          "Character2": {
+            "AssetId": "n10001",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          "Character3": {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "n10001",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "数日後――俺、会長、コトハ、\nファルファッラ、ピコの５人が再び会長室に集まった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "各行政府からの返答をご報告いたします。\n予想どおり、本件は学園に一任されました。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/1"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character4": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 8,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "各行政府からの返答をご報告いたします。\n予想どおり、本件は学園に一任されました。",
+      "voice": "10330501/1",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 9,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……やっぱり、そうなったか。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character4": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 10,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 11,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……やっぱり、そうなったか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 12,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "文面は実に丁重でしたよ。\nそれだけを見れば、名誉な役割を託された形ですね。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/2"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character4": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 13,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 14,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "文面は実に丁重でしたよ。\nそれだけを見れば、名誉な役割を託された形ですね。",
+      "voice": "10330501/2",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 15,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ずいぶんと、うやうやしいものね。\n今の行政府には、大きな火種を抱える余裕もないか。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/3"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040",
+            "SoundEffect": "sigh"
+          },
+          "Character3": {
+            "AssetId": "154302s",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          },
+          "Character4": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 16,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-6"
+    },
+    {
+      "line": 17,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 18,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "ずいぶんと、うやうやしいものね。\n今の行政府には、大きな火種を抱える余裕もないか。",
+      "voice": "10330501/3",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 19,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ええ。『名誉』なことに、\n失敗すれば学園の責任ですから。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/4"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "154302s",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          "Character4": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11100,
+              -11000
+            ],
+            "MovePathDuration": 400
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11100,
+              -11000
+            ],
+            "MovePathDuration": 400
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 20,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 21,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "ええ。『名誉』なことに、\n失敗すれば学園の責任ですから。",
+      "voice": "10330501/4",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 22,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……言い方が笑えないな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 23,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 24,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……言い方が笑えないな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 25,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それで、相手とはその後も何度かメッセージを交わしたんだよな？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 26,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 27,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "それで、相手とはその後も何度かメッセージを交わしたんだよな？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 28,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はい。先方からの追加の返答を受けて、\n相手の事情が少しずつ見えてきました。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/5"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              -2500,
+              -2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          },
+          "Character2": {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              -2500,
+              -2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          },
+          {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 29,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 30,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "はい。先方からの追加の返答を受けて、\n相手の事情が少しずつ見えてきました。",
+      "voice": "10330501/5",
+      "layout": "",
+      "sourceFrameOrder": 10
+    },
+    {
+      "line": 31,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そこは私から説明するわ。\nまず、相手はアマツカゼ乗組員の末裔を名乗っている。",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040",
+            "SoundEffect": "gasp"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          },
+          "Character2": {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "EmotionType": 9
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040",
+          "SoundEffect": "gasp"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          },
+          {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "EmotionType": 9
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 32,
+      "type": "soundEffect",
+      "cue": "gasp",
+      "tag": "frame-11"
+    },
+    {
+      "line": 33,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 34,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "そこは私から説明するわ。\nまず、相手はアマツカゼ乗組員の末裔を名乗っている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11
+    },
+    {
+      "line": 35,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "やはり……\nイザナミの記録とも符合するな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 36,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 37,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "やはり……\nイザナミの記録とも符合するな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 12
+    },
+    {
+      "line": 38,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "彼らが暮らす大陸の呼び名は、『陽だまり』。\nそこには４つの『クニ』というものがあるそうよ。",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character1": {
+            "AssetId": "n10063",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10063",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 39,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 40,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "彼らが暮らす大陸の呼び名は、『陽だまり』。\nそこには４つの『クニ』というものがあるそうよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 13
+    },
+    {
+      "line": 41,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "国……国家。お前らはその概念はわかるか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 42,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 43,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "国……国家。お前らはその概念はわかるか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 14
+    },
+    {
+      "line": 44,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "とりあえずは、アマツなど各地区の規模をさらに大きくし、\n独立性を高めたものと解釈しています。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/6"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 12,
+            "FadeInType": 1
+          },
+          "Character2": {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 12,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 45,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-15"
+    },
+    {
+      "line": 46,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 47,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "とりあえずは、アマツなど各地区の規模をさらに大きくし、\n独立性を高めたものと解釈しています。",
+      "voice": "10330501/6",
+      "layout": "",
+      "sourceFrameOrder": 15
+    },
+    {
+      "line": 48,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "つまりひとつの組織名を指すのではなく、\n地域全体とその勢力を指す名称なのですね！",
+            "SpeakerName": "ピコ",
+            "VoiceAssetIds": [
+              "10330501/7"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10001"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          "Character2": {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 49,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-16"
+    },
+    {
+      "line": 50,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 51,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ピコ",
+      "text": "つまりひとつの組織名を指すのではなく、\n地域全体とその勢力を指す名称なのですね！",
+      "voice": "10330501/7",
+      "layout": "",
+      "sourceFrameOrder": 16
+    },
+    {
+      "line": 52,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "次から次へと、ほんと聞いたことのない概念ばかりね……\nまあ、既存のものに置き換えやすいものなら、意味としてはわかるけど。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/8"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040",
+            "SoundEffect": "grump"
+          },
+          "Character3": {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 14,
+            "FadeInType": 1
+          },
+          "Character4": {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 14,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 53,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-17"
+    },
+    {
+      "line": 54,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 55,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "次から次へと、ほんと聞いたことのない概念ばかりね……\nまあ、既存のものに置き換えやすいものなら、意味としてはわかるけど。",
+      "voice": "10330501/8",
+      "layout": "",
+      "sourceFrameOrder": 17
+    },
+    {
+      "line": 56,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その４つの国は共同で『<r=とかいひょうぎかい>渡界評議会</r>』を設立。\nそこが、この島への接触を試みた主体だそうよ。",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          "Character4": {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 57,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 58,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "その４つの国は共同で『渡界評議会』を設立。\nそこが、この島への接触を試みた主体だそうよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 18
+    },
+    {
+      "line": 59,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "複数の地区――国が、共同で……\nそれだけ、この接触を重要視しているのね。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/9"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          "Character4": {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 60,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 61,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "複数の地区――国が、共同で……\nそれだけ、この接触を重要視しているのね。",
+      "voice": "10330501/9",
+      "layout": "",
+      "sourceFrameOrder": 19
+    },
+    {
+      "line": 62,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そして、友好の具体的な第一歩として……\n学園に５人の留学生を派遣したいと言ってきたわ。",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          "Character4": {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 63,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 64,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "そして、友好の具体的な第一歩として……\n学園に５人の留学生を派遣したいと言ってきたわ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20
+    },
+    {
+      "line": 65,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……は？　留学生？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 66,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 67,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……は？　留学生？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 21
+    },
+    {
+      "line": 68,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はい。学生をこちらに迎え入れてほしい、\nという申し出です。もちろん、ザルトゥーム学園に。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/10"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 69,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 70,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "はい。学生をこちらに迎え入れてほしい、\nという申し出です。もちろん、ザルトゥーム学園に。",
+      "voice": "10330501/10",
+      "layout": "",
+      "sourceFrameOrder": 22
+    },
+    {
+      "line": 71,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それも、全員女性です。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/11"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 72,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 73,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "それも、全員女性です。",
+      "voice": "10330501/11",
+      "layout": "",
+      "sourceFrameOrder": 23
+    },
+    {
+      "line": 74,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なぜ留学生なんだ？\n外交団を送るなら、まだわかるんだが……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 75,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 76,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "なぜ留学生なんだ？\n外交団を送るなら、まだわかるんだが……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 24
+    },
+    {
+      "line": 77,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "初めて接触する文明同士の交渉だ。\nわざわざ『学園への留学』という形を取る理由が読めない。"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 78,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 79,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "初めて接触する文明同士の交渉だ。\nわざわざ『学園への留学』という形を取る理由が読めない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 25
+    },
+    {
+      "line": 80,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "地球では誠意の証に、若者を人質として送った例も。\n向こうにとっても、最上級の誠意かもしれません。",
+            "SpeakerName": "ピコ",
+            "VoiceAssetIds": [
+              "10330501/12"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10001"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040",
+            "SoundEffect": "depression"
+          },
+          "Character1": {
+            "AssetId": "n10001",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "n10001",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 81,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-26"
+    },
+    {
+      "line": 82,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 83,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ピコ",
+      "text": "地球では誠意の証に、若者を人質として送った例も。\n向こうにとっても、最上級の誠意かもしれません。",
+      "voice": "10330501/12",
+      "layout": "",
+      "sourceFrameOrder": 26
+    },
+    {
+      "line": 84,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……あるいは、もっと単純な話か？\n学生なら、こちらの警戒を和らげられる。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 85,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 86,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……あるいは、もっと単純な話か？\n学生なら、こちらの警戒を和らげられる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 27
+    },
+    {
+      "line": 87,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "一見、最も牙のない相手を送り込めば、\n友好の意思を演出しやすいだろう。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 88,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 89,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "一見、最も牙のない相手を送り込めば、\n友好の意思を演出しやすいだろう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 28
+    },
+    {
+      "line": 90,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "加えて『友好のために学生を送りたい』と\n頼まれたら、こちらは簡単に拒否しづらいわね。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/13"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 91,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 92,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "加えて『友好のために学生を送りたい』と\n頼まれたら、こちらは簡単に拒否しづらいわね。",
+      "voice": "10330501/13",
+      "layout": "",
+      "sourceFrameOrder": 29
+    },
+    {
+      "line": 93,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "断れば、『友好を拒んだ』という\n形だけが残るしな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 94,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 95,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "断れば、『友好を拒んだ』という\n形だけが残るしな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 30
+    },
+    {
+      "line": 96,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そう。最初から断りにくい提案を\n選んだ可能性もあるわ。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/14"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1
+          },
+          "Character2": {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 97,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 98,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "そう。最初から断りにくい提案を\n選んだ可能性もあるわ。",
+      "voice": "10330501/14",
+      "layout": "",
+      "sourceFrameOrder": 31
+    },
+    {
+      "line": 99,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いずれにせよ、こちらの反応を見ながら、\n手を打ってきているわね。",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          "Character2": {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 100,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 101,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "いずれにせよ、こちらの反応を見ながら、\n手を打ってきているわね。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 32
+    },
+    {
+      "line": 102,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――それらも間違いではないかもしれません。\nですが、別の狙いも考えられます。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/15"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 3,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 3,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 103,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 104,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "――それらも間違いではないかもしれません。\nですが、別の狙いも考えられます。",
+      "voice": "10330501/15",
+      "layout": "",
+      "sourceFrameOrder": 33
+    },
+    {
+      "line": 105,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "会長は手元の資料を閉じ、\nひと呼吸置いて俺達を見渡した。"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 106,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 107,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "会長は手元の資料を閉じ、\nひと呼吸置いて俺達を見渡した。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 34
+    },
+    {
+      "line": 108,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "渡界評議会は、留学生を……\n『パイロット科』で受け入れるよう希望しています。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/16"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 109,
+      "type": "bgmStop"
+    },
+    {
+      "line": 110,
+      "type": "bgmPlay",
+      "cue": "10012"
+    },
+    {
+      "line": 111,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 112,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "渡界評議会は、留学生を……\n『パイロット科』で受け入れるよう希望しています。",
+      "voice": "10330501/16",
+      "layout": "",
+      "sourceFrameOrder": 35
+    },
+    {
+      "line": 113,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 36,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……パイロット科だって？　エンジニア科とかではなく……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 114,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 115,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……パイロット科だって？　エンジニア科とかではなく……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 36
+    },
+    {
+      "line": 116,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 37,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はい。それらもこちらから提案しましたが、\n強くパイロット科を希望していました。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/17"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 117,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 118,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "はい。それらもこちらから提案しましたが、\n強くパイロット科を希望していました。",
+      "voice": "10330501/17",
+      "layout": "",
+      "sourceFrameOrder": 37
+    },
+    {
+      "line": 119,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 38,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それよりも気になるのは……私はパイロット科の存在も\nメイズ採掘のことも、向こうには一切知らせていないということです。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/18"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 120,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 121,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "それよりも気になるのは……私はパイロット科の存在も\nメイズ採掘のことも、向こうには一切知らせていないということです。",
+      "voice": "10330501/18",
+      "layout": "",
+      "sourceFrameOrder": 38
+    },
+    {
+      "line": 122,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 39,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……こちらが教えていないことを、\n向こうは最初から知っていた。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/19"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character2": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 123,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 124,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "……こちらが教えていないことを、\n向こうは最初から知っていた。",
+      "voice": "10330501/19",
+      "layout": "",
+      "sourceFrameOrder": 39
+    },
+    {
+      "line": 125,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 40,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "何らかの手段で、\n島の内情を調べていたってことか……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 126,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 127,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "何らかの手段で、\n島の内情を調べていたってことか……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 40
+    },
+    {
+      "line": 128,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 41,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "恐らく、電波よ。",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4,
+            "FadeInType": 1
+          },
+          "Character2": {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 129,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-41"
+    },
+    {
+      "line": 130,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 131,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "恐らく、電波よ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 41
+    },
+    {
+      "line": 132,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 42,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その可能性は高いです。イザナミの記録によれば、島は長い間、\n偵察ドローンを近づけないほど厳重に守られていました。",
+            "SpeakerName": "ピコ",
+            "VoiceAssetIds": [
+              "10330501/20"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10001"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          },
+          "Character2": {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          },
+          {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 133,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 134,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ピコ",
+      "text": "その可能性は高いです。イザナミの記録によれば、島は長い間、\n偵察ドローンを近づけないほど厳重に守られていました。",
+      "voice": "10330501/20",
+      "layout": "",
+      "sourceFrameOrder": 42
+    },
+    {
+      "line": 135,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 43,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ただ通信や放送の電波は島の境界では止まらないわ。\nかなり前から傍受されていたみたいね。",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10
+          },
+          "Character2": {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10
+          },
+          {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 136,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-43"
+    },
+    {
+      "line": 137,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 138,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "ただ通信や放送の電波は島の境界では止まらないわ。\nかなり前から傍受されていたみたいね。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 43
+    },
+    {
+      "line": 139,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 44,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（なら、パイロット科の存在を知っていても\nおかしくはない……）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 140,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 141,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（なら、パイロット科の存在を知っていても\nおかしくはない……）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 44
+    },
+    {
+      "line": 142,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 45,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "事情はわかった。でも、そこまでして\nなぜパイロット科にこだわるのかしら。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/21"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 400,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11100,
+              -11000
+            ],
+            "MovePathDuration": 400
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 400,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11100,
+              -11000
+            ],
+            "MovePathDuration": 400
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 143,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-45"
+    },
+    {
+      "line": 144,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 145,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "事情はわかった。でも、そこまでして\nなぜパイロット科にこだわるのかしら。",
+      "voice": "10330501/21",
+      "layout": "",
+      "sourceFrameOrder": 45
+    },
+    {
+      "line": 146,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 46,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……可能性としては、メイズ。\nそして、タツミヤ鉱だろうか。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 147,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 148,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……可能性としては、メイズ。\nそして、タツミヤ鉱だろうか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 46
+    },
+    {
+      "line": 149,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 47,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "この惑星にメイズはザルトゥーム島にしかないからだ。"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 150,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 151,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "この惑星にメイズはザルトゥーム島にしかないからだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 47
+    },
+    {
+      "line": 152,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 48,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "タツミヤ鉱に含まれるＴ元素――\nアマツカゼでは『Ｇ元素』と呼んでいた物質ですね。",
+            "SpeakerName": "ピコ",
+            "VoiceAssetIds": [
+              "10330501/22"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10001"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "n10001",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "n10001",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 153,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-48"
+    },
+    {
+      "line": 154,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 155,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ピコ",
+      "text": "タツミヤ鉱に含まれるＴ元素――\nアマツカゼでは『Ｇ元素』と呼んでいた物質ですね。",
+      "voice": "10330501/22",
+      "layout": "",
+      "sourceFrameOrder": 48
+    },
+    {
+      "line": 156,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 49,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "アマツカゼの知識があるなら、タツミヤ鉱の価値もわかるしな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 157,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 158,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "アマツカゼの知識があるなら、タツミヤ鉱の価値もわかるしな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 49
+    },
+    {
+      "line": 159,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 50,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "でもそもそもその子達、メイズ適性はあるのかしら？",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          "Character2": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          "Character3": {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 160,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-50"
+    },
+    {
+      "line": 161,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 162,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "でもそもそもその子達、メイズ適性はあるのかしら？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 50
+    },
+    {
+      "line": 163,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 51,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "メイズ適性かそれに準ずる、\n耐性を得る手段を持っているのかもしれません。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/23"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          "Character2": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 12
+          },
+          "Character3": {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          },
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 12
+          },
+          {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 164,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-51"
+    },
+    {
+      "line": 165,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 166,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "メイズ適性かそれに準ずる、\n耐性を得る手段を持っているのかもしれません。",
+      "voice": "10330501/23",
+      "layout": "",
+      "sourceFrameOrder": 51
+    },
+    {
+      "line": 167,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 52,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "留学生が全員女性ってところも関係してそうね。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/24"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              -4000,
+              -4000
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          },
+          "Character2": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          },
+          "Character3": {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              -4000,
+              -4000
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          },
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 168,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 169,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "留学生が全員女性ってところも関係してそうね。",
+      "voice": "10330501/24",
+      "layout": "",
+      "sourceFrameOrder": 52
+    },
+    {
+      "line": 170,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 53,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "というか、自分で言っててなんだが、そもそも目的がタツミヤ鉱なら、\n貿易をすればいい。わざわざ入手するのに留学生を潜らせる必要はない。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 171,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 172,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "というか、自分で言っててなんだが、そもそも目的がタツミヤ鉱なら、\n貿易をすればいい。わざわざ入手するのに留学生を潜らせる必要はない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 53
+    },
+    {
+      "line": 173,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 54,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "となると、戦力分析目当てのスパイの可能性は？",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/25"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 174,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-54"
+    },
+    {
+      "line": 175,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 176,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "となると、戦力分析目当てのスパイの可能性は？",
+      "voice": "10330501/25",
+      "layout": "",
+      "sourceFrameOrder": 54
+    },
+    {
+      "line": 177,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 55,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……スパイ？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 178,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 179,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……スパイ？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 55
+    },
+    {
+      "line": 180,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 56,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "パイロット科で戦力を探り、本国へ知らせる。\n次の侵略の手引きという狙いだってあるわ。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/26"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "grump"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 14
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 14
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 181,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-56"
+    },
+    {
+      "line": 182,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 183,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "パイロット科で戦力を探り、本国へ知らせる。\n次の侵略の手引きという狙いだってあるわ。",
+      "voice": "10330501/26",
+      "layout": "",
+      "sourceFrameOrder": 56
+    },
+    {
+      "line": 184,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 57,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "会長室に、しばし沈黙が落ちた。"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 185,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 186,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "会長室に、しばし沈黙が落ちた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 57
+    },
+    {
+      "line": 187,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 58,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "確かに島でもっとも戦闘に向いているのは、\nザルトゥーム学園のＭＧとパイロット達だ。"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 188,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 189,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "確かに島でもっとも戦闘に向いているのは、\nザルトゥーム学園のＭＧとパイロット達だ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 58
+    },
+    {
+      "line": 190,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 59,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "当然これらの存在目的はメイズ探索によるタツミヤ鉱の採掘だが、\n転用可能といえば可能である。"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 191,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 192,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "当然これらの存在目的はメイズ探索によるタツミヤ鉱の採掘だが、\n転用可能といえば可能である。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 59
+    },
+    {
+      "line": 193,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 60,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……もしザルトゥーム島としても友好を築きたいなら、\n不安があっても、受け入れるしかないと思う。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 194,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 195,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……もしザルトゥーム島としても友好を築きたいなら、\n不安があっても、受け入れるしかないと思う。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 60
+    },
+    {
+      "line": 196,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 61,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "では、そのうえで何をすべきと貴方は思いますか？",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/27"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 197,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-61"
+    },
+    {
+      "line": 198,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 199,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "では、そのうえで何をすべきと貴方は思いますか？",
+      "voice": "10330501/27",
+      "layout": "",
+      "sourceFrameOrder": 61
+    },
+    {
+      "line": 200,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 62,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こちらが何を見せ、何を隠すか。\n与える情報を、きちんと制御する必要がある。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 201,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 202,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "こちらが何を見せ、何を隠すか。\n与える情報を、きちんと制御する必要がある。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 62
+    },
+    {
+      "line": 203,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 63,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "友好を築くとはいっても、無警戒になるべきではない。相手の友好が\n嘘の可能性だってあることを思えば、慎重になる必要がある。"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 204,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 205,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "友好を築くとはいっても、無警戒になるべきではない。相手の友好が\n嘘の可能性だってあることを思えば、慎重になる必要がある。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 63
+    },
+    {
+      "line": 206,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 64,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もちろん、監視体制も必要ね。\n勝手に動かれては困るもの。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/28"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          "Character2": {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 207,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-64"
+    },
+    {
+      "line": 208,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 209,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "もちろん、監視体制も必要ね。\n勝手に動かれては困るもの。",
+      "voice": "10330501/28",
+      "layout": "",
+      "sourceFrameOrder": 64
+    },
+    {
+      "line": 210,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 65,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "とはいえ、常に見張っているような方法だと、敵意と\n受け取られかねません。条件付きでの自由行動も許すべきでしょう。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/29"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "depression"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5
+          },
+          "Character2": {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5
+          },
+          {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 211,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-65"
+    },
+    {
+      "line": 212,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 213,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "とはいえ、常に見張っているような方法だと、敵意と\n受け取られかねません。条件付きでの自由行動も許すべきでしょう。",
+      "voice": "10330501/29",
+      "layout": "",
+      "sourceFrameOrder": 65
+    },
+    {
+      "line": 214,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 66,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そういう意味では祖国との通信も、禁止しないほうが良さそうだな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 215,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 216,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "そういう意味では祖国との通信も、禁止しないほうが良さそうだな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 66
+    },
+    {
+      "line": 217,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 67,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "まあ、禁止したところで\n隠れて送信されるだけでしょうね。",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          "Character2": {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              2500,
+              2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 218,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 219,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "まあ、禁止したところで\n隠れて送信されるだけでしょうね。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 67
+    },
+    {
+      "line": 220,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 68,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "祖国との連絡は自由としましょう。\nただし、こちらも相応の措置を取ります。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/30"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          },
+          "Character2": {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          },
+          {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 221,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 222,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "祖国との連絡は自由としましょう。\nただし、こちらも相応の措置を取ります。",
+      "voice": "10330501/30",
+      "layout": "",
+      "sourceFrameOrder": 68
+    },
+    {
+      "line": 223,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 69,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ええ、通信は自由にしてもらう。\nその代わり、裏で全通信の傍受と解析は私が担当するわ。",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          },
+          "Character2": {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          },
+          {
+            "AssetId": "n10063",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 224,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 225,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "ええ、通信は自由にしてもらう。\nその代わり、裏で全通信の傍受と解析は私が担当するわ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 69
+    },
+    {
+      "line": 226,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 70,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "暗号化されていたら、\n中身までは読めないかもしれないが……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 227,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 228,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "暗号化されていたら、\n中身までは読めないかもしれないが……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 70
+    },
+    {
+      "line": 229,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 71,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "でも、送信の頻度、長さ、タイミング。\nそこから読み取れるものもあるわね。",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "joy"
+          },
+          "Character1": {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1,
+            "FadeInType": 1
+          },
+          "Character2": {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 1,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 1,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 230,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-71"
+    },
+    {
+      "line": 231,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 232,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "でも、送信の頻度、長さ、タイミング。\nそこから読み取れるものもあるわね。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 71
+    },
+    {
+      "line": 233,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 72,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "解析には、ボクも必要に応じて\n技術的な支援ができますよ！",
+            "SpeakerName": "ピコ",
+            "VoiceAssetIds": [
+              "10330501/31"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10001"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "spark"
+          },
+          "Character1": {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 11
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "spark"
+        },
+        "characters": [
+          {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "n10001",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 11
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 234,
+      "type": "soundEffect",
+      "cue": "spark",
+      "tag": "frame-72"
+    },
+    {
+      "line": 235,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 236,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ピコ",
+      "text": "解析には、ボクも必要に応じて\n技術的な支援ができますよ！",
+      "voice": "10330501/31",
+      "layout": "",
+      "sourceFrameOrder": 72
+    },
+    {
+      "line": 237,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 73,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "取り急ぎの方針は固まりそうですね。これくらい備えれば、\n受け入れも現実的です。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/32"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character3": {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MovePathXs": [
+              -2500,
+              -2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          },
+          "Character4": {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MovePathXs": [
+              -2500,
+              -2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          },
+          {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 238,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 239,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "取り急ぎの方針は固まりそうですね。これくらい備えれば、\n受け入れも現実的です。",
+      "voice": "10330501/32",
+      "layout": "",
+      "sourceFrameOrder": 73
+    },
+    {
+      "line": 240,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 74,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ま、何かあっても留学生達自身が『安全保障』になるわね。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/33"
+            ],
+            "Speakers": [
+              4
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "joy"
+          },
+          "Character3": {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2
+          },
+          "Character4": {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 241,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-74"
+    },
+    {
+      "line": 242,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 243,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "ま、何かあっても留学生達自身が『安全保障』になるわね。",
+      "voice": "10330501/33",
+      "layout": "",
+      "sourceFrameOrder": 74
+    },
+    {
+      "line": 244,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 75,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……どういう意味だ？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 245,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 246,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……どういう意味だ？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 75
+    },
+    {
+      "line": 247,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 76,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "もし両文明が争えば、島に滞在する留学生が\n真っ先に危険に晒されます。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/34"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 248,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 249,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "もし両文明が争えば、島に滞在する留学生が\n真っ先に危険に晒されます。",
+      "voice": "10330501/34",
+      "layout": "",
+      "sourceFrameOrder": 76
+    },
+    {
+      "line": 250,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 77,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そのため、彼女達が滞在すること自体が、\n争いへの抑止力になると期待できます。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/35"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 251,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 252,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "そのため、彼女達が滞在すること自体が、\n争いへの抑止力になると期待できます。",
+      "voice": "10330501/35",
+      "layout": "",
+      "sourceFrameOrder": 77
+    },
+    {
+      "line": 253,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 78,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "向こうも、その理屈を理解したうえで\n提案しているのかもしれないわね。",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character2": {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              -2500,
+              -2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          },
+          "Character3": {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              -2500,
+              -2500
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          },
+          {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 254,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 255,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "向こうも、その理屈を理解したうえで\n提案しているのかもしれないわね。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 78
+    },
+    {
+      "line": 256,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 79,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ただし……あらかじめ覚悟を決めた、\n捨て駒のスパイだったらどうかしら。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/36"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012",
+            "SoundEffect": "hush"
+          },
+          "Character2": {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          },
+          "Character3": {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 3,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "n10063",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          },
+          {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 3,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 257,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-79"
+    },
+    {
+      "line": 258,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 259,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "ただし……あらかじめ覚悟を決めた、\n捨て駒のスパイだったらどうかしら。",
+      "voice": "10330501/36",
+      "layout": "",
+      "sourceFrameOrder": 79
+    },
+    {
+      "line": 260,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 80,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……その場合、人質の論理は通用しない。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 261,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 262,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……その場合、人質の論理は通用しない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 80
+    },
+    {
+      "line": 263,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 81,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それだけじゃないわ。\n彼女達の身に何かあれば、事故でも開戦の口実になり得る。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/37"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character2": {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          "Character3": {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 3,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 3,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 264,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 265,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "それだけじゃないわ。\n彼女達の身に何かあれば、事故でも開戦の口実になり得る。",
+      "voice": "10330501/37",
+      "layout": "",
+      "sourceFrameOrder": 81
+    },
+    {
+      "line": 266,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 82,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "友好の使節か侵略の尖兵か、見極めつつ、\n島中の誰よりも手厚く守る必要があります。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/38"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character2": {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          },
+          "Character3": {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "154302s",
+            "X": 2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 267,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 268,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "友好の使節か侵略の尖兵か、見極めつつ、\n島中の誰よりも手厚く守る必要があります。",
+      "voice": "10330501/38",
+      "layout": "",
+      "sourceFrameOrder": 82
+    },
+    {
+      "line": 269,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 83,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "会長はそこで言葉を切り、\nまっすぐ俺の顔を見た。"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 270,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 271,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "会長はそこで言葉を切り、\nまっすぐ俺の顔を見た。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 83
+    },
+    {
+      "line": 272,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 84,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……もしかして。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 273,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 274,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……もしかして。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 84
+    },
+    {
+      "line": 275,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 85,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はい。留学生の接遇役を、\n%usernameusernameuserna%さんにお任せしたいのです。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/39"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 276,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 277,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "はい。留学生の接遇役を、\n<user>さんにお任せしたいのです。",
+      "voice": "10330501/39",
+      "layout": "",
+      "sourceFrameOrder": 85
+    },
+    {
+      "line": 278,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 86,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "受け入れ先は、まず柊校舎を考えています。\n他の校舎も想定にありますが、段取りが最も早く整った校舎ですので。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/40"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 279,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 280,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "受け入れ先は、まず柊校舎を考えています。\n他の校舎も想定にありますが、段取りが最も早く整った校舎ですので。",
+      "voice": "10330501/40",
+      "layout": "",
+      "sourceFrameOrder": 86
+    },
+    {
+      "line": 281,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 87,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺が……接遇役か。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 282,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 283,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "俺が……接遇役か。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 87
+    },
+    {
+      "line": 284,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 88,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（比較的自由に動き回る監視対象であり、\n外交問題の火種になりかねない護衛対象でもある……）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 285,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 286,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（比較的自由に動き回る監視対象であり、\n外交問題の火種になりかねない護衛対象でもある……）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 88
+    },
+    {
+      "line": 287,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 89,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（そんな相手を安全に引率できる人間……\n俺がやるしかないな）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 288,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 289,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（そんな相手を安全に引率できる人間……\n俺がやるしかないな）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 89
+    },
+    {
+      "line": 290,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 90,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "わかった。接遇役は俺が引き受ける。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 291,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 292,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "わかった。接遇役は俺が引き受ける。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 90
+    },
+    {
+      "line": 293,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 91,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……いいけど、留学生をたらしこむんじゃないわよ。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/41"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10003",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10003",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 294,
+      "type": "bgmStop"
+    },
+    {
+      "line": 295,
+      "type": "bgmPlay",
+      "cue": "10003"
+    },
+    {
+      "line": 296,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-91"
+    },
+    {
+      "line": 297,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 298,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "……いいけど、留学生をたらしこむんじゃないわよ。",
+      "voice": "10330501/41",
+      "layout": "",
+      "sourceFrameOrder": 91
+    },
+    {
+      "line": 299,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 92,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "おい、なんでそうなる！？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10003"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10003"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 300,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 301,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "おい、なんでそうなる！？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 92
+    },
+    {
+      "line": 302,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 93,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いえ……相手が女性ならば、\nそれも選択肢に入れたほうがいいでしょう。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/42"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10003",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10003",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 303,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-93"
+    },
+    {
+      "line": 304,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 305,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "いえ……相手が女性ならば、\nそれも選択肢に入れたほうがいいでしょう。",
+      "voice": "10330501/42",
+      "layout": "",
+      "sourceFrameOrder": 93
+    },
+    {
+      "line": 306,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 94,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "会長まで！？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10003"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10003"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 307,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 308,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "会長まで！？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 94
+    },
+    {
+      "line": 309,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 95,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "むしろ、そうなったほうが\nこちらに有利かもしれないわね。",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10003"
+          },
+          "Character1": {
+            "AssetId": "n10063",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10003"
+        },
+        "characters": [
+          {
+            "AssetId": "n10063",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 310,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 311,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "むしろ、そうなったほうが\nこちらに有利かもしれないわね。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 95
+    },
+    {
+      "line": 312,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 96,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お前ら、俺を何だと思ってんだ……",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10003"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10003"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 313,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 314,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "お前ら、俺を何だと思ってんだ……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 96
+    },
+    {
+      "line": 315,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 97,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "え？　それはもう――",
+            "SpeakerName": "ピコ",
+            "VoiceAssetIds": [
+              "10330501/43"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10001"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10003"
+          },
+          "Character1": {
+            "AssetId": "n10001",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10003"
+        },
+        "characters": [
+          {
+            "AssetId": "n10001",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 316,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 317,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ピコ",
+      "text": "え？　それはもう――",
+      "voice": "10330501/43",
+      "layout": "",
+      "sourceFrameOrder": 97
+    },
+    {
+      "line": 318,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 98,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "スケコマシ。",
+            "SpeakerName": "神楽＆コトハ＆ファルファッラ",
+            "VoiceAssetIds": [
+              "10330501/1_1"
+            ],
+            "Speakers": [
+              2,
+              3,
+              4
+            ],
+            "LogIconType": 1
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10003"
+          },
+          "Character2": {
+            "AssetId": "n10002",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          "Character3": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          "Character4": {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10003"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 0,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 319,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 320,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽＆コトハ＆ファルファッラ",
+      "text": "スケコマシ。",
+      "voice": "10330501/1_1",
+      "layout": "",
+      "sourceFrameOrder": 98
+    },
+    {
+      "line": 321,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 99,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "おいっ！！",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10003"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10003"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 322,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 323,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "おいっ！！",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 99
+    },
+    {
+      "line": 324,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 100,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……では、接遇役の承諾もいただけました。\n受け入れを進めましょう。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/44"
+            ],
+            "Speakers": [
+              1
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040",
+            "FadeType": 2,
+            "FadeInDuration": 250,
+            "FadeWaitDuration": 50,
+            "FadeOutDuration": 700,
+            "FadeTiming": 0
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 400,
+            "MovePathXs": [
+              -4000,
+              -4000
+            ],
+            "MovePathYs": [
+              -11100,
+              -11000
+            ],
+            "MovePathDuration": 400
+          },
+          "Character2": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          "Character3": {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040",
+          "FadeType": 2,
+          "FadeInDuration": 250,
+          "FadeWaitDuration": 50,
+          "FadeOutDuration": 700,
+          "FadeTiming": 0
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 400,
+            "MovePathXs": [
+              -4000,
+              -4000
+            ],
+            "MovePathYs": [
+              -11100,
+              -11000
+            ],
+            "MovePathDuration": 400
+          },
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          },
+          {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 325,
+      "type": "bgmStop"
+    },
+    {
+      "line": 326,
+      "type": "bgmPlay",
+      "cue": "10040"
+    },
+    {
+      "line": 327,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 328,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "……では、接遇役の承諾もいただけました。\n受け入れを進めましょう。",
+      "voice": "10330501/44",
+      "layout": "",
+      "sourceFrameOrder": 100
+    },
+    {
+      "line": 329,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 101,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "関係各所の調整、港の設営、監視体制の構築。\n島民への公表も、段取りが必要ですね。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/45"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          "Character2": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          },
+          "Character3": {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          },
+          {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 330,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 331,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "関係各所の調整、港の設営、監視体制の構築。\n島民への公表も、段取りが必要ですね。",
+      "voice": "10330501/45",
+      "layout": "",
+      "sourceFrameOrder": 101
+    },
+    {
+      "line": 332,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 102,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……これから相当忙しくなりそうね。",
+            "SpeakerName": "コトハ",
+            "TeamName": "双頭の斧",
+            "VoiceAssetIds": [
+              "10330501/46"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "154302s"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          "Character2": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 10
+          },
+          "Character3": {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 10
+          },
+          {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 333,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-102"
+    },
+    {
+      "line": 334,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 335,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "コトハ",
+      "text": "……これから相当忙しくなりそうね。",
+      "voice": "10330501/46",
+      "layout": "",
+      "sourceFrameOrder": 102
+    },
+    {
+      "line": 336,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 103,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "準備が間に合うように、\n私もできることを進めておくわ。",
+            "SpeakerName": "ファルファッラ",
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10063"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          "Character2": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          },
+          "Character3": {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 337,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 338,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "ファルファッラ",
+      "text": "準備が間に合うように、\n私もできることを進めておくわ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 103
+    },
+    {
+      "line": 339,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 104,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ええ。皆さん、よろしくお願いします。",
+            "SpeakerName": "神楽",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "VoiceAssetIds": [
+              "10330501/47"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "n10002"
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          },
+          "Character1": {
+            "AssetId": "n10002",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          },
+          "Character3": {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "n10002",
+            "X": -4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          },
+          {
+            "AssetId": "154302s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          },
+          {
+            "AssetId": "n10063",
+            "X": 4000,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 340,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 341,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "神楽",
+      "text": "ええ。皆さん、よろしくお願いします。",
+      "voice": "10330501/47",
+      "layout": "",
+      "sourceFrameOrder": 104
+    },
+    {
+      "line": 342,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 105,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（頭の上には、まだアマツカゼの問題が残ってる。\nそれなのに、また厄介なことになったな……）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 343,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 344,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（頭の上には、まだアマツカゼの問題が残ってる。\nそれなのに、また厄介なことになったな……）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 105
+    },
+    {
+      "line": 345,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 106,
+        "sceneId": 10330501,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（だが、これが良い方向へ進むきっかけに\nなるかもしれない。そう前向きに考えよう）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50012",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "50012",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 346,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 347,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（だが、これが良い方向へ進むきっかけに\nなるかもしれない。そう前向きに考えよう）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 106
+    },
+    {
+      "line": 348,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "availability": "playable",
+    "source": "X版原始剧情档案",
+    "sourceSha256": "528cb2ab671d2104490467d344088f7902c0c7f26f25c56b54b98b22e68c44b4",
+    "sourceFrameCount": 106,
+    "masterVersion": "1796118196_1796266800",
+    "branchGraph": {
+      "occurrences": 0,
+      "branchMasterIds": [],
+      "uniqueBranchMasterIds": []
+    }
+  }
+}

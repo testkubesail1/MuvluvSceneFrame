@@ -9584,6 +9584,246 @@
     "preloaded": false
   },
   {
+    "id": "10330101",
+    "title": "海の向こうの来訪者",
+    "rootUrl": "./public/archive_playback/10330101/",
+    "sceneUrl": "./public/archive_playback/10330101/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10330201",
+    "title": "変わりゆく日常",
+    "rootUrl": "./public/archive_playback/10330201/",
+    "sceneUrl": "./public/archive_playback/10330201/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10330301",
+    "title": "勝負の行方",
+    "rootUrl": "./public/archive_playback/10330301/",
+    "sceneUrl": "./public/archive_playback/10330301/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10330401",
+    "title": "知られざる記録",
+    "rootUrl": "./public/archive_playback/10330401/",
+    "sceneUrl": "./public/archive_playback/10330401/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10330501",
+    "title": "友好の条件",
+    "rootUrl": "./public/archive_playback/10330501/",
+    "sceneUrl": "./public/archive_playback/10330501/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10330601",
+    "title": "ステラマリス",
+    "rootUrl": "./public/archive_playback/10330601/",
+    "sceneUrl": "./public/archive_playback/10330601/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10340101",
+    "title": "隣人たちの友誼",
+    "rootUrl": "./public/archive_playback/10340101/",
+    "sceneUrl": "./public/archive_playback/10340101/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10340201",
+    "title": "譲れぬ一戦",
+    "rootUrl": "./public/archive_playback/10340201/",
+    "sceneUrl": "./public/archive_playback/10340201/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10340301",
+    "title": "陽だまりの神鎧",
+    "rootUrl": "./public/archive_playback/10340301/",
+    "sceneUrl": "./public/archive_playback/10340301/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10340401",
+    "title": "歩調を揃えるということ",
+    "rootUrl": "./public/archive_playback/10340401/",
+    "sceneUrl": "./public/archive_playback/10340401/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10340501",
+    "title": "交わらない軌道",
+    "rootUrl": "./public/archive_playback/10340501/",
+    "sceneUrl": "./public/archive_playback/10340501/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10340601",
+    "title": "本気でぶつかるために",
+    "rootUrl": "./public/archive_playback/10340601/",
+    "sceneUrl": "./public/archive_playback/10340601/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10350101",
+    "title": "ザ・ヴェラちゃんズ",
+    "rootUrl": "./public/archive_playback/10350101/",
+    "sceneUrl": "./public/archive_playback/10350101/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10350201",
+    "title": "訓練場の不協和音",
+    "rootUrl": "./public/archive_playback/10350201/",
+    "sceneUrl": "./public/archive_playback/10350201/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10350301",
+    "title": "秘密と偵察合戦",
+    "rootUrl": "./public/archive_playback/10350301/",
+    "sceneUrl": "./public/archive_playback/10350301/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10350401",
+    "title": "旗まで、あと一歩",
+    "rootUrl": "./public/archive_playback/10350401/",
+    "sceneUrl": "./public/archive_playback/10350401/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10350501",
+    "title": "あの日の傷跡",
+    "rootUrl": "./public/archive_playback/10350501/",
+    "sceneUrl": "./public/archive_playback/10350501/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10350601",
+    "title": "本物",
+    "rootUrl": "./public/archive_playback/10350601/",
+    "sceneUrl": "./public/archive_playback/10350601/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10350701",
+    "title": "『あの日』の続き",
+    "rootUrl": "./public/archive_playback/10350701/",
+    "sceneUrl": "./public/archive_playback/10350701/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10350801",
+    "title": "名匠として",
+    "rootUrl": "./public/archive_playback/10350801/",
+    "sceneUrl": "./public/archive_playback/10350801/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10350901",
+    "title": "†暁の白百合騎士団†",
+    "rootUrl": "./public/archive_playback/10350901/",
+    "sceneUrl": "./public/archive_playback/10350901/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10351001",
+    "title": "騎士の焦燥",
+    "rootUrl": "./public/archive_playback/10351001/",
+    "sceneUrl": "./public/archive_playback/10351001/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10351101",
+    "title": "仲間の輪と偵察合戦",
+    "rootUrl": "./public/archive_playback/10351101/",
+    "sceneUrl": "./public/archive_playback/10351101/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10351201",
+    "title": "越えられぬ弾幕",
+    "rootUrl": "./public/archive_playback/10351201/",
+    "sceneUrl": "./public/archive_playback/10351201/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10351301",
+    "title": "越えられない壁",
+    "rootUrl": "./public/archive_playback/10351301/",
+    "sceneUrl": "./public/archive_playback/10351301/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10351401",
+    "title": "本物",
+    "rootUrl": "./public/archive_playback/10351401/",
+    "sceneUrl": "./public/archive_playback/10351401/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10351501",
+    "title": "あの日を越えるために",
+    "rootUrl": "./public/archive_playback/10351501/",
+    "sceneUrl": "./public/archive_playback/10351501/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10351601",
+    "title": "騎士として",
+    "rootUrl": "./public/archive_playback/10351601/",
+    "sceneUrl": "./public/archive_playback/10351601/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10351701",
+    "title": "あるべき姿",
+    "rootUrl": "./public/archive_playback/10351701/",
+    "sceneUrl": "./public/archive_playback/10351701/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
+    "id": "10351801",
+    "title": "あるべき姿",
+    "rootUrl": "./public/archive_playback/10351801/",
+    "sceneUrl": "./public/archive_playback/10351801/scene.json",
+    "storyType": "main",
+    "preloaded": false
+  },
+  {
     "id": "20220101",
     "title": "視察任務",
     "rootUrl": "./public/archive_playback/20220101/",
@@ -9680,6 +9920,62 @@
     "preloaded": false
   },
   {
+    "id": "40014001",
+    "title": "頑張り屋へのご褒美",
+    "rootUrl": "./public/archive_playback/40014001/",
+    "sceneUrl": "./public/archive_playback/40014001/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40014002",
+    "title": "頑張り屋へのご褒美",
+    "rootUrl": "./public/archive_playback/40014002/",
+    "sceneUrl": "./public/archive_playback/40014002/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40014101",
+    "title": "聖女のお仕事",
+    "rootUrl": "./public/archive_playback/40014101/",
+    "sceneUrl": "./public/archive_playback/40014101/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40014102",
+    "title": "聖女のお仕事",
+    "rootUrl": "./public/archive_playback/40014102/",
+    "sceneUrl": "./public/archive_playback/40014102/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40014201",
+    "title": "アヤの完璧な計画",
+    "rootUrl": "./public/archive_playback/40014201/",
+    "sceneUrl": "./public/archive_playback/40014201/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "40014202",
+    "title": "アヤの完璧な計画",
+    "rootUrl": "./public/archive_playback/40014202/",
+    "sceneUrl": "./public/archive_playback/40014202/scene.json",
+    "storyType": "character",
+    "preloaded": false
+  },
+  {
+    "id": "50005301",
+    "title": "サプライズ大作戦！？",
+    "rootUrl": "./public/archive_playback/50005301/",
+    "sceneUrl": "./public/archive_playback/50005301/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
     "id": "50005401",
     "title": "ふしぎないろ",
     "rootUrl": "./public/archive_playback/50005401/",
@@ -9740,6 +10036,62 @@
     "title": "ナージャの椅子",
     "rootUrl": "./public/archive_playback/50005802/",
     "sceneUrl": "./public/archive_playback/50005802/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005901",
+    "title": "参謀はいつも一枚上手",
+    "rootUrl": "./public/archive_playback/50005901/",
+    "sceneUrl": "./public/archive_playback/50005901/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50005902",
+    "title": "参謀はいつも一枚上手",
+    "rootUrl": "./public/archive_playback/50005902/",
+    "sceneUrl": "./public/archive_playback/50005902/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50006001",
+    "title": "穏やかな日々",
+    "rootUrl": "./public/archive_playback/50006001/",
+    "sceneUrl": "./public/archive_playback/50006001/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50006101",
+    "title": "何故上手くいかないのだ！",
+    "rootUrl": "./public/archive_playback/50006101/",
+    "sceneUrl": "./public/archive_playback/50006101/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50006102",
+    "title": "何故上手くいかないのだ！",
+    "rootUrl": "./public/archive_playback/50006102/",
+    "sceneUrl": "./public/archive_playback/50006102/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50006201",
+    "title": "あたしを焦がさないで",
+    "rootUrl": "./public/archive_playback/50006201/",
+    "sceneUrl": "./public/archive_playback/50006201/scene.json",
+    "storyType": "memory",
+    "preloaded": false
+  },
+  {
+    "id": "50006202",
+    "title": "あたしを焦がさないで",
+    "rootUrl": "./public/archive_playback/50006202/",
+    "sceneUrl": "./public/archive_playback/50006202/scene.json",
     "storyType": "memory",
     "preloaded": false
   },
@@ -9805,6 +10157,110 @@
     "rootUrl": "./public/archive_playback/61078004/",
     "sceneUrl": "./public/archive_playback/61078004/scene.json",
     "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61079001",
+    "title": "浴衣の懸念事項",
+    "rootUrl": "./public/archive_playback/61079001/",
+    "sceneUrl": "./public/archive_playback/61079001/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61079002",
+    "title": "屋台トーク",
+    "rootUrl": "./public/archive_playback/61079002/",
+    "sceneUrl": "./public/archive_playback/61079002/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61079003",
+    "title": "人目が気になる",
+    "rootUrl": "./public/archive_playback/61079003/",
+    "sceneUrl": "./public/archive_playback/61079003/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61079004",
+    "title": "イベントの手伝い",
+    "rootUrl": "./public/archive_playback/61079004/",
+    "sceneUrl": "./public/archive_playback/61079004/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61080001",
+    "title": "日課のお祈りをしましょう",
+    "rootUrl": "./public/archive_playback/61080001/",
+    "sceneUrl": "./public/archive_playback/61080001/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61080002",
+    "title": "所作の綺麗な聖女",
+    "rootUrl": "./public/archive_playback/61080002/",
+    "sceneUrl": "./public/archive_playback/61080002/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61080003",
+    "title": "辻祈り",
+    "rootUrl": "./public/archive_playback/61080003/",
+    "sceneUrl": "./public/archive_playback/61080003/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61080004",
+    "title": "聖女の歌声",
+    "rootUrl": "./public/archive_playback/61080004/",
+    "sceneUrl": "./public/archive_playback/61080004/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61081001",
+    "title": "押入れの中の秘密",
+    "rootUrl": "./public/archive_playback/61081001/",
+    "sceneUrl": "./public/archive_playback/61081001/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61081002",
+    "title": "アヤの評価",
+    "rootUrl": "./public/archive_playback/61081002/",
+    "sceneUrl": "./public/archive_playback/61081002/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61081003",
+    "title": "様子がおかしい？",
+    "rootUrl": "./public/archive_playback/61081003/",
+    "sceneUrl": "./public/archive_playback/61081003/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "61081004",
+    "title": "森の中での鍛錬",
+    "rootUrl": "./public/archive_playback/61081004/",
+    "sceneUrl": "./public/archive_playback/61081004/scene.json",
+    "storyType": "spot",
+    "preloaded": false
+  },
+  {
+    "id": "71000011",
+    "title": "あなたの隣を歩けたら",
+    "rootUrl": "./public/archive_playback/71000011/",
+    "sceneUrl": "./public/archive_playback/71000011/scene.json",
+    "storyType": "main",
     "preloaded": false
   }
 ]

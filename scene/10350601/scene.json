@@ -1,0 +1,7187 @@
+{
+  "id": "10350601",
+  "title": "本物",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "10350601",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-30150.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-30150.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-30150.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-30150.png",
+      "backgrounds": {
+        "30150": "../../assets/muvluv/backgrounds/background-30150.png",
+        "50022": "../../assets/muvluv/backgrounds/background-50022.png",
+        "20114": "../../assets/muvluv/backgrounds/background-20114.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10012": "../../assets/muvluv/audio/bgm/10012.ogg",
+          "10040": "../../assets/muvluv/audio/bgm/10040.ogg",
+          "10020": "../../assets/muvluv/audio/bgm/10020.ogg"
+        },
+        "voice": {
+          "10350601/1": "../../assets/muvluv/audio/voice/0f95d49b0d12fd94db7eac8a6107891d.ogg",
+          "10350601/2": "../../assets/muvluv/audio/voice/f85cfc8fe09fe4d4d87506f5b8dde69e.ogg",
+          "10350601/3": "../../assets/muvluv/audio/voice/c094a2a154345684996d317552f41b7e.ogg",
+          "10350601/4": "../../assets/muvluv/audio/voice/804842c34437e4141aa22255d64de3b8.ogg",
+          "10350601/5": "../../assets/muvluv/audio/voice/03245ea7e1a2d874684b7ce091c29390.ogg",
+          "10350601/6": "../../assets/muvluv/audio/voice/d2d39bf15f6ed7f4ca1a99bfaea07e4c.ogg",
+          "10350601/7": "../../assets/muvluv/audio/voice/cacbbe6ac32b69f43b27b4a25363bc47.ogg",
+          "10350601/8": "../../assets/muvluv/audio/voice/ee98022a9d4d6ee4ebec69e9a3c3a8f0.ogg",
+          "10350601/9": "../../assets/muvluv/audio/voice/7ab7972731c44b14196db876ec37d562.ogg",
+          "10350601/10": "../../assets/muvluv/audio/voice/3d5c33d1b1a964640b35012f68685c5c.ogg",
+          "10350601/11": "../../assets/muvluv/audio/voice/24a434b6de593a44aa9367821053da00.ogg",
+          "10350601/12": "../../assets/muvluv/audio/voice/9a8238b63bc9a46478d73b2fdeabb1ab.ogg",
+          "10350601/13": "../../assets/muvluv/audio/voice/7e0a56c310ed12c4a9be4d6922cca5a9.ogg",
+          "10350601/14": "../../assets/muvluv/audio/voice/0d81aed3acc891942a618f5c9f92368a.ogg",
+          "10350601/15": "../../assets/muvluv/audio/voice/72483b2ed08548f4e99e11972021487b.ogg",
+          "10350601/16": "../../assets/muvluv/audio/voice/3ae452958afc4bb418c177a6c35d13bd.ogg",
+          "10350601/17": "../../assets/muvluv/audio/voice/77bfe5ec3e1b64f41b91228b9fa4ce08.ogg",
+          "10350601/18": "../../assets/muvluv/audio/voice/14d6064fbca0eaf469a636416fecca00.ogg",
+          "10350601/19": "../../assets/muvluv/audio/voice/a19db0e30b2b81c4691dd21fcf0423e8.ogg",
+          "10350601/20": "../../assets/muvluv/audio/voice/dd184c92cbd2daa45bc209703b663fb3.ogg",
+          "10350601/21": "../../assets/muvluv/audio/voice/85e2be9ca811268419548dc0f6de65de.ogg",
+          "10350601/22": "../../assets/muvluv/audio/voice/2ae982be466f4e847a423bfb7afc7672.ogg",
+          "10350601/23": "../../assets/muvluv/audio/voice/d281ca15a4d85c54f9c8ff0249235db0.ogg",
+          "10350601/24": "../../assets/muvluv/audio/voice/06616554bbc8acc4f9eae09582479a39.ogg",
+          "10350601/25": "../../assets/muvluv/audio/voice/2c3c571ca7da5a3499597ff1c5f83303.ogg",
+          "10350601/26": "../../assets/muvluv/audio/voice/261e89f8f76f9f94fb08392a993d480f.ogg",
+          "10350601/27": "../../assets/muvluv/audio/voice/eb967ffc8a0f55f4a841b9e98ff6a903.ogg",
+          "10350601/28": "../../assets/muvluv/audio/voice/48a2432815a2e48418381b785cf45da8.ogg",
+          "10350601/29": "../../assets/muvluv/audio/voice/164865ef89cf00b4284d677bd2a17049.ogg",
+          "10350601/30": "../../assets/muvluv/audio/voice/a8b97cebed0905649a923e3981544fb4.ogg",
+          "10350601/31": "../../assets/muvluv/audio/voice/b0ad7126ade105a439d4be13d4d39b7b.ogg",
+          "10350601/32": "../../assets/muvluv/audio/voice/d0a7fc75a18ba184ebaa98f845515726.ogg",
+          "10350601/33": "../../assets/muvluv/audio/voice/5e5bc9007481b164ea91f7c702e32aec.ogg",
+          "10350601/34": "../../assets/muvluv/audio/voice/23b3827db277a454f8caba3b944833ef.ogg",
+          "10350601/35": "../../assets/muvluv/audio/voice/1fd5acfb2dbf7c54082df32aab283c34.ogg",
+          "10350601/36": "../../assets/muvluv/audio/voice/650b33cbea3f71e4ba9fd83b173f3e95.ogg",
+          "10350601/37": "../../assets/muvluv/audio/voice/624a7e895b6840b43b110cf8c1ff84b3.ogg",
+          "10350601/38": "../../assets/muvluv/audio/voice/eef27b58b65f97541b0fbd6434ed870d.ogg",
+          "10350601/39": "../../assets/muvluv/audio/voice/552bd250fc1fe8845abdce642acdc9e7.ogg",
+          "10350601/40": "../../assets/muvluv/audio/voice/90ed9f4f1e925d64aa62e0bc1b6cfa37.ogg",
+          "10350601/41": "../../assets/muvluv/audio/voice/66bdc4eae08f30940b6dc94bb24dcf4b.ogg",
+          "10350601/42": "../../assets/muvluv/audio/voice/3e2120fdd05cf114487f1132e6f1a34b.ogg",
+          "10350601/43": "../../assets/muvluv/audio/voice/8cd33f64e8e34374cbf2cdae048fd8f7.ogg",
+          "10350601/44": "../../assets/muvluv/audio/voice/de49e192eda22ee4e82c7342f96bd753.ogg",
+          "10350601/45": "../../assets/muvluv/audio/voice/979fc1419a8d5f445be4dfd762f8e5a3.ogg",
+          "10350601/46": "../../assets/muvluv/audio/voice/0af6140567fac244e8a1be2fb51df332.ogg",
+          "10350601/47": "../../assets/muvluv/audio/voice/34f9db80d4e8d234192d416ef1f0ebb6.ogg",
+          "10350601/48": "../../assets/muvluv/audio/voice/581bef8b94bceac46a5e8ea5693f838b.ogg",
+          "10350601/49": "../../assets/muvluv/audio/voice/36086e66a85bcd947a22d3fb68e6db8d.ogg",
+          "10350601/50": "../../assets/muvluv/audio/voice/497ca1d429c695543906d7695af76c0a.ogg",
+          "10350601/51": "../../assets/muvluv/audio/voice/a66648cd2684b3f4db17f33bad835636.ogg",
+          "10350601/52": "../../assets/muvluv/audio/voice/9b9d648ca9e20d94d861bc17a791b76e.ogg",
+          "10350601/53": "../../assets/muvluv/audio/voice/dd78abdaa0807884686849818a90ece2.ogg",
+          "10350601/54": "../../assets/muvluv/audio/voice/d022da5119630a246b9fc5f3d425cce5.ogg",
+          "10350601/55": "../../assets/muvluv/audio/voice/8aa2b596fc6b0a1499566cdf9726ab0e.ogg",
+          "10350601/56": "../../assets/muvluv/audio/voice/0e7820e58fd5ea046b13c25be2427cb2.ogg",
+          "10350601/57": "../../assets/muvluv/audio/voice/7e67be29cd6b8494bb708bf6ad2d5f39.ogg",
+          "10350601/58": "../../assets/muvluv/audio/voice/82845adb76c65a3478a8a2d5542cd7e5.ogg",
+          "10350601/59": "../../assets/muvluv/audio/voice/9583dcdbf160d424aad9cecc9a7eb5e2.ogg",
+          "10350601/60": "../../assets/muvluv/audio/voice/9989f8aa00ea5d147adc0a95220d7de8.ogg",
+          "10350601/61": "../../assets/muvluv/audio/voice/5b12cd5f5159c0b40af61b431bb86699.ogg",
+          "10350601/62": "../../assets/muvluv/audio/voice/10ce9d7c100e0f14a92e729ff72410a7.ogg",
+          "10350601/63": "../../assets/muvluv/audio/voice/243bea4f480d63e439a7c941bec61d84.ogg",
+          "10350601/64": "../../assets/muvluv/audio/voice/f86bd1bc8b9374e499b75fd6cdec82da.ogg",
+          "10350601/65": "../../assets/muvluv/audio/voice/6f97ef7ad8d289c40a898452b1c0f80b.ogg"
+        },
+        "bgvoice": {},
+        "se": {
+          "depression": "../../assets/muvluv/audio/se/depression.ogg",
+          "huh": "../../assets/muvluv/audio/se/huh.ogg",
+          "surprise": "../../assets/muvluv/audio/se/surprise.ogg",
+          "hush": "../../assets/muvluv/audio/se/hush.ogg",
+          "sigh": "../../assets/muvluv/audio/se/sigh.ogg",
+          "laugh": "../../assets/muvluv/audio/se/laugh.ogg",
+          "joy": "../../assets/muvluv/audio/se/joy.ogg",
+          "gasp": "../../assets/muvluv/audio/se/gasp.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "160002c": {
+          "key": "160002c",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/160002c/160002c.json",
+          "atlas": "../../assets/muvluv/spine/160002c/160002c.atlas",
+          "textureBase": "../../assets/muvluv/spine/160002c/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "102201": {
+          "key": "102201",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/102201/102201.json",
+          "atlas": "../../assets/muvluv/spine/102201/102201.atlas",
+          "textureBase": "../../assets/muvluv/spine/102201/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {}
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10012"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――あの提案のあと、俺達は格納庫へ来ていた。\n日も暮れたというのに、ヴェラとふたり、忍び足で進む。"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "――あの提案のあと、俺達は格納庫へ来ていた。\n日も暮れたというのに、ヴェラとふたり、忍び足で進む。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ねえ……本気で忍び込むつもりなの？\nデータに頼って勝っても、あたしの失敗は消えないんだけど。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/1"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012",
+            "SoundEffect": "depression"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 5,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-3"
+    },
+    {
+      "line": 8,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 9,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "ねえ……本気で忍び込むつもりなの？\nデータに頼って勝っても、あたしの失敗は消えないんだけど。",
+      "voice": "10350601/1",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 10,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ていうか、あんた訓練のとき自分で言ったっしょ？　ハッキングや\n情報窃取でなければ問題ないって。ってことはこれ問題大有りじゃん！",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 11,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 12,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "ていうか、あんた訓練のとき自分で言ったっしょ？　ハッキングや\n情報窃取でなければ問題ないって。ってことはこれ問題大有りじゃん！",
+      "voice": "10350601/2",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 13,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ。あれは俺が決めた線引きだ。\nもちろん、今だって考えは変わっていないぞ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 14,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 15,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ。あれは俺が決めた線引きだ。\nもちろん、今だって考えは変わっていないぞ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 16,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……じゃあ、こんな夜中に何しに来たわけ？\n陽だまり側の格納庫へ勝手に入るのだって……",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/3"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 17,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-6"
+    },
+    {
+      "line": 18,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 19,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……じゃあ、こんな夜中に何しに来たわけ？\n陽だまり側の格納庫へ勝手に入るのだって……",
+      "voice": "10350601/3",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 20,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "勝手とは言い切れないだろ。\n陽だまり側の関係者のお前が、一緒にいるんだから。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 21,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 22,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "勝手とは言い切れないだろ。\n陽だまり側の関係者のお前が、一緒にいるんだから。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 23,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はあ！？　あたしがいるからセーフってわけ！？\nそんな屁理屈が通るとでも思ってんの！？",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/4"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 4,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 200,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10900,
+              -11000
+            ],
+            "MovePathDuration": 200
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 4,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 200,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10900,
+              -11000
+            ],
+            "MovePathDuration": 200
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 24,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-8"
+    },
+    {
+      "line": 25,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 26,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "はあ！？　あたしがいるからセーフってわけ！？\nそんな屁理屈が通るとでも思ってんの！？",
+      "voice": "10350601/4",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 27,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なら、お前が駄目だと思ったら引き返そう。\nこれ以上進むかは、お前が決めてくれ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 28,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 29,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "なら、お前が駄目だと思ったら引き返そう。\nこれ以上進むかは、お前が決めてくれ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 30,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……っ。\nそういう言い方、なんかズルいんだけど……",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/5"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 4,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 31,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-10"
+    },
+    {
+      "line": 32,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 33,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……っ。\nそういう言い方、なんかズルいんだけど……",
+      "voice": "10350601/5",
+      "layout": "",
+      "sourceFrameOrder": 10
+    },
+    {
+      "line": 34,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ねえ、まさかとは思うけど……あんた、あたしを利用して、\n機密データを自分のものにする気じゃないよね？",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/6"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 35,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 36,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "ねえ、まさかとは思うけど……あんた、あたしを利用して、\n機密データを自分のものにする気じゃないよね？",
+      "voice": "10350601/6",
+      "layout": "",
+      "sourceFrameOrder": 11
+    },
+    {
+      "line": 37,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だったら、お前が俺を見張っていればいいだろ？\n俺が余計なものに手を出したら、すぐ止められる。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 38,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 39,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "だったら、お前が俺を見張っていればいいだろ？\n俺が余計なものに手を出したら、すぐ止められる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 12
+    },
+    {
+      "line": 40,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………\nそれはまあ、そうなんだけど。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/7"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012",
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 41,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-13"
+    },
+    {
+      "line": 42,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 43,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "…………\nそれはまあ、そうなんだけど。",
+      "voice": "10350601/7",
+      "layout": "",
+      "sourceFrameOrder": 13
+    },
+    {
+      "line": 44,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "というか、言ってみたものの、\nそもそもあんたはそういうことしないだろうけどさ。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/8"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 45,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 46,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "というか、言ってみたものの、\nそもそもあんたはそういうことしないだろうけどさ。",
+      "voice": "10350601/8",
+      "layout": "",
+      "sourceFrameOrder": 14
+    },
+    {
+      "line": 47,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "だったら、もう少しだけ付き合ってくれ。\nほら、見えてきたぞ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 48,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 49,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "だったら、もう少しだけ付き合ってくれ。\nほら、見えてきたぞ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 15
+    },
+    {
+      "line": 50,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "格納庫の先、ハンガーに収まっていたのはイゾルデの神鎧。\n柱の陰に隠れて様子を窺い見る。"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 51,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 52,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "格納庫の先、ハンガーに収まっていたのはイゾルデの神鎧。\n柱の陰に隠れて様子を窺い見る。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16
+    },
+    {
+      "line": 53,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "主機が稼働しているらしく、低い駆動音が聞こえている。"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 54,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 55,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "主機が稼働しているらしく、低い駆動音が聞こえている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 17
+    },
+    {
+      "line": 56,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……イゾルデがいる？\nこんな時間まで主機を動かして……何やってんの？",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/9"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 8,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 57,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-18"
+    },
+    {
+      "line": 58,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 59,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……イゾルデがいる？\nこんな時間まで主機を動かして……何やってんの？",
+      "voice": "10350601/9",
+      "layout": "",
+      "sourceFrameOrder": 18
+    },
+    {
+      "line": 60,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（やっぱり、今日もやってたか）",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 61,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 62,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "（やっぱり、今日もやってたか）",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19
+    },
+    {
+      "line": 63,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "機体の前に、パソコンを持ち込んだ少女がいた。\nキーボードを叩きながら、通信機に向かって声をかけている。"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10012"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10012"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 64,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 65,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "機体の前に、パソコンを持ち込んだ少女がいた。\nキーボードを叩きながら、通信機に向かって声をかけている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20
+    },
+    {
+      "line": 66,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――イゾルデちゃん、今の踏み込み、\n０．２秒遅れてたよ。",
+            "SpeakerName": "ちゆる",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "10350601/10"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "102201"
+          },
+          "Background": {
+            "AssetId": "30150"
+          },
+          "HiddenCharacter": {
+            "AssetId": "102201",
+            "FacialType": 3
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 67,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 68,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ちゆる",
+      "text": "――イゾルデちゃん、今の踏み込み、\n０．２秒遅れてたよ。",
+      "voice": "10350601/10",
+      "layout": "",
+      "sourceFrameOrder": 21
+    },
+    {
+      "line": 69,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……え？\n今の声……",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/11"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 4
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 4
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 70,
+      "type": "bgmStop"
+    },
+    {
+      "line": 71,
+      "type": "bgmPlay",
+      "cue": "10040"
+    },
+    {
+      "line": 72,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-22"
+    },
+    {
+      "line": 73,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 74,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……え？\n今の声……",
+      "voice": "10350601/11",
+      "layout": "",
+      "sourceFrameOrder": 22
+    },
+    {
+      "line": 75,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ええ……もう一度、お願いします。\nこんなに遅くまでお付き合いいただいて、申し訳ありません。",
+            "SpeakerName": "イゾルデ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/12"
+            ],
+            "Speakers": [
+              0
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 0,
+            "LogCharacterAssetId": "161301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "FadeType": 2,
+            "FadeInDuration": 250,
+            "FadeWaitDuration": 50,
+            "FadeOutDuration": 700,
+            "FadeTiming": 0,
+            "Scale": 1500
+          },
+          "HiddenCharacter": {
+            "AssetId": "161301s",
+            "FacialType": 3
+          },
+          "Character2": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "FadeType": 2,
+          "FadeInDuration": 250,
+          "FadeWaitDuration": 50,
+          "FadeOutDuration": 700,
+          "FadeTiming": 0,
+          "Scale": 1500
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 76,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 77,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イゾルデ",
+      "text": "ええ……もう一度、お願いします。\nこんなに遅くまでお付き合いいただいて、申し訳ありません。",
+      "voice": "10350601/12",
+      "layout": "",
+      "sourceFrameOrder": 23
+    },
+    {
+      "line": 78,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いーのいーの！　ぜんぜん気にしないで！\nあたしも、この試み自体が面白くて仕方ないし！",
+            "SpeakerName": "ちゆる",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "10350601/13"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "102201"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "Scale": 1500,
+            "SoundEffect": "laugh"
+          },
+          "Character2": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "Scale": 1500,
+          "SoundEffect": "laugh"
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 79,
+      "type": "soundEffect",
+      "cue": "laugh",
+      "tag": "frame-24"
+    },
+    {
+      "line": 80,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 81,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ちゆる",
+      "text": "いーのいーの！　ぜんぜん気にしないで！\nあたしも、この試み自体が面白くて仕方ないし！",
+      "voice": "10350601/13",
+      "layout": "",
+      "sourceFrameOrder": 24
+    },
+    {
+      "line": 82,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そもそも、この方法で模擬戦の動きを再現するのは、\nザルトゥームでも初めての試みなんだよね。",
+            "SpeakerName": "ちゆる",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "10350601/14"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "102201"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "Scale": 1500,
+            "SoundEffect": "joy"
+          },
+          "Character2": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "EmotionType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "Scale": 1500,
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "EmotionType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 83,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-25"
+    },
+    {
+      "line": 84,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 85,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ちゆる",
+      "text": "そもそも、この方法で模擬戦の動きを再現するのは、\nザルトゥームでも初めての試みなんだよね。",
+      "voice": "10350601/14",
+      "layout": "",
+      "sourceFrameOrder": 25
+    },
+    {
+      "line": 86,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "目で見たデータで構築してるから精度は微妙だと思うけど……\nどう？　ヴェラちゃんの射撃、ちゃんと見えてる？",
+            "SpeakerName": "ちゆる",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "10350601/15"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "102201"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "Scale": 1500,
+            "SoundEffect": "huh"
+          },
+          "Character2": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "Scale": 1500,
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 87,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-26"
+    },
+    {
+      "line": 88,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 89,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ちゆる",
+      "text": "目で見たデータで構築してるから精度は微妙だと思うけど……\nどう？　ヴェラちゃんの射撃、ちゃんと見えてる？",
+      "voice": "10350601/15",
+      "layout": "",
+      "sourceFrameOrder": 26
+    },
+    {
+      "line": 90,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はい。放たれる弾の動きまで鮮明で、\nまるで本物と向き合っているようです。",
+            "SpeakerName": "イゾルデ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/16"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "161301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "Scale": 1500
+          },
+          "HiddenCharacter": {
+            "AssetId": "161301s",
+            "FacialType": 2
+          },
+          "Character2": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "Scale": 1500
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 91,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 92,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イゾルデ",
+      "text": "はい。放たれる弾の動きまで鮮明で、\nまるで本物と向き合っているようです。",
+      "voice": "10350601/16",
+      "layout": "",
+      "sourceFrameOrder": 27
+    },
+    {
+      "line": 93,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "よっし！　それじゃ、もう１回やってみよっか！\n次も正面から接敵するパターンで、お願いね。",
+            "SpeakerName": "ちゆる",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "10350601/17"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "102201"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "Scale": 1500
+          },
+          "Character2": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "Scale": 1500
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 94,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 95,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ちゆる",
+      "text": "よっし！　それじゃ、もう１回やってみよっか！\n次も正面から接敵するパターンで、お願いね。",
+      "voice": "10350601/17",
+      "layout": "",
+      "sourceFrameOrder": 28
+    },
+    {
+      "line": 96,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "承知しました。\nお願いします。",
+            "SpeakerName": "イゾルデ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/18"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "161301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "Scale": 1500,
+            "SoundEffect": "surprise"
+          },
+          "HiddenCharacter": {
+            "AssetId": "161301s",
+            "FacialType": 3,
+            "EmotionType": 4
+          },
+          "Character2": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "Scale": 1500,
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 97,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-29"
+    },
+    {
+      "line": 98,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 99,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イゾルデ",
+      "text": "承知しました。\nお願いします。",
+      "voice": "10350601/18",
+      "layout": "",
+      "sourceFrameOrder": 29
+    },
+    {
+      "line": 100,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "イゾルデと、シリウスシュガーの……月ヶ瀬ちゆる……",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/19"
+            ],
+            "Speakers": [
+              3
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "FadeType": 2,
+            "FadeInDuration": 250,
+            "FadeWaitDuration": 50,
+            "FadeOutDuration": 700,
+            "FadeTiming": 0,
+            "SoundEffect": "hush"
+          },
+          "Character3": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "FadeType": 2,
+          "FadeInDuration": 250,
+          "FadeWaitDuration": 50,
+          "FadeOutDuration": 700,
+          "FadeTiming": 0,
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 101,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-30"
+    },
+    {
+      "line": 102,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 103,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "イゾルデと、シリウスシュガーの……月ヶ瀬ちゆる……",
+      "voice": "10350601/19",
+      "layout": "",
+      "sourceFrameOrder": 30
+    },
+    {
+      "line": 104,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺と違って、ちゆるはちゃんと\nこの格納庫に入る許可を取っているぞ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 105,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 106,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "俺と違って、ちゆるはちゃんと\nこの格納庫に入る許可を取っているぞ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 31
+    },
+    {
+      "line": 107,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その上で神鎧の機密には指一本触れてない。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 108,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 109,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "その上で神鎧の機密には指一本触れてない。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 32
+    },
+    {
+      "line": 110,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "多分、ちゆるはお前との戦闘を再現したデータをセンサーから入力し、\nコックピットに投影する簡易シミュレーターで特訓に付き合ってるんだ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 111,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 112,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "多分、ちゆるはお前との戦闘を再現したデータをセンサーから入力し、\nコックピットに投影する簡易シミュレーターで特訓に付き合ってるんだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 33
+    },
+    {
+      "line": 113,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お前の制圧射撃を突破するためにな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 114,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 115,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "お前の制圧射撃を突破するためにな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 34
+    },
+    {
+      "line": 116,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……っ。\nあたしの射撃を……あの子が？",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/20"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "SoundEffect": "gasp"
+          },
+          "Character3": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 9,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "SoundEffect": "gasp"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 9,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 117,
+      "type": "soundEffect",
+      "cue": "gasp",
+      "tag": "frame-35"
+    },
+    {
+      "line": 118,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 119,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……っ。\nあたしの射撃を……あの子が？",
+      "voice": "10350601/20",
+      "layout": "",
+      "sourceFrameOrder": 35
+    },
+    {
+      "line": 120,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 36,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ。イゾルデは再現された射撃を相手に、\nお前の制圧射撃を抜く練習をしているんだろう。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 121,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 122,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ。イゾルデは再現された射撃を相手に、\nお前の制圧射撃を抜く練習をしているんだろう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 36
+    },
+    {
+      "line": 123,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 37,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/21"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 4
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 4
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 124,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 125,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "…………",
+      "voice": "10350601/21",
+      "layout": "",
+      "sourceFrameOrder": 37
+    },
+    {
+      "line": 126,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 38,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "イゾルデ……",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/22"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "SoundEffect": "hush"
+          },
+          "Character3": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 127,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-38"
+    },
+    {
+      "line": 128,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 129,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "イゾルデ……",
+      "voice": "10350601/22",
+      "layout": "",
+      "sourceFrameOrder": 38
+    },
+    {
+      "line": 130,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 39,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なあ、ヴェラ。『本物』ってなんだと思う？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 131,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 132,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "なあ、ヴェラ。『本物』ってなんだと思う？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 39
+    },
+    {
+      "line": 133,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 40,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "何よ、突然……",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/23"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 134,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 135,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "何よ、突然……",
+      "voice": "10350601/23",
+      "layout": "",
+      "sourceFrameOrder": 40
+    },
+    {
+      "line": 136,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 41,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/24"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 137,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 138,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "…………",
+      "voice": "10350601/24",
+      "layout": "",
+      "sourceFrameOrder": 41
+    },
+    {
+      "line": 139,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 42,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "完璧な仕上がりを目指し、それを成せる人。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/25"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 140,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 141,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "完璧な仕上がりを目指し、それを成せる人。",
+      "voice": "10350601/25",
+      "layout": "",
+      "sourceFrameOrder": 42
+    },
+    {
+      "line": 142,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 43,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それも正解だと思う。でも一番大事なのはそこだろうか。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          },
+          "Character3": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 143,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 144,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "それも正解だと思う。でも一番大事なのはそこだろうか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 43
+    },
+    {
+      "line": 145,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 44,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "えっ……？",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/26"
+            ],
+            "Speakers": [
+              3
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "SoundEffect": "huh"
+          },
+          "Character3": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 1,
+            "FacialType": 5,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 146,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-44"
+    },
+    {
+      "line": 147,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 148,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "えっ……？",
+      "voice": "10350601/26",
+      "layout": "",
+      "sourceFrameOrder": 44
+    },
+    {
+      "line": 149,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 45,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺達が口を閉ざすと、通信機から声が漏れ聞こえた。\nコックピットの中のイゾルデが、訓練を続けている。"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 150,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 151,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺達が口を閉ざすと、通信機から声が漏れ聞こえた。\nコックピットの中のイゾルデが、訓練を続けている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 45
+    },
+    {
+      "line": 152,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 46,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……まだ、足りません。\n今の動きでは、あの射線を抜けない。",
+            "SpeakerName": "イゾルデ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/27"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "161301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "Scale": 1500,
+            "SoundEffect": "surprise"
+          },
+          "HiddenCharacter": {
+            "AssetId": "161002c",
+            "FacialType": 3,
+            "EmotionType": 4
+          },
+          "Character1": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "Scale": 1500,
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 153,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-46"
+    },
+    {
+      "line": 154,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 155,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イゾルデ",
+      "text": "……まだ、足りません。\n今の動きでは、あの射線を抜けない。",
+      "voice": "10350601/27",
+      "layout": "",
+      "sourceFrameOrder": 46
+    },
+    {
+      "line": 156,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 47,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……イゾルデちゃん、さっきからずいぶん必死だねぇ。\nそこまでして、もっと速く踏み込みたいの？",
+            "SpeakerName": "ちゆる",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "10350601/28"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "102201"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "Scale": 1500
+          },
+          "Character1": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "Scale": 1500
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 157,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 158,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ちゆる",
+      "text": "……イゾルデちゃん、さっきからずいぶん必死だねぇ。\nそこまでして、もっと速く踏み込みたいの？",
+      "voice": "10350601/28",
+      "layout": "",
+      "sourceFrameOrder": 47
+    },
+    {
+      "line": 159,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 48,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "当然です。あの子は天才……\n『あの日』から、ずっとそう思っています。",
+            "SpeakerName": "イゾルデ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/29"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "161301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "Scale": 1500
+          },
+          "HiddenCharacter": {
+            "AssetId": "161002c",
+            "FacialType": 6
+          },
+          "Character1": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "Scale": 1500
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 160,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 161,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イゾルデ",
+      "text": "当然です。あの子は天才……\n『あの日』から、ずっとそう思っています。",
+      "voice": "10350601/29",
+      "layout": "",
+      "sourceFrameOrder": 48
+    },
+    {
+      "line": 162,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 49,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "生半可な動きで挑んだところで、\nあの子の機体を掠めることさえできません。",
+            "SpeakerName": "イゾルデ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/30"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "161301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "Scale": 1500
+          },
+          "HiddenCharacter": {
+            "AssetId": "161002c",
+            "FacialType": 4
+          },
+          "Character1": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "Scale": 1500
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 163,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 164,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イゾルデ",
+      "text": "生半可な動きで挑んだところで、\nあの子の機体を掠めることさえできません。",
+      "voice": "10350601/30",
+      "layout": "",
+      "sourceFrameOrder": 49
+    },
+    {
+      "line": 165,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 50,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ならば、それを超えるしかありません。\n今の私に足りないのは、あの一歩の速さ……！",
+            "SpeakerName": "イゾルデ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/31"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "161301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "Scale": 1500
+          },
+          "HiddenCharacter": {
+            "AssetId": "161002c",
+            "FacialType": 3
+          },
+          "Character1": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "Scale": 1500
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 166,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 167,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イゾルデ",
+      "text": "ならば、それを超えるしかありません。\n今の私に足りないのは、あの一歩の速さ……！",
+      "voice": "10350601/31",
+      "layout": "",
+      "sourceFrameOrder": 50
+    },
+    {
+      "line": 168,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 51,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ちゆるさん、もう一度……！\nもっと速く、私が踏み込めるようにお願いします！",
+            "SpeakerName": "イゾルデ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/32"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "161301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "Scale": 1500,
+            "SoundEffect": "surprise"
+          },
+          "HiddenCharacter": {
+            "AssetId": "161002c",
+            "FacialType": 3,
+            "EmotionType": 4
+          },
+          "Character1": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "Scale": 1500,
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 169,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-51"
+    },
+    {
+      "line": 170,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 171,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イゾルデ",
+      "text": "ちゆるさん、もう一度……！\nもっと速く、私が踏み込めるようにお願いします！",
+      "voice": "10350601/32",
+      "layout": "",
+      "sourceFrameOrder": 51
+    },
+    {
+      "line": 172,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 52,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ここで足を止めてしまっては、\n私は『本物』の騎士にはなれません……！",
+            "SpeakerName": "イゾルデ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/33"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "161301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "Scale": 1500
+          },
+          "HiddenCharacter": {
+            "AssetId": "161002c",
+            "FacialType": 3
+          },
+          "Character1": {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "Scale": 1500
+        },
+        "characters": [
+          {
+            "AssetId": "102201",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 173,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 174,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イゾルデ",
+      "text": "ここで足を止めてしまっては、\n私は『本物』の騎士にはなれません……！",
+      "voice": "10350601/33",
+      "layout": "",
+      "sourceFrameOrder": 52
+    },
+    {
+      "line": 175,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 53,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……！",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/34"
+            ],
+            "Speakers": [
+              2
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "FadeType": 2,
+            "FadeInDuration": 250,
+            "FadeWaitDuration": 50,
+            "FadeOutDuration": 700,
+            "FadeTiming": 0
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "FadeType": 2,
+          "FadeInDuration": 250,
+          "FadeWaitDuration": 50,
+          "FadeOutDuration": 700,
+          "FadeTiming": 0
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 176,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 177,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……！",
+      "voice": "10350601/34",
+      "layout": "",
+      "sourceFrameOrder": 53
+    },
+    {
+      "line": 178,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 54,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "思うんだが、『本物』であることで一番大事なのって、そこに\nちゃんと向き合ってる真剣さ――懸ける想いの強さだと思う。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 179,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 180,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "思うんだが、『本物』であることで一番大事なのって、そこに\nちゃんと向き合ってる真剣さ――懸ける想いの強さだと思う。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 54
+    },
+    {
+      "line": 181,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 55,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "想い……",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/35"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 182,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 183,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "想い……",
+      "voice": "10350601/35",
+      "layout": "",
+      "sourceFrameOrder": 55
+    },
+    {
+      "line": 184,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 56,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺も元々戦術機乗りで際限なく技術の磨き上げが必要な人種だった。\nでも結局最後にものを言うのは技術以上に、そこに懸ける想いなのだ。"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 185,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 186,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "俺も元々戦術機乗りで際限なく技術の磨き上げが必要な人種だった。\nでも結局最後にものを言うのは技術以上に、そこに懸ける想いなのだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 56
+    },
+    {
+      "line": 187,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 57,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "技術的な完璧さを求めるのも大事だけど、そもそもそれ以前にお前は\n今目指す道に向き合えているか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 188,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 189,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "技術的な完璧さを求めるのも大事だけど、そもそもそれ以前にお前は\n今目指す道に向き合えているか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 57
+    },
+    {
+      "line": 190,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 58,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "%usernameusernameuserna%……",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/36"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040",
+            "SoundEffect": "hush"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 12,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 191,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-58"
+    },
+    {
+      "line": 192,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 193,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "<user>……",
+      "voice": "10350601/36",
+      "layout": "",
+      "sourceFrameOrder": 58
+    },
+    {
+      "line": 194,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 59,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "負けたからって、もう駄目だと諦めかけて……\nそれで、本当に『本物』になれると思うか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 195,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 196,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "負けたからって、もう駄目だと諦めかけて……\nそれで、本当に『本物』になれると思うか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 59
+    },
+    {
+      "line": 197,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 60,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……！　それは……",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/37"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 198,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 199,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……！　それは……",
+      "voice": "10350601/37",
+      "layout": "",
+      "sourceFrameOrder": 60
+    },
+    {
+      "line": 200,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 61,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "イゾルデちゃん、もう１回いくよ！",
+            "SpeakerName": "ちゆる",
+            "TeamName": "<color=#ffbcd6>シリウスシュガー</color>",
+            "VoiceAssetIds": [
+              "10350601/38"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "102201"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          },
+          "HiddenCharacter": {
+            "AssetId": "102201",
+            "FacialType": 3
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 201,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 202,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ちゆる",
+      "text": "イゾルデちゃん、もう１回いくよ！",
+      "voice": "10350601/38",
+      "layout": "",
+      "sourceFrameOrder": 61
+    },
+    {
+      "line": 203,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 62,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はい、よろしくお願いします！！",
+            "SpeakerName": "イゾルデ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/39"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "161301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          },
+          "HiddenCharacter": {
+            "AssetId": "161002c",
+            "FacialType": 3
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 204,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 205,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "イゾルデ",
+      "text": "はい、よろしくお願いします！！",
+      "voice": "10350601/39",
+      "layout": "",
+      "sourceFrameOrder": 62
+    },
+    {
+      "line": 206,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 63,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ヴェラが小さく息を呑んだ。\n彼女の視線はイゾルデ機に向いたまま、止まっている。"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 207,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 208,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ヴェラが小さく息を呑んだ。\n彼女の視線はイゾルデ機に向いたまま、止まっている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 63
+    },
+    {
+      "line": 209,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 64,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/40"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10040"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10040"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 210,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 211,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "…………",
+      "voice": "10350601/40",
+      "layout": "",
+      "sourceFrameOrder": 64
+    },
+    {
+      "line": 212,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 65,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あのときと……親善試合のときと……同じだ。\n自分の腕に浮かれて、周りを舐めてた頃と……",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/41"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "30150"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 213,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 214,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "あのときと……親善試合のときと……同じだ。\n自分の腕に浮かれて、周りを舐めてた頃と……",
+      "voice": "10350601/41",
+      "layout": "",
+      "sourceFrameOrder": 65
+    },
+    {
+      "line": 215,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 66,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……あたし、また中途半端で浅くなってたんだね。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/42"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "SoundEffect": "sigh"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 10
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 4,
+            "EmotionType": 10
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 216,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-66"
+    },
+    {
+      "line": 217,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 218,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……あたし、また中途半端で浅くなってたんだね。",
+      "voice": "10350601/42",
+      "layout": "",
+      "sourceFrameOrder": 66
+    },
+    {
+      "line": 219,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 67,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10020"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10020"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 220,
+      "type": "bgmStop"
+    },
+    {
+      "line": 221,
+      "type": "bgmPlay",
+      "cue": "10020"
+    },
+    {
+      "line": 222,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 223,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "…………",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 67
+    },
+    {
+      "line": 224,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 68,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ヴェラはもう、何も言わなかった。\n格納されたイゾルデの神鎧を、じっと見つめている。"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10020"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10020"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 225,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 226,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "ヴェラはもう、何も言わなかった。\n格納されたイゾルデの神鎧を、じっと見つめている。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 68
+    },
+    {
+      "line": 227,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 69,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……あっ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10020"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10020"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 228,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 229,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……あっ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 69
+    },
+    {
+      "line": 230,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 70,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "な、なに……？",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/43"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10020",
+            "SoundEffect": "surprise"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5,
+            "EmotionType": 4,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10020",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5,
+            "EmotionType": 4,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 231,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-70"
+    },
+    {
+      "line": 232,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 233,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "な、なに……？",
+      "voice": "10350601/43",
+      "layout": "",
+      "sourceFrameOrder": 70
+    },
+    {
+      "line": 234,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 71,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "よく考えたらさ、ここまで来たところで、\n俺達は見ているだけで何も盗めないんだよな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 235,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 236,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "よく考えたらさ、ここまで来たところで、\n俺達は見ているだけで何も盗めないんだよな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 71
+    },
+    {
+      "line": 237,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 72,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………は？",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/44"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10020",
+            "SoundEffect": "huh"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10020",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 8
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 238,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-72"
+    },
+    {
+      "line": 239,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 240,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "…………は？",
+      "voice": "10350601/44",
+      "layout": "",
+      "sourceFrameOrder": 72
+    },
+    {
+      "line": 241,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 73,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "コックピットの中で実際に何が起こってるか、\nこっちからじゃシミュレーションも見えないし。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10020"
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10020"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 242,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 243,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "コックピットの中で実際に何が起こってるか、\nこっちからじゃシミュレーションも見えないし。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 73
+    },
+    {
+      "line": 244,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 74,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………\n……最初から、わかってたくせに。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/45"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 245,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 246,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "…………\n……最初から、わかってたくせに。",
+      "voice": "10350601/45",
+      "layout": "",
+      "sourceFrameOrder": 74
+    },
+    {
+      "line": 247,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 75,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふっ……じゃあ、そろそろ帰るか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 248,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 249,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ふっ……じゃあ、そろそろ帰るか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 75
+    },
+    {
+      "line": 250,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 76,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……うん。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/46"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "30150",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "30150",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 251,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 252,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……うん。",
+      "voice": "10350601/46",
+      "layout": "",
+      "sourceFrameOrder": 76
+    },
+    {
+      "line": 253,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 77,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――それから俺達は、格納庫をあとにした。\n生徒会庁舎へ戻った頃には、すっかり遅い時間だ。"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "ColorType": 1,
+            "BgmAssetId": "10020",
+            "FadeType": 3,
+            "FadeTiming": 0
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "ColorType": 1,
+          "BgmAssetId": "10020",
+          "FadeType": 3,
+          "FadeTiming": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 254,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 255,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "――それから俺達は、格納庫をあとにした。\n生徒会庁舎へ戻った頃には、すっかり遅い時間だ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 77
+    },
+    {
+      "line": 256,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 78,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あ～あ、遅くなっちゃったね～。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/47"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020",
+            "SoundEffect": "sigh"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 257,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-78"
+    },
+    {
+      "line": 258,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 259,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "あ～あ、遅くなっちゃったね～。",
+      "voice": "10350601/47",
+      "layout": "",
+      "sourceFrameOrder": 78
+    },
+    {
+      "line": 260,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 79,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そもそも日が暮れてから出かけたんだからな。\n格納庫まで往復すれば、こうなるだろ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 261,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 262,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "そもそも日が暮れてから出かけたんだからな。\n格納庫まで往復すれば、こうなるだろ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 79
+    },
+    {
+      "line": 263,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 80,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……そっか。\nねえ、%usernameusernameuserna%。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/48"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 264,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 265,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……そっか。\nねえ、<user>。",
+      "voice": "10350601/48",
+      "layout": "",
+      "sourceFrameOrder": 80
+    },
+    {
+      "line": 266,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 81,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 267,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 268,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ん？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 81
+    },
+    {
+      "line": 269,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 82,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……今日は、ありがとね。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/49"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 270,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 271,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……今日は、ありがとね。",
+      "voice": "10350601/49",
+      "layout": "",
+      "sourceFrameOrder": 82
+    },
+    {
+      "line": 272,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 83,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、どういたしまして。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 273,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 274,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ、どういたしまして。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 83
+    },
+    {
+      "line": 275,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 84,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "…………\nあたしさ、ひとつびっくりしたんだよね。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/50"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 276,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 277,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "…………\nあたしさ、ひとつびっくりしたんだよね。",
+      "voice": "10350601/50",
+      "layout": "",
+      "sourceFrameOrder": 84
+    },
+    {
+      "line": 278,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 85,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "イゾルデの自主訓練か？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 279,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 280,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "イゾルデの自主訓練か？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 85
+    },
+    {
+      "line": 281,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 86,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それもだけど……月ヶ瀬ちゆるのこと。\nあの子、やっぱり只者じゃないんだね。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/51"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 282,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 283,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "それもだけど……月ヶ瀬ちゆるのこと。\nあの子、やっぱり只者じゃないんだね。",
+      "voice": "10350601/51",
+      "layout": "",
+      "sourceFrameOrder": 86
+    },
+    {
+      "line": 284,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 87,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あれ、実際の機体からデータを抜いたわけじゃない。\nあたしの射撃、目視の観測だけで再現したんでしょ？",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/52"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020",
+            "SoundEffect": "depression"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 5
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020",
+          "SoundEffect": "depression"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6,
+            "EmotionType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 285,
+      "type": "soundEffect",
+      "cue": "depression",
+      "tag": "frame-87"
+    },
+    {
+      "line": 286,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 287,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "あれ、実際の機体からデータを抜いたわけじゃない。\nあたしの射撃、目視の観測だけで再現したんでしょ？",
+      "voice": "10350601/52",
+      "layout": "",
+      "sourceFrameOrder": 87
+    },
+    {
+      "line": 288,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 88,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ。観測だけで組み上げたことになるな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 289,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 290,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ。観測だけで組み上げたことになるな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 88
+    },
+    {
+      "line": 291,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 89,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それ、すごすぎない？",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/53"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020",
+            "SoundEffect": "gasp"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5,
+            "EmotionType": 9,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020",
+          "SoundEffect": "gasp"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 5,
+            "EmotionType": 9,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 292,
+      "type": "soundEffect",
+      "cue": "gasp",
+      "tag": "frame-89"
+    },
+    {
+      "line": 293,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 294,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "それ、すごすぎない？",
+      "voice": "10350601/53",
+      "layout": "",
+      "sourceFrameOrder": 89
+    },
+    {
+      "line": 295,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 90,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（あたしが『実データがなきゃ無理』と決めつけて、\n禁を犯しかけた、まさにそれをあの子は……）",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/54"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 296,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 297,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "（あたしが『実データがなきゃ無理』と決めつけて、\n禁を犯しかけた、まさにそれをあの子は……）",
+      "voice": "10350601/54",
+      "layout": "",
+      "sourceFrameOrder": 90
+    },
+    {
+      "line": 298,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 91,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あれこそザルトゥームが誇る天才だ。\nどうだ、メカネアの天才。すごいだろう？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 299,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 300,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "あれこそザルトゥームが誇る天才だ。\nどうだ、メカネアの天才。すごいだろう？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 91
+    },
+    {
+      "line": 301,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 92,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はは……うん。大したもんだと思う。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/55"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020",
+            "SoundEffect": "laugh"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020",
+          "SoundEffect": "laugh"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 302,
+      "type": "soundEffect",
+      "cue": "laugh",
+      "tag": "frame-92"
+    },
+    {
+      "line": 303,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 304,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "はは……うん。大したもんだと思う。",
+      "voice": "10350601/55",
+      "layout": "",
+      "sourceFrameOrder": 92
+    },
+    {
+      "line": 305,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 93,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お、『雑魚』って言わないんだ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 306,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 307,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "お、『雑魚』って言わないんだ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 93
+    },
+    {
+      "line": 308,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 94,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "言っとくけど、あたしは認めるものはちゃんと認める女なので。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/56"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020",
+            "SoundEffect": "joy"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 1,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 1,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 309,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-94"
+    },
+    {
+      "line": 310,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 311,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "言っとくけど、あたしは認めるものはちゃんと認める女なので。",
+      "voice": "10350601/56",
+      "layout": "",
+      "sourceFrameOrder": 94
+    },
+    {
+      "line": 312,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 95,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ってか、なんであんたが得意げなんだよ。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/57"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 313,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 314,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……ってか、なんであんたが得意げなんだよ。",
+      "voice": "10350601/57",
+      "layout": "",
+      "sourceFrameOrder": 95
+    },
+    {
+      "line": 315,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 96,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "俺が育てた。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 316,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 317,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "俺が育てた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 96
+    },
+    {
+      "line": 318,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 97,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "嘘コケ！",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/58"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 200,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10900,
+              -11000
+            ],
+            "MovePathDuration": 200
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 200,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10900,
+              -11000
+            ],
+            "MovePathDuration": 200
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 319,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 320,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "嘘コケ！",
+      "voice": "10350601/58",
+      "layout": "",
+      "sourceFrameOrder": 97
+    },
+    {
+      "line": 321,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 98,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ははは。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 322,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 323,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ははは。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 98
+    },
+    {
+      "line": 324,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 99,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……ほんと、調子いいんだから。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/59"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020",
+            "SoundEffect": "sigh"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020",
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 325,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-99"
+    },
+    {
+      "line": 326,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 327,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……ほんと、調子いいんだから。",
+      "voice": "10350601/59",
+      "layout": "",
+      "sourceFrameOrder": 99
+    },
+    {
+      "line": 328,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 100,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そう言いつつ、ヴェラの口元が緩んだ。\n格納庫へ向かう前より、表情はずっと柔らかい。"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 329,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 330,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そう言いつつ、ヴェラの口元が緩んだ。\n格納庫へ向かう前より、表情はずっと柔らかい。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 100
+    },
+    {
+      "line": 331,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 101,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "じゃあ、今日はこの辺で。\nおやすみ、ヴェラ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 332,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 333,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "じゃあ、今日はこの辺で。\nおやすみ、ヴェラ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 101
+    },
+    {
+      "line": 334,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 102,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……うん。おやすみ。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/60"
+            ],
+            "Speakers": [
+              2
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "50022",
+            "BgmAssetId": "10020"
+          },
+          "Character2": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "50022",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 2,
+            "FacialType": 2,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 335,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 336,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……うん。おやすみ。",
+      "voice": "10350601/60",
+      "layout": "",
+      "sourceFrameOrder": 102
+    },
+    {
+      "line": 337,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 103,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふぅ……",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/61"
+            ],
+            "Speakers": [
+              1
+            ],
+            "NeedsHideText": 1,
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "ColorType": 1,
+            "BgmAssetId": "10020",
+            "FadeType": 2,
+            "FadeInDuration": 250,
+            "FadeWaitDuration": 50,
+            "FadeOutDuration": 700,
+            "FadeTiming": 0,
+            "SoundEffect": "sigh"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "ColorType": 1,
+          "BgmAssetId": "10020",
+          "FadeType": 2,
+          "FadeInDuration": 250,
+          "FadeWaitDuration": 50,
+          "FadeOutDuration": 700,
+          "FadeTiming": 0,
+          "SoundEffect": "sigh"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 10,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": true
+      }
+    },
+    {
+      "line": 338,
+      "type": "soundEffect",
+      "cue": "sigh",
+      "tag": "frame-103"
+    },
+    {
+      "line": 339,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 340,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "ふぅ……",
+      "voice": "10350601/61",
+      "layout": "",
+      "sourceFrameOrder": 103
+    },
+    {
+      "line": 341,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 104,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "（……イゾルデ。\nあんたも、あんなふうに必死になるんだね……）",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/62"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "10020"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 342,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 343,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "（……イゾルデ。\nあんたも、あんなふうに必死になるんだね……）",
+      "voice": "10350601/62",
+      "layout": "",
+      "sourceFrameOrder": 104
+    },
+    {
+      "line": 344,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 105,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あたしだってこんなとこで折れてられない。",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/63"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "10020"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 345,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 346,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "あたしだってこんなとこで折れてられない。",
+      "voice": "10350601/63",
+      "layout": "",
+      "sourceFrameOrder": 105
+    },
+    {
+      "line": 347,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 106,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……上等じゃない。今度は勝つ。\nそんでもって、ざぁ～こって言ってやる！",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/64"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "10020"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "10020"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 348,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 349,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "……上等じゃない。今度は勝つ。\nそんでもって、ざぁ～こって言ってやる！",
+      "voice": "10350601/64",
+      "layout": "",
+      "sourceFrameOrder": 106
+    },
+    {
+      "line": 350,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 107,
+        "sceneId": 10350601,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "今度こそ、メカネアの<r=マイスター>名匠</r>の名に懸けて……！",
+            "SpeakerName": "ヴェラ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "10350601/65"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "160301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "10020",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "10020",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "160002c",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "EmotionType": 4
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 351,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-107"
+    },
+    {
+      "line": 352,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 353,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "ヴェラ",
+      "text": "今度こそ、メカネアの名匠の名に懸けて……！",
+      "voice": "10350601/65",
+      "layout": "",
+      "sourceFrameOrder": 107
+    },
+    {
+      "line": 354,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "availability": "playable",
+    "source": "X版原始剧情档案",
+    "sourceSha256": "fd140bde1093af5f2b7259396960ecdb060feac80cbd1b6869165956ed5b1eb4",
+    "sourceFrameCount": 107,
+    "masterVersion": "1796716597_1796932799",
+    "branchGraph": {
+      "occurrences": 0,
+      "branchMasterIds": [],
+      "uniqueBranchMasterIds": []
+    }
+  }
+}

@@ -1,0 +1,1725 @@
+{
+  "id": "61080001",
+  "title": "日課のお祈りをしましょう",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "61080001",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-20112.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-20112.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-20112.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-20112.png",
+      "backgrounds": {
+        "20112": "../../assets/muvluv/backgrounds/background-20112.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "10002": "../../assets/muvluv/audio/bgm/10002.ogg"
+        },
+        "voice": {},
+        "bgvoice": {},
+        "se": {
+          "gasp": "../../assets/muvluv/audio/se/gasp.ogg",
+          "huh": "../../assets/muvluv/audio/se/huh.ogg",
+          "joy": "../../assets/muvluv/audio/se/joy.ogg",
+          "laugh": "../../assets/muvluv/audio/se/laugh.ogg",
+          "hush": "../../assets/muvluv/audio/se/hush.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "162301s": {
+          "key": "162301s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/162301s-e2d35f556849/162301s.json",
+          "atlas": "../../assets/muvluv/spine/162301s-e2d35f556849/162301s.atlas",
+          "textureBase": "../../assets/muvluv/spine/162301s-e2d35f556849/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {}
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "10002"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "リーリヤの様子を見に来ると、\n何やら目を閉じてお祈りをしているところだった。"
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "リーリヤの様子を見に来ると、\n何やら目を閉じてお祈りをしているところだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "厳かな雰囲気に、声をかけるのをためらってしまう。"
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 8,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "厳かな雰囲気に、声をかけるのをためらってしまう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 9,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……おや、%usernameusernameuserna%さん？\nどうかしましたか。",
+            "SpeakerName": "リーリヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "162301s"
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002",
+            "SoundEffect": "gasp"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 9,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002",
+          "SoundEffect": "gasp"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5,
+            "EmotionType": 9,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 10,
+      "type": "soundEffect",
+      "cue": "gasp",
+      "tag": "frame-4"
+    },
+    {
+      "line": 11,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 12,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "リーリヤ",
+      "text": "……おや、<user>さん？\nどうかしましたか。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 13,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "しばし見入っていると、お祈りを終えたリーリヤがこちらに気付いた。"
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 14,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 15,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "しばし見入っていると、お祈りを終えたリーリヤがこちらに気付いた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 16,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、ちょっと様子を見に来たんだが、\nもしかして邪魔しちまったか？",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 5
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 17,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 18,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ、ちょっと様子を見に来たんだが、\nもしかして邪魔しちまったか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 19,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ちょうど終わったところですので、大丈夫ですよ。\nそれより、お待たせしてしまったようですみません。",
+            "SpeakerName": "リーリヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "162301s"
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 20,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 21,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "リーリヤ",
+      "text": "ちょうど終わったところですので、大丈夫ですよ。\nそれより、お待たせしてしまったようですみません。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 22,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや、構わない。\nお祈りしているリーリヤの姿も、興味深かったしな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 23,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 24,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "いや、構わない。\nお祈りしているリーリヤの姿も、興味深かったしな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 25,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 61080001,
+        "branchId": 6122701,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そうですか……\nあの、もし興味があるようでしたら、一緒に祈ってみませんか？",
+            "SpeakerName": "リーリヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "162301s"
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002",
+            "SoundEffect": "huh"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "EmotionType": 8,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002",
+          "SoundEffect": "huh"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "EmotionType": 8,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              -2500
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 26,
+      "type": "soundEffect",
+      "cue": "huh",
+      "tag": "frame-9"
+    },
+    {
+      "line": 27,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 28,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "リーリヤ",
+      "text": "そうですか……\nあの、もし興味があるようでしたら、一緒に祈ってみませんか？",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 29,
+      "type": "choice",
+      "branchMasterId": 6122701,
+      "branchType": 3,
+      "requiresSelection": false,
+      "sourceFrameOrder": 9,
+      "options": [
+        {
+          "id": 61227011,
+          "text": "やってみる",
+          "isSelectSuccess": true,
+          "sceneBranchSelectAffectionMasterId": 1623011
+        },
+        {
+          "id": 61227012,
+          "text": "やめておく",
+          "isSelectSuccess": false,
+          "sceneBranchSelectAffectionMasterId": 1623012
+        }
+      ]
+    },
+    {
+      "line": 30,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227011,
+        "configuration": {
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 31,
+      "type": "bgmPlay",
+      "cue": "10002",
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 32,
+      "type": "bgvStop",
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 33,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227011,
+        "configuration": {
+          "Phrase": {
+            "Text": "いいのか？　それならやってみようかな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 34,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 35,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "いいのか？　それならやってみようかな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 36,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227011,
+        "configuration": {
+          "Phrase": {
+            "Text": "はい。それでは簡単に作法をお伝えしますね。\nまずはこうして胸の前で両手を組んで――",
+            "SpeakerName": "リーリヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "162301s"
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002",
+            "SoundEffect": "joy"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 37,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-12",
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 38,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 39,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "リーリヤ",
+      "text": "はい。それでは簡単に作法をお伝えしますね。\nまずはこうして胸の前で両手を組んで――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 12,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 40,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227011,
+        "configuration": {
+          "Phrase": {
+            "Text": "説明を聞き、俺はリーリヤに教わった通りに、お祈りをしてみる。",
+            "NeedsHideText": 1
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002",
+            "FadeType": 2,
+            "FadeInDuration": 750,
+            "FadeWaitDuration": 150,
+            "FadeOutDuration": 1500,
+            "FadeTiming": 0
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002",
+          "FadeType": 2,
+          "FadeInDuration": 750,
+          "FadeWaitDuration": 150,
+          "FadeOutDuration": 1500,
+          "FadeTiming": 0
+        },
+        "characters": [],
+        "needsHideText": true
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 41,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 42,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "説明を聞き、俺はリーリヤに教わった通りに、お祈りをしてみる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 13,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 43,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227011,
+        "configuration": {
+          "Phrase": {
+            "Text": "……なんだか少し気分がスッとしたような気がする。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 44,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 45,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "……なんだか少し気分がスッとしたような気がする。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 14,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 46,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227011,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふふ、それはよかったです。\nよろしければ、また祈ってみてください。",
+            "SpeakerName": "リーリヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "162301s"
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002",
+            "SoundEffect": "laugh"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002",
+          "SoundEffect": "laugh"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 13
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 47,
+      "type": "soundEffect",
+      "cue": "laugh",
+      "tag": "frame-15",
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 48,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 49,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "リーリヤ",
+      "text": "ふふ、それはよかったです。\nよろしければ、また祈ってみてください。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 15,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 50,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227011,
+        "configuration": {
+          "Phrase": {
+            "Text": "そう微笑むリーリヤに、俺もそうだなと笑顔を返したのだった。"
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 51,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 52,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そう微笑むリーリヤに、俺もそうだなと笑顔を返したのだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 16,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227011
+    },
+    {
+      "line": 53,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227012,
+        "configuration": {
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": -2500,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 990,
+            "MovePathXs": [
+              0
+            ],
+            "MovePathYs": [
+              -11000
+            ],
+            "MovePathDuration": 990,
+            "MovePathEase": 3
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 54,
+      "type": "bgmPlay",
+      "cue": "10002",
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 55,
+      "type": "bgvStop",
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 56,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227012,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや、やめておくよ。\nあんまり適当な気持ちで祈っても、神様も困るだろうしな。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 1
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 57,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 58,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "いや、やめておくよ。\nあんまり適当な気持ちで祈っても、神様も困るだろうしな。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 18,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 59,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227012,
+        "configuration": {
+          "Phrase": {
+            "Text": "そんなことはないと思いますが……",
+            "SpeakerName": "リーリヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "162301s"
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 60,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-19",
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 61,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 62,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "リーリヤ",
+      "text": "そんなことはないと思いますが……",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 19,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 63,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227012,
+        "configuration": {
+          "Phrase": {
+            "Text": "今は見ているだけで十分だ。\nまあ、もっと興味が出て、祈りたくなったら相談するよ。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 64,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 65,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "今は見ているだけで十分だ。\nまあ、もっと興味が出て、祈りたくなったら相談するよ。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 66,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227012,
+        "configuration": {
+          "Phrase": {
+            "Text": "はい、わかりました。\nその時はぜひ私にご相談くださいね。",
+            "SpeakerName": "リーリヤ",
+            "TeamName": "ステラマリス",
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "162301s"
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 67,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 68,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "リーリヤ",
+      "text": "はい、わかりました。\nその時はぜひ私にご相談くださいね。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 21,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 69,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227012,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああ、そうさせてもらう。",
+            "SpeakerName": "%usernameusernameuserna%",
+            "TeamName": "<color=#ff5858>生徒会</color>",
+            "LogIconType": 2
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          },
+          "Character1": {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [
+          {
+            "AssetId": "162301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 70,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 71,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "<user>",
+      "text": "ああ、そうさせてもらう。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 22,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 72,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 61080001,
+        "branchId": null,
+        "selectedBranchId": 61227012,
+        "configuration": {
+          "Phrase": {
+            "Text": "そうして、お祈りについては棚上げする俺なのであった。"
+          },
+          "Background": {
+            "AssetId": "20112",
+            "BgmAssetId": "10002"
+          }
+        },
+        "background": {
+          "AssetId": "20112",
+          "BgmAssetId": "10002"
+        },
+        "characters": [],
+        "needsHideText": false
+      },
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 73,
+      "type": "window",
+      "visible": true,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 74,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "そうして、お祈りについては棚上げする俺なのであった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 23,
+      "branchMasterId": 6122701,
+      "branchSelectionId": 61227012
+    },
+    {
+      "line": 75,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "availability": "playable",
+    "source": "X版原始剧情档案",
+    "sourceSha256": "c4e22f72fa0313258da29b7f40565b664076247451ec85eb74a4b050bb5ad1bc",
+    "sourceFrameCount": 23,
+    "masterVersion": "1796118196_1796266800",
+    "branchGraph": {
+      "occurrences": 1,
+      "branchMasterIds": [
+        6122701
+      ],
+      "uniqueBranchMasterIds": [
+        6122701
+      ]
+    }
+  }
+}

@@ -1,0 +1,6259 @@
+{
+  "id": "50006102",
+  "title": "何故上手くいかないのだ！",
+  "preloaded": false,
+  "assets": {
+    "sceneId": "50006102",
+    "characterStands": {},
+    "emotions": {
+      "enabled": true,
+      "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+      "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+    },
+    "prefabEffects": {},
+    "images": {
+      "background": "../../assets/muvluv/backgrounds/background-20114.png",
+      "bodyA": "../../assets/muvluv/backgrounds/background-20114.png",
+      "bodyB": "../../assets/muvluv/backgrounds/background-20114.png",
+      "cutin": "../../assets/muvluv/backgrounds/background-20114.png",
+      "backgrounds": {
+        "20114": "../../assets/muvluv/backgrounds/background-20114.png"
+      }
+    },
+    "audio": {
+      "decoded": {
+        "bgm": {
+          "20003": "../../assets/muvluv/audio/bgm/20003.ogg",
+          "10003": "../../assets/muvluv/audio/bgm/10003.ogg",
+          "10022": "../../assets/muvluv/audio/bgm/10022.ogg"
+        },
+        "voice": {
+          "50006102/1": "../../assets/muvluv/audio/voice/e20bf1bdee33e9d448d434158708dedf.ogg",
+          "50006102/2": "../../assets/muvluv/audio/voice/51938a3753ab5d44e8e0520b2b35f4a8.ogg",
+          "50006102/3": "../../assets/muvluv/audio/voice/ad0d631f15a394c4bb907a562d52c9a5.ogg",
+          "50006102/4": "../../assets/muvluv/audio/voice/7791402972276f041855c2123c7023ae.ogg",
+          "50006102/5": "../../assets/muvluv/audio/voice/ed3130482f2f0584f99e935522afe796.ogg",
+          "50006102/6": "../../assets/muvluv/audio/voice/f50b6ef573db7e342bd3c001a35272b4.ogg",
+          "50006102/7": "../../assets/muvluv/audio/voice/5a04542625fd4f144b9b49b0302c7ea1.ogg",
+          "50006102/8": "../../assets/muvluv/audio/voice/0afa06cc1980e344c9f1cff7e212682b.ogg",
+          "50006102/9": "../../assets/muvluv/audio/voice/30fb7b8176ec20748bd64dae2b72cb28.ogg",
+          "50006102/10": "../../assets/muvluv/audio/voice/87298afa28b6f634fa73a379112d5ed7.ogg",
+          "50006102/11": "../../assets/muvluv/audio/voice/4e6d569f9abbbb147adba780d33ceb42.ogg",
+          "50006102/12": "../../assets/muvluv/audio/voice/db52136353bd2ef4c96324dcb7308691.ogg",
+          "50006102/13": "../../assets/muvluv/audio/voice/97eefa7ec4a59df42b7f955b94c0ea74.ogg",
+          "50006102/14": "../../assets/muvluv/audio/voice/9432212c57b203448a167a5faa3d6cfd.ogg",
+          "50006102/15": "../../assets/muvluv/audio/voice/a9591014f0c5c134b9f68495e12e5808.ogg",
+          "50006102/16": "../../assets/muvluv/audio/voice/6b5f512fa91bb814d89e893e14e17a19.ogg",
+          "50006102/17": "../../assets/muvluv/audio/voice/77a51bd5114034746a834e05c4a56e96.ogg",
+          "50006102/18": "../../assets/muvluv/audio/voice/fe7e8c8491fd53b4c8fedb018a7773ba.ogg",
+          "50006102/19": "../../assets/muvluv/audio/voice/36e657c715d05c543a721e7e391fd9b3.ogg",
+          "50006102/20": "../../assets/muvluv/audio/voice/7d9a417ee308ffb49b1e3ca40675811f.ogg",
+          "50006102/21": "../../assets/muvluv/audio/voice/b3e6a92dc2ff2c2499bb1a495aab6c69.ogg",
+          "50006102/22": "../../assets/muvluv/audio/voice/27e022daf5a947647a4c78ba7f50f6b5.ogg",
+          "50006102/23": "../../assets/muvluv/audio/voice/f5da239243eb9e94aa87913195d56950.ogg",
+          "50006102/24": "../../assets/muvluv/audio/voice/d036fa97ebf24ce49a1b232681384c7d.ogg",
+          "50006102/25": "../../assets/muvluv/audio/voice/db7eff0625ba39d4096e5325d3082cbe.ogg",
+          "50006102/26": "../../assets/muvluv/audio/voice/165bdb4356b745c41b71cc643adcf1ed.ogg",
+          "50006102/27": "../../assets/muvluv/audio/voice/47b4bfca6abc59c429abcbb132034f05.ogg",
+          "50006102/28": "../../assets/muvluv/audio/voice/2e46d08e4da0c844591fb2e67fa1bc6e.ogg",
+          "50006102/29": "../../assets/muvluv/audio/voice/ccfdd3c7b49cf60428519bf5352ec9ca.ogg",
+          "50006102/30": "../../assets/muvluv/audio/voice/cc2a644dbc6f2264298f5563d25a413a.ogg",
+          "50006102/31": "../../assets/muvluv/audio/voice/9b0e759bac451d14e8b5e214e7f3716d.ogg",
+          "50006102/32": "../../assets/muvluv/audio/voice/146b0a5a7b64f5e41bb5cffdac8af6ca.ogg",
+          "50006102/33": "../../assets/muvluv/audio/voice/4678a0b09a0f18444bd37de015c692e3.ogg",
+          "50006102/34": "../../assets/muvluv/audio/voice/90f09895034ba6c49986f2524fba46e9.ogg",
+          "50006102/35": "../../assets/muvluv/audio/voice/b159f0e0f539c504198a5f3896b4ae24.ogg",
+          "50006102/36": "../../assets/muvluv/audio/voice/3690ed1d0cee15247941625f043716fd.ogg",
+          "50006102/37": "../../assets/muvluv/audio/voice/3a61c9706cf3dfe4db5d3b5d9ccc3caa.ogg",
+          "50006102/38": "../../assets/muvluv/audio/voice/2a45b9d8e93c7074f8846ca792318df8.ogg",
+          "50006102/39": "../../assets/muvluv/audio/voice/8e4fea58bf904a042b79168eb15ae101.ogg",
+          "50006102/40": "../../assets/muvluv/audio/voice/75e08eca8fc2483449beb27b79fb0e09.ogg",
+          "50006102/41": "../../assets/muvluv/audio/voice/0d9a88b5fcb59f740b30fe2786800454.ogg",
+          "50006102/42": "../../assets/muvluv/audio/voice/7771a7230229c8c4296a7ddb10b63355.ogg",
+          "50006102/43": "../../assets/muvluv/audio/voice/26081fcaf53f96c42a24f054583f0905.ogg",
+          "50006102/44": "../../assets/muvluv/audio/voice/6b3ca8ee014d973479395b804da5d3f8.ogg",
+          "50006102/45": "../../assets/muvluv/audio/voice/ff50f42cce1d0d94aa61ab337f6303d9.ogg",
+          "50006102/46": "../../assets/muvluv/audio/voice/e98c0c2e1c6d4874f8b11806fcf5cc98.ogg",
+          "50006102/47": "../../assets/muvluv/audio/voice/2f117658bbdd30047bdf50f500bc61b5.ogg",
+          "50006102/48": "../../assets/muvluv/audio/voice/6706515ef6d3dba4bb7fb75633151d0b.ogg",
+          "50006102/49": "../../assets/muvluv/audio/voice/912d7909c94cd1e4493227c6faa6962b.ogg",
+          "50006102/50": "../../assets/muvluv/audio/voice/fd074f1c11019084ea40b5562e494fb6.ogg",
+          "50006102/51": "../../assets/muvluv/audio/voice/bfa72ae06334be54c9fe09ebc48a45e8.ogg",
+          "50006102/52": "../../assets/muvluv/audio/voice/b97521e6dc6ffc24291c835731bb0a56.ogg",
+          "50006102/53": "../../assets/muvluv/audio/voice/5d34f86afd3725542a8df8a070391e15.ogg",
+          "50006102/54": "../../assets/muvluv/audio/voice/23a1bf0d1fb2de04e86d6b4160224900.ogg",
+          "50006102/55": "../../assets/muvluv/audio/voice/7c39f24f879dc5349a7a9727ce1c926a.ogg",
+          "50006102/56": "../../assets/muvluv/audio/voice/e48bb09ea97cdba49894290d9daee75e.ogg",
+          "50006102/57": "../../assets/muvluv/audio/voice/b1b7b0ec3ed8bd74f8963537bda976c5.ogg",
+          "50006102/58": "../../assets/muvluv/audio/voice/e4ca887d1d5ace740984099fe8d3a390.ogg",
+          "50006102/59": "../../assets/muvluv/audio/voice/adc76f96bfa668640bcfa75c0b62f6c0.ogg",
+          "50006102/60": "../../assets/muvluv/audio/voice/8327d5c7e5324ec47bd72d82885b236d.ogg",
+          "50006102/61": "../../assets/muvluv/audio/voice/1bdde13bb2878184bab4fe44249a8346.ogg",
+          "50006102/62": "../../assets/muvluv/audio/voice/9fb45d9502ca5764a84502b590bfcf72.ogg",
+          "50006102/63": "../../assets/muvluv/audio/voice/c57f4f314f381a64dadc86a150315cac.ogg",
+          "50006102/64": "../../assets/muvluv/audio/voice/5394c6f007a15394ba1a35642ea6a450.ogg",
+          "50006102/65": "../../assets/muvluv/audio/voice/261b5898597dba147a0d2f87b2d4b6c6.ogg",
+          "50006102/66": "../../assets/muvluv/audio/voice/24b9c6302f7223b43b53858025639c8f.ogg",
+          "50006102/67": "../../assets/muvluv/audio/voice/73dcab9323158324391a052bf4693a5a.ogg",
+          "50006102/68": "../../assets/muvluv/audio/voice/1ce96ba01d4da2649a4bb909d57b2a84.ogg",
+          "50006102/69": "../../assets/muvluv/audio/voice/0f51e9631889fe94fbcd8ea3abab87b6.ogg",
+          "50006102/70": "../../assets/muvluv/audio/voice/7de79467da6ad004fa7a6170e09d7bb7.ogg",
+          "50006102/71": "../../assets/muvluv/audio/voice/01202b1986d550e4290537e0492f16d1.ogg",
+          "50006102/72": "../../assets/muvluv/audio/voice/767803158deb72349ad657dc108892f8.ogg",
+          "50006102/73": "../../assets/muvluv/audio/voice/6a728ccdbbb703749873e2445fdac939.ogg",
+          "50006102/74": "../../assets/muvluv/audio/voice/29f3c266546c66c4da3adc066f527988.ogg",
+          "50006102/75": "../../assets/muvluv/audio/voice/ac1991215b3a6fa48ae31c1250fb7e67.ogg",
+          "50006102/76": "../../assets/muvluv/audio/voice/2a925247cdcf63045acf9b992a85639e.ogg",
+          "50006102/77": "../../assets/muvluv/audio/voice/4cd99b5e16d137644acfb551e8a075c0.ogg",
+          "50006102/78": "../../assets/muvluv/audio/voice/3878d71513c054846be401f3d131b9ac.ogg",
+          "50006102/79": "../../assets/muvluv/audio/voice/bb4ce0f4f097d1241b7e4aac49d40bda.ogg"
+        },
+        "bgvoice": {},
+        "se": {
+          "grump": "../../assets/muvluv/audio/se/grump.ogg",
+          "panic": "../../assets/muvluv/audio/se/panic.ogg",
+          "surprise": "../../assets/muvluv/audio/se/surprise.ogg",
+          "joy": "../../assets/muvluv/audio/se/joy.ogg",
+          "hush": "../../assets/muvluv/audio/se/hush.ogg",
+          "takeoff": "../../assets/muvluv/audio/se/takeoff.ogg",
+          "tap": "../../assets/muvluv/audio/se/tap.ogg"
+        }
+      }
+    },
+    "transitionTextures": {},
+    "muvluvSpinePreview": {
+      "enabled": true,
+      "models": {
+        "163301s": {
+          "key": "163301s",
+          "kind": "character",
+          "skeleton": "../../assets/muvluv/spine/163301s-5a33dd37aa93/163301s.json",
+          "atlas": "../../assets/muvluv/spine/163301s-5a33dd37aa93/163301s.atlas",
+          "textureBase": "../../assets/muvluv/spine/163301s-5a33dd37aa93/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        },
+        "s200034": {
+          "key": "s200034",
+          "kind": "adultSpine",
+          "skeleton": "../../assets/muvluv/spine/s200034/s200034.json",
+          "atlas": "../../assets/muvluv/spine/s200034/s200034.atlas",
+          "textureBase": "../../assets/muvluv/spine/s200034/",
+          "version": "4.2.33",
+          "skeletonScale": 0.01,
+          "defaultMix": 0.2,
+          "premultiplied": false,
+          "material": {
+            "straightAlphaInput": true
+          }
+        }
+      },
+      "referenceResolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "characterPrefabScale": 122,
+      "cockpitInstanceScale": 100,
+      "cockpitLayerScale": 0.9,
+      "cockpitLayerY": -700,
+      "spineDataScale": 0.01,
+      "mosaicRenderWidth": 1920,
+      "mosaicRenderHeight": 1080,
+      "mosaicPixelSize": 14,
+      "mosaicThreshold": 0.3,
+      "mosaicSoftness": 0.075,
+      "emotions": {
+        "enabled": true,
+        "atlas": "../../assets/muvluv/effects/SymbolEmotion_effect_atlas.png",
+        "metadata": "../../assets/muvluv/effects/SymbolEmotion_effects.json"
+      },
+      "cockpitUi": {
+        "enabled": true,
+        "viewSize": [
+          520,
+          520
+        ],
+        "maskSize": [
+          518,
+          518
+        ],
+        "speakerTypes": {
+          "cockpit1": 6,
+          "cockpit2": 7,
+          "cockpit3": 8,
+          "cockpit4": 9,
+          "cockpit5": 10
+        },
+        "sprites": {
+          "underlay": {
+            "image": "../../assets/muvluv/scenario_ui/r20_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "background": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_bg_0.png",
+            "size": [
+              520,
+              520
+            ],
+            "border": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "overlay": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_wipe_top_0.png",
+            "size": [
+              101,
+              100
+            ],
+            "border": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ]
+          },
+          "highlight": {
+            "image": "../../assets/muvluv/scenario_ui/frm_adv_r6_0.png",
+            "size": [
+              44,
+              44
+            ],
+            "border": [
+              22.0,
+              22.0,
+              22.0,
+              22.0
+            ]
+          }
+        },
+        "source": "GameUi/Scenario"
+      }
+    },
+    "muvluvScreenEffects": {
+      "enabled": false,
+      "effects": []
+    },
+    "muvluv": {
+      "backgroundSpines": {
+        "s200034": "s200034"
+      }
+    }
+  },
+  "commands": [
+    {
+      "line": 1,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 1,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "TitleAssetId": "title"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "20003"
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "20003"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 2,
+      "type": "bgmPlay",
+      "cue": "20003"
+    },
+    {
+      "line": 3,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 2,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "%usernameusernameuserna%と別れ、\n自室に戻って来た後――"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "20003"
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "20003"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 4,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 5,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "<user>と別れ、\n自室に戻って来た後――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 2
+    },
+    {
+      "line": 6,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 3,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "むう……コレクションを見ているだけでは、\nモヤモヤが晴れん……",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/1"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "20003",
+            "SoundEffect": "grump"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 14,
+            "FadeInType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "20003",
+          "SoundEffect": "grump"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 14,
+            "FadeInType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 7,
+      "type": "soundEffect",
+      "cue": "grump",
+      "tag": "frame-3"
+    },
+    {
+      "line": 8,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 9,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "むう……コレクションを見ているだけでは、\nモヤモヤが晴れん……",
+      "voice": "50006102/1",
+      "layout": "",
+      "sourceFrameOrder": 3
+    },
+    {
+      "line": 10,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 4,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "彼のことを考えると、胸の内が乱れる……！\n苛立ちとむず痒さが複雑に入り混じったこの感情はなんなのだ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/2"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "20003"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "20003"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 11,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 12,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "彼のことを考えると、胸の内が乱れる……！\n苛立ちとむず痒さが複雑に入り混じったこの感情はなんなのだ！",
+      "voice": "50006102/2",
+      "layout": "",
+      "sourceFrameOrder": 4
+    },
+    {
+      "line": 13,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 5,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あのように庇われ……屈辱を感じるべきところを！\n何か私の中で、あれを喜ぶような……否、あり得ぬっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/3"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "20003"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 2,
+            "ShakeStrength": 10,
+            "ShakeOnce": 0
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "20003"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 2,
+            "ShakeStrength": 10,
+            "ShakeOnce": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 14,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 15,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "あのように庇われ……屈辱を感じるべきところを！\n何か私の中で、あれを喜ぶような……否、あり得ぬっ！",
+      "voice": "50006102/3",
+      "layout": "",
+      "sourceFrameOrder": 5
+    },
+    {
+      "line": 16,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 6,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こんな感情……こんな感覚、初めてだ……！\n平静でいられないなど……",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/4"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "20003",
+            "SoundEffect": "panic"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "20003",
+          "SoundEffect": "panic"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6,
+            "EmotionType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 17,
+      "type": "soundEffect",
+      "cue": "panic",
+      "tag": "frame-6"
+    },
+    {
+      "line": 18,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 19,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "こんな感情……こんな感覚、初めてだ……！\n平静でいられないなど……",
+      "voice": "50006102/4",
+      "layout": "",
+      "sourceFrameOrder": 6
+    },
+    {
+      "line": 20,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 7,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ……はぁ……くっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/5"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "20003"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "20003"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 6
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 21,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 22,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "はぁ……はぁ……くっ！",
+      "voice": "50006102/5",
+      "layout": "",
+      "sourceFrameOrder": 7
+    },
+    {
+      "line": 23,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 8,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ええい……ひとりで叫んでいても、仕方ない！\nこうなったらいつもの『アレ』だ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/6"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "20003",
+            "SoundEffect": "surprise"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "20003",
+          "SoundEffect": "surprise"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 8,
+            "EmotionType": 4,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 500,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -10500,
+              -11000
+            ],
+            "MovePathDuration": 500
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 24,
+      "type": "soundEffect",
+      "cue": "surprise",
+      "tag": "frame-8"
+    },
+    {
+      "line": 25,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 26,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ええい……ひとりで叫んでいても、仕方ない！\nこうなったらいつもの『アレ』だ！",
+      "voice": "50006102/6",
+      "layout": "",
+      "sourceFrameOrder": 8
+    },
+    {
+      "line": 27,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 9,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "棚の中にずらりと並んでいた電気マッサージ器の中から、\n迷うことなく、今の気分に最も適した一本を掴み取る。"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "20003"
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "20003"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 28,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 29,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "棚の中にずらりと並んでいた電気マッサージ器の中から、\n迷うことなく、今の気分に最も適した一本を掴み取る。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 9
+    },
+    {
+      "line": 30,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 10,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "これらの電気マッサージ器は、形状、強さ……すべてにこだわって選び、\nそして夜な夜な使い倒してきた相棒達に他ならない。つまり――"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "20003"
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "20003"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 31,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 32,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "これらの電気マッサージ器は、形状、強さ……すべてにこだわって選び、\nそして夜な夜な使い倒してきた相棒達に他ならない。つまり――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 10
+    },
+    {
+      "line": 33,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 11,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――アヤ・モノヴェは、\nどこに出しても恥ずかしいオナニー狂いであった。",
+            "TextSize": 1
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "10003"
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "10003"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 34,
+      "type": "bgmStop"
+    },
+    {
+      "line": 35,
+      "type": "bgmPlay",
+      "cue": "10003"
+    },
+    {
+      "line": 36,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 37,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "――アヤ・モノヴェは、\nどこに出しても恥ずかしいオナニー狂いであった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 11
+    },
+    {
+      "line": 38,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 12,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "この島に我がコレクションを持ち込むのには苦労したが……\nまさかこんなに早く出番が来るとはな……",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/7"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "10003"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "10003"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "FadeInType": 1,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 39,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 40,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "この島に我がコレクションを持ち込むのには苦労したが……\nまさかこんなに早く出番が来るとはな……",
+      "voice": "50006102/7",
+      "layout": "",
+      "sourceFrameOrder": 12
+    },
+    {
+      "line": 41,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 13,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "いや、これもすべてあの男のせいだ！\nこんな気持ちはさっさと忘れるに限る！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/8"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "10003"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 0
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "10003"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 3,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "ShakeAxisFlags": 1,
+            "ShakeStrength": 20,
+            "ShakeOnce": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 42,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 43,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "いや、これもすべてあの男のせいだ！\nこんな気持ちはさっさと忘れるに限る！",
+      "voice": "50006102/8",
+      "layout": "",
+      "sourceFrameOrder": 13
+    },
+    {
+      "line": 44,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 14,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その日の懸念はその日のうちに解消するのだ。\nうむ、大事なことだな。",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/9"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "10003"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "10003"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 45,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 46,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "その日の懸念はその日のうちに解消するのだ。\nうむ、大事なことだな。",
+      "voice": "50006102/9",
+      "layout": "",
+      "sourceFrameOrder": 14
+    },
+    {
+      "line": 47,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 15,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "この昂りを鎮めるにはとっておきの一本を使うしかない。\n今日は……こいつだ！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/10"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "10003",
+            "SoundEffect": "joy"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "10003",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 48,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-15"
+    },
+    {
+      "line": 49,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 50,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "この昂りを鎮めるにはとっておきの一本を使うしかない。\n今日は……こいつだ！！",
+      "voice": "50006102/10",
+      "layout": "",
+      "sourceFrameOrder": 15
+    },
+    {
+      "line": 51,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 16,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふふん、いざという時、\n頼りになるのはやはり貴様だな。",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/11"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "10003"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "10003"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "HasMove": 1,
+            "MoveScale": 1000,
+            "MoveScaleDuration": 800,
+            "MovePathXs": [
+              0,
+              0
+            ],
+            "MovePathYs": [
+              -11300,
+              -11000
+            ],
+            "MovePathDuration": 800
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 52,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 53,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ふふん、いざという時、\n頼りになるのはやはり貴様だな。",
+      "voice": "50006102/11",
+      "layout": "",
+      "sourceFrameOrder": 16
+    },
+    {
+      "line": 54,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 17,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "私が平常心を取り戻し、ヤシマの代表でいられるかは……\nすべて貴様にかかっている。",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/12"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "10003",
+            "SoundEffect": "hush"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 12
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "10003",
+          "SoundEffect": "hush"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0,
+            "EmotionType": 12
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 55,
+      "type": "soundEffect",
+      "cue": "hush",
+      "tag": "frame-17"
+    },
+    {
+      "line": 56,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 57,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "私が平常心を取り戻し、ヤシマの代表でいられるかは……\nすべて貴様にかかっている。",
+      "voice": "50006102/12",
+      "layout": "",
+      "sourceFrameOrder": 17
+    },
+    {
+      "line": 58,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 18,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "これまで幾多の悩みを共に越えてきた貴様ならできるはずだ。",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/13"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "10003"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "10003"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 0
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 59,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 60,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "これまで幾多の悩みを共に越えてきた貴様ならできるはずだ。",
+      "voice": "50006102/13",
+      "layout": "",
+      "sourceFrameOrder": 18
+    },
+    {
+      "line": 61,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 19,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "頼むぞ、『第二強振動器』！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/14"
+            ],
+            "Speakers": [
+              1
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "AssetId": "20114",
+            "BgmAssetId": "10003",
+            "SoundEffect": "joy"
+          },
+          "Character1": {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        },
+        "background": {
+          "AssetId": "20114",
+          "BgmAssetId": "10003",
+          "SoundEffect": "joy"
+        },
+        "characters": [
+          {
+            "AssetId": "163301s",
+            "X": 0,
+            "Y": -11000,
+            "Scale": 1000,
+            "OrderInLayer": 3,
+            "FacialType": 2,
+            "EmotionType": 1
+          }
+        ],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 62,
+      "type": "soundEffect",
+      "cue": "joy",
+      "tag": "frame-19"
+    },
+    {
+      "line": 63,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 64,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "頼むぞ、『第二強振動器』！",
+      "voice": "50006102/14",
+      "layout": "",
+      "sourceFrameOrder": 19
+    },
+    {
+      "line": 65,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 20,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――アヤ・モノヴェは自慢のコレクションに、\n１本１本名前を付けていた。",
+            "TextSize": 1
+          },
+          "Background": {
+            "ColorType": 1,
+            "BgmAssetId": "10003",
+            "SoundEffect": "takeoff"
+          }
+        },
+        "background": {
+          "ColorType": 1,
+          "BgmAssetId": "10003",
+          "SoundEffect": "takeoff"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 66,
+      "type": "soundEffect",
+      "cue": "takeoff",
+      "tag": "frame-20"
+    },
+    {
+      "line": 67,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 68,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "――アヤ・モノヴェは自慢のコレクションに、\n１本１本名前を付けていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 20
+    },
+    {
+      "line": 69,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 21,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふぅっ……準備は整った……",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/15"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "ColorType": 1,
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "ColorType": 1,
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 70,
+      "type": "bgmStop"
+    },
+    {
+      "line": 71,
+      "type": "bgmPlay",
+      "cue": "10022"
+    },
+    {
+      "line": 72,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 73,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ふぅっ……準備は整った……",
+      "voice": "50006102/15",
+      "layout": "",
+      "sourceFrameOrder": 21
+    },
+    {
+      "line": 74,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 22,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "自分の手で局部を露わにした後、ベッドに腰かけ、\nアヤは慣れた手つきで電マを秘所にそっと添えた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 75,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 76,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "自分の手で局部を露わにした後、ベッドに腰かけ、\nアヤは慣れた手つきで電マを秘所にそっと添えた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 22
+    },
+    {
+      "line": 77,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 23,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "貞操を守りつつ、気持ち良くなる……\nそのためにはやはり、『マッサージ器』が最適だ。",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/16"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 78,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 79,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "貞操を守りつつ、気持ち良くなる……\nそのためにはやはり、『マッサージ器』が最適だ。",
+      "voice": "50006102/16",
+      "layout": "",
+      "sourceFrameOrder": 23
+    },
+    {
+      "line": 80,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 24,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……今も私の脳裏をよぎり、胸をかき乱す、先の光景。\nこのイライラも、一度スッキリすれば収まる、そうに決まっている……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/17"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 81,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 82,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "……今も私の脳裏をよぎり、胸をかき乱す、先の光景。\nこのイライラも、一度スッキリすれば収まる、そうに決まっている……！",
+      "voice": "50006102/17",
+      "layout": "",
+      "sourceFrameOrder": 24
+    },
+    {
+      "line": 83,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 25,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "では行くぞ『第二強振動器』！　私のこのモヤモヤを……\nなんなのかわからんこの感情を……",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/18"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 84,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 85,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "では行くぞ『第二強振動器』！　私のこのモヤモヤを……\nなんなのかわからんこの感情を……",
+      "voice": "50006102/18",
+      "layout": "",
+      "sourceFrameOrder": 25
+    },
+    {
+      "line": 86,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 26,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "今すぐこの場で吹き飛ばすのだ！\n……スイッチ、オン！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/19"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 87,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 88,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "今すぐこの場で吹き飛ばすのだ！\n……スイッチ、オン！！",
+      "voice": "50006102/19",
+      "layout": "",
+      "sourceFrameOrder": 26
+    },
+    {
+      "line": 89,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 27,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "使い込まれたそれのスイッチを入れた、瞬間――"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 0,
+            "FadeOutDuration": 1000,
+            "SoundEffect": "tap"
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 0,
+          "FadeOutDuration": 1000,
+          "SoundEffect": "tap"
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 90,
+      "type": "soundEffect",
+      "cue": "tap",
+      "tag": "frame-27"
+    },
+    {
+      "line": 91,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 92,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "使い込まれたそれのスイッチを入れた、瞬間――",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 27
+    },
+    {
+      "line": 93,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 28,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん゛っふううぅぅっっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/20"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "WaitAnimation": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "WaitAnimation": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 94,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 95,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ん゛っふううぅぅっっ！",
+      "voice": "50006102/20",
+      "layout": "",
+      "sourceFrameOrder": 28
+    },
+    {
+      "line": 96,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 29,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "部屋に無機質なモーター音が響き渡り、\nアヤはガクガクと身体を震わせ始める。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 97,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 98,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "部屋に無機質なモーター音が響き渡り、\nアヤはガクガクと身体を震わせ始める。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 29
+    },
+    {
+      "line": 99,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 30,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そうだ……あっ、うぁぁぁ……い、いいっ、この感覚……！\nお゛っ、お゛ほぉっ！　お゛お゛お゛お゛！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/21"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 100,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 101,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "そうだ……あっ、うぁぁぁ……い、いいっ、この感覚……！\nお゛っ、お゛ほぉっ！　お゛お゛お゛お゛！",
+      "voice": "50006102/21",
+      "layout": "",
+      "sourceFrameOrder": 30
+    },
+    {
+      "line": 102,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 31,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふぉぉぉっ！　んぐ……ああっ、素晴らしいぞ……\nぁぅぅ、はぁぁ……ふ、ふうぅぅ……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/22"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 103,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 104,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ふぉぉぉっ！　んぐ……ああっ、素晴らしいぞ……\nぁぅぅ、はぁぁ……ふ、ふうぅぅ……！",
+      "voice": "50006102/22",
+      "layout": "",
+      "sourceFrameOrder": 31
+    },
+    {
+      "line": 105,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 32,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "振動し始めたマッサージ器を自身の秘所に押し当てるアヤ。\nその表情が混乱と苛立ちから、一気に快感へと染まっていく。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 106,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 107,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "振動し始めたマッサージ器を自身の秘所に押し当てるアヤ。\nその表情が混乱と苛立ちから、一気に快感へと染まっていく。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 32
+    },
+    {
+      "line": 108,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 33,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "――しかしその刹那、アヤの脳裏を、\n再び%usernameusernameuserna%の顔がよぎった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 109,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 110,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "――しかしその刹那、アヤの脳裏を、\n再び<user>の顔がよぎった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 33
+    },
+    {
+      "line": 111,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 34,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "くうっ……私を！　このアヤ・モノヴェを！\nそこらの子どものように背に庇うなどぉぉ……っっ！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/23"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 112,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 113,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "くうっ……私を！　このアヤ・モノヴェを！\nそこらの子どものように背に庇うなどぉぉ……っっ！！",
+      "voice": "50006102/23",
+      "layout": "",
+      "sourceFrameOrder": 34
+    },
+    {
+      "line": 114,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 35,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んんっ！　あっ、あああ……っ！\nぐぅっ……ヤシマの戦士たる私を、なんだと思っているのだ……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/24"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 115,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 116,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "んんっ！　あっ、あああ……っ！\nぐぅっ……ヤシマの戦士たる私を、なんだと思っているのだ……！",
+      "voice": "50006102/24",
+      "layout": "",
+      "sourceFrameOrder": 35
+    },
+    {
+      "line": 117,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 36,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "何が！　んんんっ！　何が『手助けしたいし、守りたい』だ！\n私は、そのような……んんんっ……！　軟弱な存在では、ない……っ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/25"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 118,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 119,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "何が！　んんんっ！　何が『手助けしたいし、守りたい』だ！\n私は、そのような……んんんっ……！　軟弱な存在では、ない……っ！",
+      "voice": "50006102/25",
+      "layout": "",
+      "sourceFrameOrder": 36
+    },
+    {
+      "line": 120,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 37,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そのうえっ……『目が離せない』とは何事だ！！\n完全に庇護の対象に見ているではないか！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/26"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 121,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 122,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "そのうえっ……『目が離せない』とは何事だ！！\n完全に庇護の対象に見ているではないか！",
+      "voice": "50006102/26",
+      "layout": "",
+      "sourceFrameOrder": 37
+    },
+    {
+      "line": 123,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 38,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "私は……誇り高きヤシマの戦士だぞ！\n祖国の期待を……一身に背負って……やって来たのだぞ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/27"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 124,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 125,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "私は……誇り高きヤシマの戦士だぞ！\n祖国の期待を……一身に背負って……やって来たのだぞ！",
+      "voice": "50006102/27",
+      "layout": "",
+      "sourceFrameOrder": 38
+    },
+    {
+      "line": 126,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 39,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "そ、それが……それが……このような理解すらできない感情に……\n振り回されるなどっ、あってはならぬのだっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/28"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 127,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 128,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "そ、それが……それが……このような理解すらできない感情に……\n振り回されるなどっ、あってはならぬのだっ！",
+      "voice": "50006102/28",
+      "layout": "",
+      "sourceFrameOrder": 39
+    },
+    {
+      "line": 129,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 40,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "苛立ちが自然とアヤの手に伝わり、秘所にヘッドを\n押し付ける力がさらに強いものとなる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 130,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 131,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "苛立ちが自然とアヤの手に伝わり、秘所にヘッドを\n押し付ける力がさらに強いものとなる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 40
+    },
+    {
+      "line": 132,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 41,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んぐっ！　は、ああっ……全身が痺れるっ……！\nひぁ……ぁぁん……やっ、はぁっ……んおおぉぉっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/29"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 133,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 134,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "んぐっ！　は、ああっ……全身が痺れるっ……！\nひぁ……ぁぁん……やっ、はぁっ……んおおぉぉっ！",
+      "voice": "50006102/29",
+      "layout": "",
+      "sourceFrameOrder": 41
+    },
+    {
+      "line": 135,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 42,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "それを……彼が……！\n全部全部全部っ……んおっ……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/30"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 136,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 137,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "それを……彼が……！\n全部全部全部っ……んおっ……！",
+      "voice": "50006102/30",
+      "layout": "",
+      "sourceFrameOrder": 42
+    },
+    {
+      "line": 138,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 43,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あああっ、イライラする！　んんっ、ふぅっ、は……ああっ……\n考えれば考えるほどイライラするぞ！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/31"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 139,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 140,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "あああっ、イライラする！　んんっ、ふぅっ、は……ああっ……\n考えれば考えるほどイライラするぞ！！",
+      "voice": "50006102/31",
+      "layout": "",
+      "sourceFrameOrder": 43
+    },
+    {
+      "line": 141,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 44,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "本当にっ！　んっ……はぁっ……ああっ、やぅっ……\nなっ、なんなのだこれはっ！！　この感覚はっ！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/32"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 142,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 143,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "本当にっ！　んっ……はぁっ……ああっ、やぅっ……\nなっ、なんなのだこれはっ！！　この感覚はっ！！",
+      "voice": "50006102/32",
+      "layout": "",
+      "sourceFrameOrder": 44
+    },
+    {
+      "line": 144,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 45,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "激しい苛立ちと、胸に渦巻く正体不明の感情が荒れ狂うままに、\n玩具を押し付けられた蜜口が湿っぽい音を響かせ始める。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 145,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 146,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "激しい苛立ちと、胸に渦巻く正体不明の感情が荒れ狂うままに、\n玩具を押し付けられた蜜口が湿っぽい音を響かせ始める。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 45
+    },
+    {
+      "line": 147,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 46,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "うっ……ふぅ……ふっ……うぅ……んぐぐぅ……\nイライラ、するっ……イライラするぅぅっ……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/33"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 148,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 149,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "うっ……ふぅ……ふっ……うぅ……んぐぐぅ……\nイライラ、するっ……イライラするぅぅっ……！",
+      "voice": "50006102/33",
+      "layout": "",
+      "sourceFrameOrder": 46
+    },
+    {
+      "line": 150,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 47,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "私がっ！　自ら、親交を結びっ、おおおっ……！\nんうううっ……！　歩み寄ったと、いうのにぃ……っ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/34"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 151,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 152,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "私がっ！　自ら、親交を結びっ、おおおっ……！\nんうううっ……！　歩み寄ったと、いうのにぃ……っ！",
+      "voice": "50006102/34",
+      "layout": "",
+      "sourceFrameOrder": 47
+    },
+    {
+      "line": 153,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 48,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こんなっ、扱いをされ……！　屈辱だ、許せない……んおっ！！\nううっ、私は、私はっ……あっ、ああっ……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/35"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 500
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 500
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 154,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 155,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "こんなっ、扱いをされ……！　屈辱だ、許せない……んおっ！！\nううっ、私は、私はっ……あっ、ああっ……！",
+      "voice": "50006102/35",
+      "layout": "",
+      "sourceFrameOrder": 48
+    },
+    {
+      "line": 156,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 49,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んっ、ぁぅ……ひぅぅ、んぅっ！\nまだ足りん、もっと……っ！　ふほっ！　お゛おぉっ……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/36"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 157,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 158,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "んっ、ぁぅ……ひぅぅ、んぅっ！\nまだ足りん、もっと……っ！　ふほっ！　お゛おぉっ……！",
+      "voice": "50006102/36",
+      "layout": "",
+      "sourceFrameOrder": 49
+    },
+    {
+      "line": 159,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 50,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "全身を小刻みに震わせつつ、\nアヤは振動から与えられる快感を享受する。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 160,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 161,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "全身を小刻みに震わせつつ、\nアヤは振動から与えられる快感を享受する。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 50
+    },
+    {
+      "line": 162,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 51,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その蜜口は愛液を垂れ流し、\nマッサージ器をドロドロにしてしまっていた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 163,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 164,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その蜜口は愛液を垂れ流し、\nマッサージ器をドロドロにしてしまっていた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 51
+    },
+    {
+      "line": 165,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 52,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "私を……何やら……ふ、ふぅっ、生暖かい目で見おって！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/37"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 166,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 167,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "私を……何やら……ふ、ふぅっ、生暖かい目で見おって！",
+      "voice": "50006102/37",
+      "layout": "",
+      "sourceFrameOrder": 52
+    },
+    {
+      "line": 168,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 53,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "この私を……上から見下ろしてっ……！\n私が小さいとでも……言いたいのか！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/38"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 169,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 170,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "この私を……上から見下ろしてっ……！\n私が小さいとでも……言いたいのか！！",
+      "voice": "50006102/38",
+      "layout": "",
+      "sourceFrameOrder": 53
+    },
+    {
+      "line": 171,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 54,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "くぅっ……屈辱だっ……！\nこんなに腹立たしくて仕方ないのも……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/39"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 172,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 173,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "くぅっ……屈辱だっ……！\nこんなに腹立たしくて仕方ないのも……！",
+      "voice": "50006102/39",
+      "layout": "",
+      "sourceFrameOrder": 54
+    },
+    {
+      "line": 174,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 55,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "こんな気持ちを慰めるために……私の珠玉のコレクションを……\n使わなければ……ならないこともぉっ……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/40"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 175,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 176,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "こんな気持ちを慰めるために……私の珠玉のコレクションを……\n使わなければ……ならないこともぉっ……！",
+      "voice": "50006102/40",
+      "layout": "",
+      "sourceFrameOrder": 55
+    },
+    {
+      "line": 177,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 56,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "全部……全部ぅ……お゛ほお゛っ！\nぅっ、んうううぅう――！　お゛お゛ぉっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/41"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 178,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 179,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "全部……全部ぅ……お゛ほお゛っ！\nぅっ、んうううぅう――！　お゛お゛ぉっ！",
+      "voice": "50006102/41",
+      "layout": "",
+      "sourceFrameOrder": 56
+    },
+    {
+      "line": 180,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 57,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "思い出す度に増していく感情の粘度に、\nアヤはきつく目を瞑り、電マを肉芽へと押し当てる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 181,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 182,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "思い出す度に増していく感情の粘度に、\nアヤはきつく目を瞑り、電マを肉芽へと押し当てる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 57
+    },
+    {
+      "line": 183,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 58,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "しかし、どれだけままならない感情に襲われようと、\n蜜穴を荒そうとだけはしなかった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 184,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 185,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "しかし、どれだけままならない感情に襲われようと、\n蜜穴を荒そうとだけはしなかった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 58
+    },
+    {
+      "line": 186,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 59,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁぁっ、あっ！　んっ、ふうぅぅ……こんなのでは、\nんっ！　んぅぅぅっ！　全然足りない！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/42"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 187,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 188,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "はぁぁっ、あっ！　んっ、ふうぅぅ……こんなのでは、\nんっ！　んぅぅぅっ！　全然足りない！",
+      "voice": "50006102/42",
+      "layout": "",
+      "sourceFrameOrder": 59
+    },
+    {
+      "line": 189,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 60,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あああっ、モヤモヤするっ！！\nはぁっ……はっ、はあぁぁっ……！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/43"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 190,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 191,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "あああっ、モヤモヤするっ！！\nはぁっ……はっ、はあぁぁっ……！！",
+      "voice": "50006102/43",
+      "layout": "",
+      "sourceFrameOrder": 60
+    },
+    {
+      "line": 192,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 61,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んんんっ！　あっ、ふぅ……やぁ、ああ……\nまだ刺激が足らないというのか！？",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/44"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 193,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 194,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "んんんっ！　あっ、ふぅ……やぁ、ああ……\nまだ刺激が足らないというのか！？",
+      "voice": "50006102/44",
+      "layout": "",
+      "sourceFrameOrder": 61
+    },
+    {
+      "line": 195,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 62,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁっ……ふあ……ぁぁんっ……こんなにっ！\n強く押し当てていると……いうのに……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/45"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 196,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 197,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "はぁっ……ふあ……ぁぁんっ……こんなにっ！\n強く押し当てていると……いうのに……！",
+      "voice": "50006102/45",
+      "layout": "",
+      "sourceFrameOrder": 62
+    },
+    {
+      "line": 198,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 63,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "早くイきたいのにっ、んんっ！　彼の顔が！　背中が出てきてっ！\nはぁんっ……んぁ……ひぅ、ん……邪魔をしてくるっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/46"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 199,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 200,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "早くイきたいのにっ、んんっ！　彼の顔が！　背中が出てきてっ！\nはぁんっ……んぁ……ひぅ、ん……邪魔をしてくるっ！",
+      "voice": "50006102/46",
+      "layout": "",
+      "sourceFrameOrder": 63
+    },
+    {
+      "line": 201,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 64,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んっ！　くぅっ、うぅぅ……おかしい、こんなのおかしい……\nふっ、ふおっ……んおぉぉっ……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/47"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 202,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 203,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "んっ！　くぅっ、うぅぅ……おかしい、こんなのおかしい……\nふっ、ふおっ……んおぉぉっ……！",
+      "voice": "50006102/47",
+      "layout": "",
+      "sourceFrameOrder": 64
+    },
+    {
+      "line": 204,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 65,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "なんで……ふぅ、ひっ、んん……はぁ、あっ……\nなんで消えないのだっ！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/48"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 205,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 206,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "なんで……ふぅ、ひっ、んん……はぁ、あっ……\nなんで消えないのだっ！！",
+      "voice": "50006102/48",
+      "layout": "",
+      "sourceFrameOrder": 65
+    },
+    {
+      "line": 207,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 66,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "%usernameusernameuserna%殿の、私を見る目……っ！\nあれが、なんでこんなに……まざまざと思い浮かぶのだっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/49"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 208,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 209,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "<user>殿の、私を見る目……っ！\nあれが、なんでこんなに……まざまざと思い浮かぶのだっ！",
+      "voice": "50006102/49",
+      "layout": "",
+      "sourceFrameOrder": 66
+    },
+    {
+      "line": 210,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 67,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んんんっ、ああっ、いあぁ……ひっ、ぅんっ……\nイライラがっ、んっ……止まらないぞ……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/50"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 211,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 212,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "んんんっ、ああっ、いあぁ……ひっ、ぅんっ……\nイライラがっ、んっ……止まらないぞ……！",
+      "voice": "50006102/50",
+      "layout": "",
+      "sourceFrameOrder": 67
+    },
+    {
+      "line": 213,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 68,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はっ、ぅぅんっ……ふぅっ、これではまるで……\nいぁぁ……あ……まるで、まるでぇっ……んおおおっ！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/51"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 214,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 215,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "はっ、ぅぅんっ……ふぅっ、これではまるで……\nいぁぁ……あ……まるで、まるでぇっ……んおおおっ！！",
+      "voice": "50006102/51",
+      "layout": "",
+      "sourceFrameOrder": 68
+    },
+    {
+      "line": 216,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 69,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ぐぅっ！　う、嘘だ！　はぁぁ……ひぁっ、ああんっ……\nそん、な……ひぅ、ぅん……そんなはずはないっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/52"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 217,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 218,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ぐぅっ！　う、嘘だ！　はぁぁ……ひぁっ、ああんっ……\nそん、な……ひぅ、ぅん……そんなはずはないっ！",
+      "voice": "50006102/52",
+      "layout": "",
+      "sourceFrameOrder": 69
+    },
+    {
+      "line": 219,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 70,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ぅぁっ、ああ……はぁっ、ひぁ……だって私だぞっ！\n私が、そんなことっ……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/53"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 220,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 221,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ぅぁっ、ああ……はぁっ、ひぁ……だって私だぞっ！\n私が、そんなことっ……！",
+      "voice": "50006102/53",
+      "layout": "",
+      "sourceFrameOrder": 70
+    },
+    {
+      "line": 222,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 71,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "あり得ない、あり得ない……っ！\nんっ、んんんん……っ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/54"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 223,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 224,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "あり得ない、あり得ない……っ！\nんっ、んんんん……っ！",
+      "voice": "50006102/54",
+      "layout": "",
+      "sourceFrameOrder": 71
+    },
+    {
+      "line": 225,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 72,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "頭の中に強く焼き付いた彼の背中、彼の表情。\nそれらを振り払うように、さらに強く玩具を押し付ける。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 226,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 227,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "頭の中に強く焼き付いた彼の背中、彼の表情。\nそれらを振り払うように、さらに強く玩具を押し付ける。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 72
+    },
+    {
+      "line": 228,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 73,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん゛っ！！　お゛ほおおぉぉっっ！！！\n頭の中が痺れるっ！！　こ、壊れるぅぅっ！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/55"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 229,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 230,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ん゛っ！！　お゛ほおおぉぉっっ！！！\n頭の中が痺れるっ！！　こ、壊れるぅぅっ！！",
+      "voice": "50006102/55",
+      "layout": "",
+      "sourceFrameOrder": 73
+    },
+    {
+      "line": 231,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 74,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "一気に強い悦びがアヤの子宮をきゅんっと反応させ、\nあられもない嬌声が口から飛び出た。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 232,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 233,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "一気に強い悦びがアヤの子宮をきゅんっと反応させ、\nあられもない嬌声が口から飛び出た。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 74
+    },
+    {
+      "line": 234,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 75,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ぐぅっ、んんんんっ！　まだっ！　まだだっ！\nあああっ、ああっ！　こんなものじゃ足りないっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/56"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 235,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 236,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ぐぅっ、んんんんっ！　まだっ！　まだだっ！\nあああっ、ああっ！　こんなものじゃ足りないっ！",
+      "voice": "50006102/56",
+      "layout": "",
+      "sourceFrameOrder": 75
+    },
+    {
+      "line": 237,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 76,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "腹の奥がぁ、んうぅ！　あっ、熱い、んっ、ふおっ……！\nぅぁぁっ、はぁっ……んんっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/57"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 238,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 239,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "腹の奥がぁ、んうぅ！　あっ、熱い、んっ、ふおっ……！\nぅぁぁっ、はぁっ……んんっ！",
+      "voice": "50006102/57",
+      "layout": "",
+      "sourceFrameOrder": 76
+    },
+    {
+      "line": 240,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 77,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "い、いいぞ、もっと……あ゛あ゛！！　お゛ほおっ！！\nあっちょっとっ！　あっ、お゛ぉぉっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/58"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 241,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 242,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "い、いいぞ、もっと……あ゛あ゛！！　お゛ほおっ！！\nあっちょっとっ！　あっ、お゛ぉぉっ！",
+      "voice": "50006102/58",
+      "layout": "",
+      "sourceFrameOrder": 77
+    },
+    {
+      "line": 243,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 78,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "軽く絶頂したのか、アヤは荒い呼吸を繰り返し目を細める。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 244,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 245,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "軽く絶頂したのか、アヤは荒い呼吸を繰り返し目を細める。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 78
+    },
+    {
+      "line": 246,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 79,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ、はぁ、はぁっ！　んんっ！　くぅっ……あっ、は……\n気のせいだ……ひぅ、んぅ、そうに決まっている……",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/59"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 247,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 248,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "はぁ、はぁ、はぁっ！　んんっ！　くぅっ……あっ、は……\n気のせいだ……ひぅ、んぅ、そうに決まっている……",
+      "voice": "50006102/59",
+      "layout": "",
+      "sourceFrameOrder": 79
+    },
+    {
+      "line": 249,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 80,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ぅぁぁぁっ、くっ、くるっ……この感覚っ！　いぁぁっ！\nはぁっ、あんっ、んんんっ！　おっきいのがぁ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/60"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 250,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 251,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ぅぁぁぁっ、くっ、くるっ……この感覚っ！　いぁぁっ！\nはぁっ、あんっ、んんんっ！　おっきいのがぁ！",
+      "voice": "50006102/60",
+      "layout": "",
+      "sourceFrameOrder": 80
+    },
+    {
+      "line": 252,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 81,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "このまま……そろそろ……ふっ、んんっ、んおぉっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/61"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 253,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 254,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "このまま……そろそろ……ふっ、んんっ、んおぉっ！",
+      "voice": "50006102/61",
+      "layout": "",
+      "sourceFrameOrder": 81
+    },
+    {
+      "line": 255,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 82,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "アヤはびしょ濡れの蜜口に電マを押し当てたまま、\n無意識で強度のスイッチを上げる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 256,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 257,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "アヤはびしょ濡れの蜜口に電マを押し当てたまま、\n無意識で強度のスイッチを上げる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 82
+    },
+    {
+      "line": 258,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 83,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "その瞬間、モーターがこれまでとは比較にならない音を響かせ、\nアヤ自身を攻め立てる。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 259,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 260,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "その瞬間、モーターがこれまでとは比較にならない音を響かせ、\nアヤ自身を攻め立てる。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 83
+    },
+    {
+      "line": 261,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 84,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ふおぉぉぉっ！　ひんっ……ふ、お゛っ！\nお゛ぉ！　んお゛っ！　んほおおぉぉぉっっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/62"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 262,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 263,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ふおぉぉぉっ！　ひんっ……ふ、お゛っ！\nお゛ぉ！　んお゛っ！　んほおおぉぉぉっっ！",
+      "voice": "50006102/62",
+      "layout": "",
+      "sourceFrameOrder": 84
+    },
+    {
+      "line": 264,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 85,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "途端にアヤが低い嬌声を上げて乱れ、\n噴出する愛液が量と粘度をさらに増していった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 265,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 266,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "途端にアヤが低い嬌声を上げて乱れ、\n噴出する愛液が量と粘度をさらに増していった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 85
+    },
+    {
+      "line": 267,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 86,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "お゛お゛ぉっ！　づ、づよいいぃぃ！\nああああっ！　か、身体がっ！　お゛んぉぉっ！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/63"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 268,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 269,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "お゛お゛ぉっ！　づ、づよいいぃぃ！\nああああっ！　か、身体がっ！　お゛んぉぉっ！！",
+      "voice": "50006102/63",
+      "layout": "",
+      "sourceFrameOrder": 86
+    },
+    {
+      "line": 270,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 87,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ぐぅっ！　はぁぁ！　こうなったのもっ！　ふっ、んぃぃぃっ！\nはぁ、あんっ！　ああっ！　こうしなきゃいけないのもっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/64"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 271,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 272,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ぐぅっ！　はぁぁ！　こうなったのもっ！　ふっ、んぃぃぃっ！\nはぁ、あんっ！　ああっ！　こうしなきゃいけないのもっ！",
+      "voice": "50006102/64",
+      "layout": "",
+      "sourceFrameOrder": 87
+    },
+    {
+      "line": 273,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 88,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んお゛お゛っ！　お゛お゛お゛っっ！　んぐぅっっ！\n全部全部全部っ！　んほおっ！　許せないっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/65"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 274,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 275,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "んお゛お゛っ！　お゛お゛お゛っっ！　んぐぅっっ！\n全部全部全部っ！　んほおっ！　許せないっ！",
+      "voice": "50006102/65",
+      "layout": "",
+      "sourceFrameOrder": 88
+    },
+    {
+      "line": 276,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 89,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んんんんっ！　許せない！　んぐっ！　許せないぞっ！\nぜっ、絶対にっ！　お゛ほぉ！　んおおおおぉっ！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/66"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 277,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 278,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "んんんんっ！　許せない！　んぐっ！　許せないぞっ！\nぜっ、絶対にっ！　お゛ほぉ！　んおおおおぉっ！！",
+      "voice": "50006102/66",
+      "layout": "",
+      "sourceFrameOrder": 89
+    },
+    {
+      "line": 279,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 90,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "くっ！　あああぁっ！　も、もうだめだ……っ！\nんっ、ぐぅっ！　はっ、ひあっ！　あぁんっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/67"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 280,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 281,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "くっ！　あああぁっ！　も、もうだめだ……っ！\nんっ、ぐぅっ！　はっ、ひあっ！　あぁんっ！",
+      "voice": "50006102/67",
+      "layout": "",
+      "sourceFrameOrder": 90
+    },
+    {
+      "line": 282,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 91,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "まだなのにっ、んぅ！　あっ！　イライラが、まだ収まってないのにっ！\nくぅっ、やぅっ、なぜだっ！　イってしまいそうだっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/68"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 283,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 284,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "まだなのにっ、んぅ！　あっ！　イライラが、まだ収まってないのにっ！\nくぅっ、やぅっ、なぜだっ！　イってしまいそうだっ！",
+      "voice": "50006102/68",
+      "layout": "",
+      "sourceFrameOrder": 91
+    },
+    {
+      "line": 285,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 92,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "おかしい！　ふぅ、んんっ、いつもはまだ耐えられるはずっ！\nはぁっ、あんっ、こんな早くは！　ひぁ！　イかないっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/69"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 286,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 287,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "おかしい！　ふぅ、んんっ、いつもはまだ耐えられるはずっ！\nはぁっ、あんっ、こんな早くは！　ひぁ！　イかないっ！",
+      "voice": "50006102/69",
+      "layout": "",
+      "sourceFrameOrder": 92
+    },
+    {
+      "line": 288,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 93,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "し、しかし……っ！　んんっ！　やぁぁっ、ああっ！\nはぁんっ！　んっ、うっ！　いつもより、気持ちいい……っ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/70"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 289,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 290,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "し、しかし……っ！　んんっ！　やぁぁっ、ああっ！\nはぁんっ！　んっ、うっ！　いつもより、気持ちいい……っ！",
+      "voice": "50006102/70",
+      "layout": "",
+      "sourceFrameOrder": 93
+    },
+    {
+      "line": 291,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 94,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はっ！　ひぁぁっ、あぅっ！　んん！　意味がわからん！\n何がっ、はぅっ！　んんんっ！　違うというのだっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/71"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 292,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 293,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "はっ！　ひぁぁっ、あぅっ！　んん！　意味がわからん！\n何がっ、はぅっ！　んんんっ！　違うというのだっ！",
+      "voice": "50006102/71",
+      "layout": "",
+      "sourceFrameOrder": 94
+    },
+    {
+      "line": 294,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 95,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "んふふうぅぅ！　ふおぉ！　お゛ほぉぉぉぉっ！\nイグ！　もっ、イグぅっ！　イグうううううううぅっ！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/72"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 295,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 296,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "んふふうぅぅ！　ふおぉ！　お゛ほぉぉぉぉっ！\nイグ！　もっ、イグぅっ！　イグうううううううぅっ！！",
+      "voice": "50006102/72",
+      "layout": "",
+      "sourceFrameOrder": 95
+    },
+    {
+      "line": 297,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 96,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ん゛っほおおおぉぉぉぉぉっっ！！！！！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/73"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 1,
+            "AnimationSpeed": 1150
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 1,
+          "AnimationSpeed": 1150
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 298,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 299,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ん゛っほおおおぉぉぉぉぉっっ！！！！！",
+      "voice": "50006102/73",
+      "layout": "",
+      "sourceFrameOrder": 96
+    },
+    {
+      "line": 300,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 97,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 3,
+            "FadeType": 1,
+            "FadeFlashCount": 3,
+            "FadeFlashDuration": 50,
+            "FadeInDuration": 2000,
+            "FadeWaitDuration": 1200,
+            "FadeOutDuration": -1,
+            "FadeTiming": 1
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 3,
+          "FadeType": 1,
+          "FadeFlashCount": 3,
+          "FadeFlashDuration": 50,
+          "FadeInDuration": 2000,
+          "FadeWaitDuration": 1200,
+          "FadeOutDuration": -1,
+          "FadeTiming": 1
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 301,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 98,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "今までで一番の乱れた嬌声を轟かせて、\nアヤは膣口から勢いよく潮をまき散らした。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 5,
+            "FadeType": 1,
+            "FadeOutDuration": 2000
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 5,
+          "FadeType": 1,
+          "FadeOutDuration": 2000
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 302,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 303,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "今までで一番の乱れた嬌声を轟かせて、\nアヤは膣口から勢いよく潮をまき散らした。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 98
+    },
+    {
+      "line": 304,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 99,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "ああっ、あああっ、気持ちいいのがっ……！　んんんっ！\nまだ、止まらない……っ！　あ、ああああ……",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/74"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 305,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 306,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "ああっ、あああっ、気持ちいいのがっ……！　んんんっ！\nまだ、止まらない……っ！　あ、ああああ……",
+      "voice": "50006102/74",
+      "layout": "",
+      "sourceFrameOrder": 99
+    },
+    {
+      "line": 307,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 100,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "激しく潮を吹いた後も、体内で荒れ狂う快楽の波に、\nアヤはしばしの間身を委ねた。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 308,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 309,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "激しく潮を吹いた後も、体内で荒れ狂う快楽の波に、\nアヤはしばしの間身を委ねた。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 100
+    },
+    {
+      "line": 310,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 101,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "……イき続ける波が収まった後、\nアヤは下腹部がびしょびしょのまま、脱力する。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 311,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 312,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "……イき続ける波が収まった後、\nアヤは下腹部がびしょびしょのまま、脱力する。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 101
+    },
+    {
+      "line": 313,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 102,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "くぅっ……悔しいっ！　結局、イクまで……\n%usernameusernameuserna%殿の顔も、声も、脳裏から消えなかった……",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/75"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 314,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 315,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "くぅっ……悔しいっ！　結局、イクまで……\n<user>殿の顔も、声も、脳裏から消えなかった……",
+      "voice": "50006102/75",
+      "layout": "",
+      "sourceFrameOrder": 102
+    },
+    {
+      "line": 316,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 103,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "むしろ……彼のこと考えている時の方が、\n普段よりも……",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/76"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 317,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 318,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "むしろ……彼のこと考えている時の方が、\n普段よりも……",
+      "voice": "50006102/76",
+      "layout": "",
+      "sourceFrameOrder": 103
+    },
+    {
+      "line": 319,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 104,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "うう、うっ……私は、私はぁ……こんなはずじゃ……\nなかったのに……！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/77"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 320,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 321,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "うう、うっ……私は、私はぁ……こんなはずじゃ……\nなかったのに……！",
+      "voice": "50006102/77",
+      "layout": "",
+      "sourceFrameOrder": 104
+    },
+    {
+      "line": 322,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 105,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "はぁ、はぁ……うっ、あ……身体に力が入らない……\nはぁ……はぁ……んっ！",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/78"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 323,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 324,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "はぁ、はぁ……うっ、あ……身体に力が入らない……\nはぁ……はぁ……んっ！",
+      "voice": "50006102/78",
+      "layout": "",
+      "sourceFrameOrder": 105
+    },
+    {
+      "line": 325,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 106,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "まさか……こんなに激しく……イってしまうとは……\n気持ちは良かったが……しかし……",
+            "SpeakerName": "アヤ",
+            "TeamName": "ステラマリス",
+            "VoiceAssetIds": [
+              "50006102/79"
+            ],
+            "Speakers": [
+              0
+            ],
+            "LogIconType": 0,
+            "LogCharacterAssetId": "163301s"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 326,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 327,
+      "cmd": "l2dmessage",
+      "type": "text",
+      "speaker": "アヤ",
+      "text": "まさか……こんなに激しく……イってしまうとは……\n気持ちは良かったが……しかし……",
+      "voice": "50006102/79",
+      "layout": "",
+      "sourceFrameOrder": 106
+    },
+    {
+      "line": 328,
+      "type": "muvluvFrame",
+      "frame": {
+        "order": 107,
+        "sceneId": 50006102,
+        "branchId": null,
+        "selectedBranchId": null,
+        "configuration": {
+          "Phrase": {
+            "Text": "アヤはその複雑な感情に胸をかき乱されながら、\nしばらくの間、絶頂の余韻に立ち上がれないままだった。"
+          },
+          "Background": {
+            "Type": 2,
+            "AssetId": "s200034",
+            "BgmAssetId": "10022",
+            "AdultStillAnimationType": 5
+          }
+        },
+        "background": {
+          "Type": 2,
+          "AssetId": "s200034",
+          "BgmAssetId": "10022",
+          "AdultStillAnimationType": 5
+        },
+        "characters": [],
+        "needsHideText": false
+      }
+    },
+    {
+      "line": 329,
+      "type": "window",
+      "visible": true
+    },
+    {
+      "line": 330,
+      "cmd": "message",
+      "type": "text",
+      "speaker": "",
+      "text": "アヤはその複雑な感情に胸をかき乱されながら、\nしばらくの間、絶頂の余韻に立ち上がれないままだった。",
+      "voice": "",
+      "layout": "",
+      "sourceFrameOrder": 107
+    },
+    {
+      "line": 331,
+      "type": "bgmStop"
+    }
+  ],
+  "notes": {
+    "availability": "playable",
+    "source": "X版原始剧情档案",
+    "sourceSha256": "27f0b5b823d89ec0e0addeb63009a89f47a23d45226bfd8c3bc5af327dd7e0f6",
+    "sourceFrameCount": 107,
+    "masterVersion": "1796118196_1796266800",
+    "branchGraph": {
+      "occurrences": 0,
+      "branchMasterIds": [],
+      "uniqueBranchMasterIds": []
+    }
+  }
+}
